@@ -1,0 +1,44 @@
+name: build-feed
+
+# 3時間ごとにフィードを再収集して dist/index.html を再生成し、コミットする。
+# Cloudflare Pages は GitHub リポジトリ連携で push を検知して自動デプロイする
+# （ビルド出力ディレクトリ = dist）。
+on:
+  schedule:
+    # 毎時ちょうどの混雑を避けて 17 分ずらす（UTC）
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build feed page
+        run: python build.py
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add dist translations.json images.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update feed ($(date -u +%Y-%m-%dT%H:%MZ))"
+            git push
+          fi
