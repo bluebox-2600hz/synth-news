@@ -1,1 +1,286 @@
-{}
+{
+ "https://cdm.link/free-supermassive-6/": {
+  "t": "太陽の光を輝かせましょう: 無料の Supermassive リバーブでソルの驚異を巡りましょう",
+  "d": "Valhalla DSP の無料の Supermassive リバーブ/ディレイは、与え続ける贈り物です。今年のエディションでは、豪華な新しい Sól モードが追加されました。 80 年代のデジタル ホールからインスピレーションを得たものですが、それを限界まで拡張し、繰り返しのないものにしています。"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/riemann-synth-is-a-free-open-source-instrument-inspired-by-prime-numbers/": {
+  "t": "Riemann Synth は素数からインスピレーションを得た無料のオープンソース インストゥルメントです",
+  "d": "Riemann Synth は、リーマン ゼータ関数のゼロを使用してスーパーソー ボイスを調整する無料のオープンソースの楽器で、素数もサウンド エンジンの一部を形成します。ブラウザ上で、または Mac および Windows として実行されます。"
+ },
+ "https://www.matrixsynth.com/2026/12/a-small-but-powerful-setup-this-is.html": {
+  "t": "小さいながらも強力なセットアップ: これは信じられないほど満足です!",
+  "d": "The Midlife Synthesist と Novation によるビデオアップロード「@NovationTV Launchkey MK4 49 を Peak と Push 3 で使用してとても楽しかったです! このビデオをスポンサーしてくださった Novation に感謝します! Novation ギアはここで入手してください: Launchkey: https…"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/nusofting-sinnah-2-0-modern-macos-windows/": {
+  "t": "NUSofting Sinnah 2.0 が実験的なシンセを最新の Mac や Windows に導入",
+  "d": "NUSofting Sinnah 2.0 は、実験的なハイブリッド シンセサイザーを、ネイティブ Apple Silicon サポート、最新の Windows VST3 互換性、CPU 使用率の削減、ポリフォニック パフォーマンスの向上、および共鳴遅延エンジンの修正により更新します。"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/sonicbits-exakt-1-4-mpe-clap/": {
+  "t": "Sonicbits Exakt 1.4 に MPE サポート、CLAP プラグイン形式が追加",
+  "d": "Sonicbits Exakt 1.4 は、ノートごとの MPE ピッチとモジュレーション コントロール、macOS と Windows の CLAP サポート、27 の新しいプリセット、改善されたヤマハ 4 オペレーター SysEx インポートを追加します。… 続きを読む Sonicbits Exakt 1.4 は MPE サポート、CLAP サポートを追加…"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/": {
+  "t": "Silicon Antiques が VCS3 スタイルのピン・マトリックス・モジュレーションを備えた 3 つの無料シンセを紹介",
+  "d": "Silicon Antiques は、変調に VCS3 からインスピレーションを得たピン マトリックスを使用する 3 つの無料 Mac シンセサイザーをリリースしました。 Mellt FM-1 はウェーブテーブル FM を提供し、Tant KS-2 は Karplus-Strong 合成を使用し、Tonnau WT-3 はウェーブテーブル シンセです。"
+ },
+ "https://synthanatomy.com/2026/12/headwind-lab-pp-1-an-op-1-inspired-groovebox-for-ios-and-macos.html": {
+  "t": "Headwind Lab PP-1: OP-1 にインスピレーションを得た iOS および macOS 用グルーブボックス",
+  "d": "Headwind Lab PP-1 は、Teenage Engineering OP-1 のコンセプトとワークフローに大きく影響を受けた、iOS および macOS 用の新しいグルーブボックスです。多くのシンセサイザー プラグインは、メーカーの伝説的なヴィンテージ クラシックをモデルにしています。"
+ },
+ "https://www.matrixsynth.com/2026/12/bank-1-of-oberheim-obx8-no-talking.html": {
+  "t": "Oberheim OBX8 のバンク #1 (会話禁止)",
+  "d": "JJ の WAV によるビデオのアップロード \"ビデオをお楽しみください ;) #oberheim #synthwave #synthesizer #originalmusic #sounddesign #presets\""
+ },
+ "https://www.matrixsynth.com/2026/12/this-oberheim-ob-x-repair-is-more-than.html": {
+  "t": "この Oberheim OB-X の修理は「見た目以上のもの」です - Synthchaser #186",
+  "d": "Synthchaser によるビデオアップロード「このビデオでは、ヴィンス ディコーラのオリジナル オーバーハイム OB-X シンセサイザーを修理およびサービスします。彼は準備中に、ロッキー IV、ステイイング アライブ、トランスフォーマー ザ ムービーのサウンドトラックを作曲するために使用しました。"
+ },
+ "https://www.matrixsynth.com/2026/12/ambient-explorations-oberheim-two-voice.html": {
+  "t": "アンビエント探索 - Oberheim Two Voice Pro",
+  "d": "Pete Calandra によるビデオアップロード「2 つの SEM (シンセサイザー エキスパンダー モジュール) ボイスを中心に構築された注目のアナログ シンセサイザーである Oberheim Two Voice Pro をフィーチャーしたアンビエント ミュージックの探求。表現力の可能性を探…"
+ },
+ "https://www.matrixsynth.com/2026/12/remnants-sequential-prophet-x.html": {
+  "t": "レムナント - シーケンシャル預言者 X パフォーマンス",
+  "d": "GEOSynths によるビデオアップロード「最後のストリーム [ここに投稿] の直前に、「Heart Strings GEO」と呼ばれる自分で作成したパッチを使用してこの小さな作品を思いつき、ショーの冒頭で演奏しました。私はめったにこのようなことはしません…"
+ },
+ "https://www.matrixsynth.com/2026/12/arp-foundation-giving-tuesday.html": {
+  "t": "ARP Foundation Giving Tuesday",
+  "d": "via the Alan R. Pearlman Foundation 親愛なる皆さん、アラン R. パールマンは、これまで誰も聞いたことのない音を出せる楽器を作ることに人生を費やしました。 ARP 2500、2600、Odyssey、その他十数台が音楽を形作りました。"
+ },
+ "https://www.matrixsynth.com/2026/12/getting-started-with-origami-duo.html": {
+  "t": "ORIGAMI DUO、ユーロラックモジュールの使い方",
+  "d": "LARIX ELEKTRO によるビデオアップロード 「はい、一見すると、ORIGAMI DUO は使い方が複雑に見えるかもしれません。しかし、いいえ、ノブやジャックがたくさんあるにもかかわらず、使い方はそれほど難しくありません :) これを簡単に始める方法は次のとおりです。"
+ },
+ "https://www.matrixsynth.com/2026/12/crumar-brassman-fifty-shades-of-brass.html": {
+  "t": "CRUMAR Brassman - フィフティ・シェード・オブ・ブラス!ブラスサウンドに特化した最初の最も珍しいシンセ (1974)",
+  "d": "Alberto Napolioni によるビデオアップロード「ブラスのサウンドに特化したシンセのユニークな例で、ブラスのあらゆる色合いと色をカバーしています。素晴らしいサウンドを奏でる非常に初期の Crumar ブラス シンセです。素敵な、ブラッシーで木のようなオルガ…"
+ },
+ "https://www.matrixsynth.com/2026/12/35-up.html": {
+  "t": "35 アップ",
+  "d": "Memetune Studio によるビデオアップロード 「ここ Memetune Central では非常に大きなことがいくつか進行中です - すべてはすぐに明らかになります。現時点で意味するのは、スタジオのスペースと機材へのアクセスが限られているということです。"
+ },
+ "https://www.matrixsynth.com/2026/12/dave-smith-tempest-cyberpunk-industrial.html": {
+  "t": "Dave Smith Tempest サイバーパンク インダストリアル ダンス Roger Linn アナログ ドラム マシン",
+  "d": "Rik Marston 公式によるビデオアップロード \"Rik Marston によるシンセサイザーのデモ *HD で見てください!* *話さないでください!* *音量を上げてください!* 私の Etsy ストア: AhnyxianSoundDesign https://www.etsy.com/shop/AhnyxianSou...\""
+ },
+ "https://www.matrixsynth.com/2026/12/fmdrum-fm-sound-design-drueam-machine.html": {
+  "t": "fmDrum — FM サウンドデザインのドラムマシン",
+  "d": "Wrong Wave Instruments によるビデオアップロード「ここからライセンスをダウンロードして取得します:wrongwave.net/i/fmdrum 2026 年 12 月 12 日まで早期導入者割引あり。機能: 4 つのオシレーター: sin/sqr/saw/tri、ホワイト/ピンク ノイズ、2x 物理、s…"
+ },
+ "https://www.matrixsynth.com/2026/12/dots-drum-machine-for-iphone-ipad-and.html": {
+  "t": "DOTS: iPhone、iPad、Mac 用ドラムマシン (プラグイン + アプリ)",
+  "d": "Domo Danko Audio によるビデオアップロード「DOTS は、iPhone、iPad、Mac 用のドラム ステップ シーケンサーです。携帯電話でビートを作成し、DAW の DOTS プラグインで同じビートを開きます。アカウントなしで、自分の iCloud を介して同期します。"
+ },
+ "https://www.matrixsynth.com/2026/12/blackverb-diy-bucket-brigade-infinite.html": {
+  "t": "BLACKVERB: DIY バケツリレー無限リバーブ遊び場",
+  "d": "manmade madman によるビデオアップロード「https://store.denversynth.com/blackve...」 オーディオ エンジニアリングの初期の頃、スタジオには、スピーカーとマイクをセットアップした物理的な部屋以外に残響が必要でした。そこで、エンジニアは…"
+ },
+ "https://www.matrixsynth.com/2026/12/fm-1-live-demo-p-vox-polivoks-wannabe.html": {
+  "t": "FM-1 ライブデモ P-VOX / Polivoks wannabe",
+  "d": "HanzVolt によるビデオのアップロード 「GitHub.com の HanzVolt で最新バージョンをダウンロードしてください。HanzVolt.com では、DL と PDF マニュアルも利用できます」 M-VAVE FM-1 は Amazon で見つけることができます。"
+ },
+ "https://www.matrixsynth.com/2026/12/roland-sh-101-ambient-synth-jams-20.html": {
+  "t": "Roland SH-101 アンビエント シンセ ジャム – 20 分間のセッション [ノートーク]",
+  "d": "Mr. Card Synths によるビデオアップロード「Roland SH-101 アンビエント シンセ ジャム – クラシックなアナログ リード、温かみのあるモノフォニック テクスチャ、表現力豊かなフィルター スウィープ、そして広々とした宇宙的なサウンドスケープをフィーチャーした 20 分間のノートーク セッション。👉 Ex…"
+ },
+ "https://www.matrixsynth.com/2026/12/circuit-bent-yamaha-pss-570-fm-glitch.html": {
+  "t": "サーキットベントヤマハ PSS-570 FM グリッチシンセ SMMP",
+  "d": "SMMP によるビデオアップロード「Circuit Bent Yamaha PSS - 570 FM Crazy Glitch Synth #circuitbent #synth #fmSynthetic #diymusician #recordingartist #electronics #electronicmusic #smmp **これは現在販売中です**」 SMMP on Reverb"
+ },
+ "https://www.matrixsynth.com/2026/12/serge-exploration-by-tomi-studio-nelja.html": {
+  "t": "Serge Exploration 作：Tomi / Studio Neljä",
+  "d": "Toki / Studio Neljä によるビデオアップロード「Serge Exploration #19 — アンビエント サウンドスケープ Serge モジュラー シンセサイザーを使用したアンビエント サウンドの探求。進化するテクスチャー、微妙な音の動き、そして大気中のサウンドを探求します…"
+ },
+ "https://www.matrixsynth.com/2026/12/akai-mpc-xl-standalone-music-production.html": {
+  "t": "Akai MPC XL スタンドアロン ミュージック プロダクション センター",
+  "d": "このリバーブのリストによると、「しばらく音楽活動から離れているので、機材を売ります。MPC XLは、数回使用された以外はほぼ新品の状態です。プラスチックのスクリーンカバー、用紙、電源、ケーブルが付属しています。…"
+ },
+ "https://www.matrixsynth.com/2026/12/suzuki-omnichord-om-108-portable.html": {
+  "t": "スズキ オムニコード OM-108 ポータブル電子楽器",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/moog-taurus-mki-analog-bass-pedal.html": {
+  "t": "Moog Taurus MKI アナログ ベース ペダル シンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/expressive-e-osmose-keyboard.html": {
+  "t": "表現力豊かな E Osmose キーボード シンセサイザー + MPE MIDI コントローラー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/36-free-synthesizers-effects-for-apple-silicon-macs/": {
+  "t": "Apple Silicon Mac 用の 36 個の無料シンセサイザーとエフェクト",
+  "d": "DELGHE AUDIO は、AUv2 および VST3 バージョンと独自のフリーウェア ライセンスを備えた、ChoruSynth を含む、Apple Silicon Mac 用の無料のベータ版シンセサイザーとエフェクト プラグインのコレクションを提供し続けています。… 続きを読む 36 無料のシンセ…"
+ },
+ "https://www.matrixsynth.com/2026/12/drone-instrument-for-m-vave-fm-1.html": {
+  "t": "M-Vave FM-1 用ドローン計器 |モノドローン",
+  "d": "動画アップロード by e y l v y M-VAVE FM-1 は Amazon で見つけることができます。 「https://thefirmwarehub.com/firmware/m... by Michael Monoeater パフォーマンス指向のドローン楽器: 12 個のエンジンで保持されたコードの 4 つのレイヤー…"
+ },
+ "https://www.matrixsynth.com/2026/12/ems-synthi-aks.html": {
+  "t": "EMS シンティ AKS",
+  "d": "Batchas によるビデオアップロード プレイリスト: 1. 2026.12.01 EMS Synthi A - バスドラム 2. 2026.12.01 EMS Synthi A - パワーエレクトロニクス [03] 3. 2026.12.01 EMS Synthi A - パワーエレクトロニクス [02] 4. 2026.12.01 EMS Synthi A - パワーエレクトロニクス…"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/stageloop-automates-sampling-building-multisample-libraries/": {
+  "t": "StageLoop によるサンプリングとマルチサンプル ライブラリの構築の自動化",
+  "d": "StageLoop は、ハードウェア シンセとソフトウェア インストゥルメントを自動的にサンプリングし、シームレスなループ ポイントを見つけ、レイヤー化されたマルチサンプル インストゥルメントを構築し、ヤマハ、Nord、Logic、Decent Sam にエクスポートできる macOS サンプル エディターです。"
+ },
+ "https://www.matrixsynth.com/2026/12/twisted-electrons-flexfm-demo-prototype.html": {
+  "t": "Twisted Electrons FLEXfm デモ - プロトタイプのスニーク ピーク",
+  "d": "Limbic Bits によるビデオアップロード 追加の FLEXfm 投稿 0:00 Unwetter (Electronica)1:04 Impro 1 Tech1:46 Pressure2:19 Clouds Ambient 3:34 PD Acoustica4:13 Arp Nylon4:40 Impro 2 Tech5:18 Chemical Rolls6:48 Dub Techno7:53 Dub…"
+ },
+ "https://www.matrixsynth.com/2026/12/spampy-five-track-synthwave-for-m-vave.html": {
+  "t": "スパムピー | M-Vave FM-1 用の 5 トラック シンセウェーブ",
+  "d": "動画アップロード by e y l v y M-VAVE FM-1 は Amazon で見つけることができます。 「https://thefirmwarehub.com/firmware/s... by Spampy-Droid SPAMPY 1.1: 170 のシンセ プリセット、KA を含む 44 のドラム キットを備えた 5 トラックのシンセウェーブ FM-1 ファームウェア"
+ },
+ "https://www.gearnews.com/superbooth-rolling-report-news-synthesizer/": {
+  "t": "スーパーブース27：チケット先行販売受付中！",
+  "d": "Superbooth 27 は、2027 年 5 月 6 日から 8 日まで FEZ ベルリンに戻ります。シンセ フェスティバルに関するすべてのニュース、噂、お知らせ、ビデオが 1 か所にまとめられています。 The post SUPERBOOTH 27：チケット先行販売受付中！最初に登場したのは…"
+ },
+ "https://www.gearnews.com/guitar-journal-ghost-frequency-78-tone3000-pedal-all-black-neural-dsp/": {
+  "t": "ギタージャーナル: ゴースト周波数、78 ドルの TONE3000 ペダル、およびオールブラックのニューラル DSP",
+  "d": "Hungry Robot Ghost Frequency ローファイ ペダル、TONE3000 $78 DIY ペダル、および限定オール ブラック ニューラル DSP Quad Cortex および Nano Cortex The post Guitar Journal: Ghost Frequency、$78 TONE3000 ペダル、およびオール ブラック ニューラル DSP が登場…"
+ },
+ "https://synthanatomy.com/2026/12/uwyn-linnstrument-brings-roger-linn-s-expressive-midi-controller-to-ios-and-macos.html": {
+  "t": "Uwyn LinnStrument は、Roger Linn の表現力豊かな MIDI コントローラーを iOS と macOS に提供します",
+  "d": "Uwyn LinnStrument は、Roger Linn の表現力豊かな MIDI コントローラーを iOS と macOS に提供する新しいアプリです。シンセサイザーとバーチャル インストゥルメントは通常、黒鍵と白鍵を備えたキーボードで演奏されます。過去 10 年間にわたり、…"
+ },
+ "https://www.gearnews.com/moog-mariana-infiltrator-2-plugin-deals/": {
+  "t": "Moog Mariana、Infiltrator 2、Klevgrand Tomofon が最大 66% オフ: 今週のプラグイン セール",
+  "d": "Moog Mariana および Moogerfooger プラグイン、Devious Machine の Infiltrator 2、および Klevgrand Tomofon が最大 66% オフになります。 The post Moog Mariana、Infiltrator 2、Klevgrand Tomofon が最大 66% オフ: 今週のプラグイン セールが登場…"
+ },
+ "https://www.synthtopia.com/content/2026/12/01/vibresia-turns-your-music-into-ai-customizable-visuals/": {
+  "t": "Vibresia はあなたの音楽を AI でカスタマイズ可能なビジュアルに変換します",
+  "d": "Vibresia は、システム オーディオをビート同期したアニメーション シーンに変える Mac および Windows 用の無料のミュージック ビジュアライザーです。ユーザーは、AI アシスタントの助けを借りてカスタム GLSL ビジュアルを作成することもできます。… 続きを読む Vibresia があなたの…"
+ },
+ "https://synthanatomy.com/2026/12/erica-synths-hexinverter-last-minute-black-deals-save-up-to-40-off.html": {
+  "t": "Erica Synths & Hexinverter: 黒の直前セール – 最大 40% オフ",
+  "d": "ブラック フライデーは終わったかもしれませんが、Erica シンセと Hexinverter のセールはまだ開催中です。幅広いモジュールで最大 40% の直前割引が適用されます。ブラックフライデーとサイバーマンデーは正式に終了しました。しかし、[...]投稿E…"
+ },
+ "https://www.gearnews.com/thomanns-gift-guide-2026-deaks/": {
+  "t": "トーマンのギフトガイド 2026: ホリデーシーズンにミュージシャンに何をプレゼントするか",
+  "d": "これからのホリデーシーズンに向けてインスピレーションが必要ですか?トーマンのギフトガイド 2026 をチェックしてください。予算や楽器に合わせて、何かが見つかります。 The post トーマンのギフトガイド 2026: ホリデーシーズンにミュージシャンに何をプレゼントするか…"
+ },
+ "https://synthanatomy.com/2026/12/sonicware-elz_1-play-3-0-major-firmware-update-for-the-multi-engine-synth.html": {
+  "t": "Sonicware ELZ_1 play 3.0: マルチエンジン シンセサイザーの無料メジャー ファームウェア アップデート",
+  "d": "Sonicware ELZ_1 play: メジャー無料ファームウェア アップデート 3.0 は、再設計されたプリセット ブラウザ、より優れたメニューなどをマルチエンジン シンセサイザーにもたらします。アップデート: まだ聞いていない方のために、ファームウェア バージョン 3 がダウンロード可能になりました。"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/ultimate-patches-releases-300-new-sounds-for-the-behringer-wave/": {
+  "t": "Ultimate Patches が Behringer Wave の 300 個の新しいサウンドをリリース",
+  "d": "Ultimate Patches は、無料の 15 プリセット テイスター パックとともに、ヴィンテージからモダンなシンセ サウンド、オーケストラ楽器、複数の音楽スタイルに及ぶ Behringer Wave 用の 300 個の追加プリセットをリリースしました。"
+ },
+ "https://www.gearnews.com/tracktion-stagebox-studio/": {
+  "t": "StageBox 2 ライブ パフォーマンス ツールにオーディオ入力とトラック再生を追加",
+  "d": "プラグイン ホストおよびセットリスト マネージャー StageBox 2 は、オーディオ入力、オーディオ トラックの再生、PDF ビューアーなどを備え、レベルアップしています。 The post StageBox 2 ライブ パフォーマンス ツールにオーディオ入力とトラック再生を追加 appeared first on gearnew…"
+ },
+ "https://www.gearnews.com/telepathic-instruments-orchid-synth/": {
+  "t": "Telepathy Instruments Orchid V はあらゆるコントローラーをオーキッドに変えます",
+  "d": "Telepathy Instruments Orchid V は、Orchid コード シンセを仮想的に再現したもので、フル コード エンジンとサウンド デザインがプラグイン形式で組み込まれています。 The post Telepathy Instruments Orchid V はあらゆるコントローラーを or…"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/kodamo-essencefm-8-0b-firmware-update/": {
+  "t": "Kodamo EssenceFM 8.0b は、より特徴的な FM エンジンと新しいエフェクトを追加します",
+  "d": "Kodamo の無料の EssenceFM 8.0b ファームウェア アップデートは、FM エンジンを改訂し、より急峻なフィルターと 4 つのエフェクトを追加し、モジュレーションを改善し、内蔵シーケンサーの MIDI 同期を拡張します。… 続きを読む Kodamo EssenceFM 8.0…"
+ },
+ "https://synthanatomy.com/2026/11/thomann-cyber-deals-2026-my-top-picks-on-synths-eurorack-drum-machines-and-grooveboxes.html": {
+  "t": "Thomann Cyber Deals 2026: シンセ、ユーロラック、ドラムマシン、グルーヴボックスに関する私のおすすめ (本日終了!)",
+  "d": "Thomann Cyber Deals 2026 は現在オンラインです。ここでは、シンセ、ユーロラック、ドラム マシン、グルーヴボックスなどに関する私のおすすめを紹介します。ラストチャンス！ 11 月はブラック フライデーの月です。まるまる 1 か月間、ショップとプラグイン開発者は…"
+ },
+ "https://cdm.link/modulators-plus/": {
+  "t": "Ableton Live に最適なモジュレーター、ボックスまたは CV (プレゼント付き)",
+  "d": "あなたが持っている他のすべてのものをもっと興味深いものにするものは何ですか？もちろんモジュレーションです。 Max for Cats の Modulators Plus は、今年私のお気に入りのモジュレーション (およびステップ シーケンス) ツールボックスになりました。ボックス内と CV 出力の両方を備え、さまざまな機能を備えています。"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/sinevibes-robotizer-v2/": {
+  "t": "Sinevibes Robotizer v2 は、リズミカルな自己ランダム化リピーター エフェクトを追加します",
+  "d": "Sinevibes Robotizer v2 は、ステップ シーケンスとランダム化されたスタッターを組み合わせて、ドラム、ギター、ループ、その他のオーディオに進化したテンポ同期エフェクトを作成するリズミカルなオーディオ リピーターです。… 続きを読む Sinevibes Rob…"
+ },
+ "https://synthanatomy.com/2026/11/alm-bits-happen-a-digital-wavetable-oscillator-driven-by-an-analog-vco.html": {
+  "t": "ALM Bits Happen: アナログ VCO によって駆動されるデジタル ウェーブテーブル オシレーター",
+  "d": "ALM Bits Happen は、フルアナログ VCO コアとユーザー交換可能な EPROM に保存された波形を搭載した新しい CPU レス 8 ビット デジタル ウェーブテーブル オシレーターおよびモジュレーター モジュールです。ウェーブテーブル オシレーターとシンセサイザーは典型的なものです。"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/midi-room-connects-hardware-synths-on-a-visual-canvas-without-a-daw/": {
+  "t": "MIDI ルームは DAW を使わずにビジュアル キャンバス上でハードウェア シンセを接続します",
+  "d": "MIDI Room は、DAW を使わずにハードウェア シンセ、サンプラー、キーボードを接続する Mac および iPad 用のビジュアル MIDI ルーターです。バージョン 1.2.4 では、保存されたルーティング プリセットと MIDI プログラム チェンジ リコールが追加されました。… 続きを読む MIDI ルーム接続…"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/corenular-is-a-granular-effect-plugin-that-turns-audio-into-evolving-textures/": {
+  "t": "Corenular はオーディオを進化するテクスチャに変えるグラニュラー エフェクト プラグインです",
+  "d": "Corenular は、Windows および macOS 用の粒度の高いエフェクトであり、3 つの追加のグレイン ストリーム、キー認識処理、テンポ同期のリズミカル ゲーティング、およびプリセット ベースのワークフローを備えています。ブラック フライデー オファーにより、価格が半額になります。…"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/sting-algorithmic-acid-sequencer-ios/": {
+  "t": "Sting が iOS にアルゴリズム アシッド シーケンスとカウンターポイントを導入",
+  "d": "Sting は、アシッド ライン、アルペジオ、ベース パート、マルチボイス カウンターポイントを生成する iPhone および iPad のシーケンス インストゥルメントであり、AUv3、MIDI、Ableton Link、Launchpad をサポートしています。… 続きを読む Sting がアルゴリズム アク…"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/linnstrument-app-brings-expressive-instrument-to-ios-mac/": {
+  "t": "LinnStrument アプリは表現力豊かな楽器を iOS、Mac にもたらします",
+  "d": "開発者の Geert Bevin は、タッチに重点を置いたインターフェイスを備えた新しい LinnStrument アプリを、ファームウェア 2.4.0 および表現力豊かな MIDI コントローラーのカスタマイズと開発のための拡張されたオープンソース ツールとともに紹介します。… 続きを読む Li…"
+ },
+ "https://www.synthtopia.com/content/2026/11/30/reverseaudioonline-free-browser-audio-reverser/": {
+  "t": "ReverseAudioOnline はオーディオを反転するための無料のブラウザ ツールです",
+  "d": "ReverseAudioOnline は、短いオーディオ クリップを逆再生するための無料のブラウザ ユーティリティです。オリジナルの音と反転した音を比較し、ソフトウェアをインストールしたりアカウントを作成したりすることなく、結果を WAV ファイルとしてダウンロードします。… 続きを読む"
+ },
+ "https://synthanatomy.com/2026/11/plugin-fatigue-is-real-but-the-black-friday-cyber-monday-2026-deals-arent-over-yet.html": {
+  "t": "プラグイン疲れは現実ですが、2026 年のブラック フライデーとサイバー マンデーのセールはまだ終わっていません",
+  "d": "プラグインへの疲労は高まっていますが、ブラック フライデー/サイバー マンデーのセールはまだ終わっていません。土壇場での発見に興奮するかもしれません。過去数か月間は、プラグインについてレポートするかどうかにかかわらず、プラグインに興味がある人にとっては非常に激しいものでした。"
+ },
+ "https://cdm.link/free-obliterate-2/": {
+  "t": "叫びたい気分ですか？泣いていますか？喜びの叫び？無料の Obliterate 2 は理解しています",
+  "d": "Newfangled Audio のすべてを破壊する Obliterate は、無料で激怒に値する逸品でした。今回、「より幅広い感情パレット」に合わせてまったく新しいバージョンになって戻ってきました。新しい形式の抹消、ノイズを生成する冒涜、モジュールなどを備えています。"
+ },
+ "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html": {
+  "t": "ベリンガー、ドイツの開発センターを37年ぶりに閉鎖",
+  "d": "従業員によると、ベリンガーは 37 年間続いたドイツの開発センター (Wing…) を閉鎖するそうです。過去数か月間、ベリンガーはオープンソース プロジェクトや新製品について数多くの発表を行ってきました。"
+ },
+ "https://synthanatomy.com/2026/11/black-friday-2026-hardware-best-deals-on-synths-drum-machines-and-more.html": {
+  "t": "2026 年のブラック フライデー ハードウェア: シンセ、ドラム マシンなどのお買い得品",
+  "d": "音楽テクノロジー ハードウェア、シンセ、ドラム マシン、ユーロラック モジュール、グルーブボックスなどに関する 2026 年のブラック フライデー セールの概要。ブラックフライデーがやって来ました！そう、一年で最もお買い得な日です。 [...]投稿Bは何でしたか?"
+ },
+ "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html": {
+  "t": "Sonicware ELZ_1 コアが利用可能になりました: コンパクトなシンセの ELZ_1 マルチエンジン シンセ",
+  "d": "Sonicware ELZ_1 コアは、ELZ_1 Play のカラフルなマルチ エンジンをよりコンパクトなデスクトップ インストゥルメントにもたらします: 現在入手可能です アップデート: 新しい Sonicware ELZ_1 コアが現在入手可能です…"
+ },
+ "https://cdm.link/in-moll-reworks-premiere/": {
+  "t": "独占プレミア: マルクス・ゲントナーが 25 年ぶりにクラシック アルバムを再訪",
+  "d": "Markus Guentner の In Moll は、Kompakt のクラシック リリースで 00 年代初頭の「ポップ アンビエント」サウンドを定義した同時代のウルフ ローマン、デッティンガー、ヴォルフガング フォークトと同じ時代を超越した空間に生きています。 25年も経つのか…"
+ },
+ "https://cdm.link/the-best-black-friday-deals-on-music-software-to-shop-right-now/": {
+  "t": "今すぐ購入できる音楽ソフトウェアの最高のブラック フライデー セール",
+  "d": "あらゆる状況にもかかわらず、ブラック フライデーは音楽ソフトウェアやプラグインの年間最大のセール品を買いだめするのに最適な時期です。手作業でコード化され、人間が作り上げた良さを味わうのに最適な時期です。だから助けてあげましょう…"
+ },
+ "https://cdm.link/laurie-spiegel-in-space/": {
+  "t": "ローリー・シュピーゲルのケプラーの宇宙音は地球から一光日で通過しました",
+  "d": "今月初め、NASA のボイジャー 1 号宇宙船は地球から 259 億 200 万 km を超え、光が 24 時間で到達する距離に達しました。今こそ、そのレコードに対するローリー シュピーゲルの貢献を聴く絶好の機会です。"
+ },
+ "https://cdm.link/the-gentle-sounds-of-a-tiny-acoustic-piano-from-denmark/": {
+  "t": "デンマークから届いた小さなアコースティックピアノの優しい音色",
+  "d": "北ヨーロッパでは、厚い雲に覆われて日の光が消えてしまい、日中の時間が灰灰色に溶けて消えてしまうような季節です。それには、快適な快適さが必要です。そしてこれを見てください：いくつかの新しいアコースティック…"
+ },
+ "https://cdm.link/jamaica-suk-producer-dj-and-friend-has-died/": {
+  "t": "プロデューサー、DJ、そして友人のジャマイカ・スクが死去",
+  "d": "昨日、私たちは比類のない音楽の力であるジャマイカ・スークを失いました。これが非常に当てはまっていると言っても過言ではありません。より良い友達になったり、より大きなインスピレーションを与えたりする人はほとんどいません。私の思いは彼女の家族、特に…"
+ },
+ "https://cdm.link/photophore-2-auv3/": {
+  "t": "Photophore 2、12 年かけて開発された 100 オシレーターの iOS/AUv3 群シンセ",
+  "d": "Photophore は、100 個の振動子の群れを、3 次元の生息地を移動する群れとしてレンダリングします。 2014 年に初めて CDM で公開された Taika Systems の機器のバージョン 2 では、iOS での AUv3 サポートが追加され、パラメータ モデルが追加されました。"
+ },
+ "https://cdm.link/nin-live-streaming/": {
+  "t": "ナイン・インチ・ネイルズのファンは約 2000 のライブ録音をストリーミングできるようになりました",
+  "d": "NIN ファンの皆さん、今週は重要な週です。ナイン・インチ・ネイルズのアーカイブは、20 年近くにわたり、1988 年から今日までのライブ ショーを編集してきました。これは現在、1,200 回を超えるコンサートの約 2,000 件の録音に相当します。このサイトはナビゲートするのが楽しいです…"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1VFN3pvQ2lsRm9KQnV0djhOQ0FfQnMtVngtNl90anpLcWtzT1RmSGxrUHhkOC15bTFURGw3VkhxS0c1eS1FdmRBbExLRl9XLXhlbjNBMndndFNuNFV2ZUxEd1ZaT0VXVEdpaXJwYm13UV9aYzAyMWwwWHhLZ0NlYS14QlY?oc=5": {
+  "t": "Nektar が Impact GX49 および GX61 mk3 を発表",
+  "d": "Nektar が Impact GX49 および GX61 mk3 Sonicstate を発表"
+ },
+ "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnBiSk56QVZfb2lGaUlZcjBuSU9fUTNxLXlvV3p6aHZEX3JzODZZWDBmQkRTMS1XNTJNN0JDbGh4NmpvZm81UVhkdXRxUWt6UHVJZnFtWVVDdEtvbjgtOW9JQlhMV3dBcmJmc2NTZ1JwbmFraUNZdFBISEhrb0NyWXdyMjhHczJIbDRUYVBrbDFjRVg3bmc?oc=5": {
+  "t": "Ready2Mix Studio Reverb Free IR プラグイン By Yoad Nevo",
+  "d": "Ready2Mix Studio Reverb Free IR プラグイン By Yoad Nevo Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMirAFBVV95cUxPT05KVXBQenhjOHZiU2NKcm9heEdTWDNNUW9rRkJXMlV1dEZwdFdsb3JsSFI3d3h0X0FtSkpGcmp6V3BEemkxanhoN1pjRnBIZ0w5VTBqWDAybUNCaVQ2cG5ybnRyQ3Yzemo5RUZpN3RZZEZtMTNqS1QtSDlfVXk5bWl3WmdqZ1dia21ZeFNvNTJpQTBUVmVCVXZhYVFtdHVVM0NaT1RaRk53LWo1?oc=5": {
+  "t": "SonicState アーカイブの最も面白いユーザー レビュー: オーバーハイム マトリックス 6",
+  "d": "SonicState アーカイブの最も面白いユーザー レビュー: Oberheim Matrix 6 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMidEFVX3lxTE93QnhLZVBVcm5yaEx1VjAwdGZQYml0akJjXzBwTnR0VjRhVmd3U3Z3VkEyYW9ubDFfTnhfTXlhd181c2x4T0tnRHlndGJ6eFBrNXBFTlVVblJSWWpEWklINFlKTmlXRjcxYnZPY0lpaDFLUG1Y?oc=5": {
+  "t": "Waves が ILLUGEN 2.5 をリリース",
+  "d": "Waves が ILLUGEN 2.5 Sonicstate をリリース"
+ },
+ "https://news.google.com/rss/articles/CBMieEFVX3lxTFB0bk9BMlJoX0k5Zkx6RlgwakNGb3RsSWNGa0tBSkdpTFprZ0I3b1RsaVFxTU1mZmZ0QjdhRjNRS0ZSc3lDSHB5LXM5YWpiMWFWZ2p4a1ZiQWlWbjZoTGc1Q0Y0b24xUC1MN2g2TUU4TEZtM0c4MUZ4dg?oc=5": {
+  "t": "VSL が Vienna Performer をリリース",
+  "d": "VSL が Vienna Performer Sonicstate をリリース"
+ }
+}
