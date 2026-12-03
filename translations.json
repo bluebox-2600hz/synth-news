@@ -750,5 +750,45 @@
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQVTJQTTJjTTdRV3BVbU9JSjFmSHl4a19ZRThZRGxwbjBZS2pPcHU4NWM0d0dDQVE1eTBCMUtuUEowQUduSEFjLTl4NjQ4eHJ4LXA1US12bkk3bU8zQnB4RHBGaXRkMFVHelRBSjBoejV5ZkFPYjJnT052NzdDNEZvSkZxRFUxS3VFQmxz?oc=5": {
   "t": "ヤマハオリジナルチップを使用したハードウェアFMシンセ",
   "d": "ハードウェアFMシンセはヤマハオリジナルチップSonicstateを使用"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSWlDRXdacFgwajhIeElLMkd0NzlzMnhzUEdSeVFUMnBvVWdrdDZQWUcxYkhMR2RMTWMyWk5lZEJCTTBwbHY4M1ppMUNRVVMzaW5BNFowVnZnc3BWZEJwNEUwODdHQ2tUNWh5UGNqU1owMjVNc3l5Uld1VndBWDBQN1AxVngtdFA5anRV?oc=5": {
+  "t": "VAV X-WAVE を使用したホリデー モジュール レシピ",
+  "d": "VAV X-WAVE Sonicstate を使用したホリデー モジュール レシピ"
+ },
+ "https://synthanatomy.com/2026/12/isla-electronics-vanix.html": {
+  "t": "Isla Electronics VANIX: 最初のヤマハ AN1X シンセサイザー エミュレーションが利用可能になりました",
+  "d": "Isla Electronics VANIX は、1997 年に発売された人気のデジタル キーボード シンセサイザーである Yamaha AN1X の新しい最初のエミュレーションです。 1997年に発売され、今なお根強い人気を誇るデジタルシンセサイザー、ヤマハAN1X。 [...] Tの一人として…"
+ },
+ "https://www.synthtopia.com/content/2026/12/03/unsoniq-adds-a-new-editor-librarian-and-multitimbral-controller-for-the-ensoniq-esq-1/": {
+  "t": "Unsoniq、Ensoniq ESQ-1 に新しいエディター、ライブラリアン、マルチティンバー コントローラーを追加",
+  "d": "Unsoniq は、Ensoniq ESQ-1 のエディター、ライブラリアン、およびマルチティンバー コントローラーであり、Mac バージョンと iPad バージョンがあります。グラフィカルなパッチ編集、バンク管理、9 パートのセットアップ、共有可能なプログラムタグ形式が追加されています。…読む…"
+ },
+ "https://www.synthtopia.com/content/2026/12/03/reverie-turns-your-mobile-phone-into-a-tp-7-inspired-music-player/": {
+  "t": "Reverie はあなたの携帯電話を TP-7 風の音楽プレーヤーに変えます",
+  "d": "Reverie は、トラックをスクラブしたり、テンポ、ピッチ、リバーブを調整したりするための、TP-7 からインスピレーションを得た触覚的なホイールを備えた iOS および Android 用の音楽プレーヤーです。最近のアップデートでは、プレイリスト、フォルダーのインポート、Navidrome ストリーミングが追加されました。…読む…"
+ },
+ "https://www.synthtopia.com/content/2026/12/03/mars-lets-you-check-your-mix-on-a-phone-speaker-in-real-time/": {
+  "t": "MARS を使用すると、電話のスピーカーでミックスをリアルタイムで確認できます",
+  "d": "MARS は、USB 経由で Mac DAW から iPhone、iPad、または Android デバイスにオーディオをルーティングする無料アプリで、ファイルをエクスポートせずに、電話機の内蔵スピーカーからミックスがどのように聞こえるかを確認できます。… 続きを読む MARS で…"
+ },
+ "https://cdm.link/the-best-cyber-week-deals-on-music-gear-but-also-1970s-shopping-music/": {
+  "t": "最高のサイバーウィークでは、音楽機器だけでなく、1970 年代の音楽ショッピングもセールです",
+  "d": "ここにいる私たちは全員ミュージシャンです。特に急いでいる人はいません。したがって、自分用やギフト用にバーゲン ショッピングを計画している場合は、「ブラック フライデー」または「サイバー ウィーク」の方が気になるでしょう。先週のおすすめソフトウェアは次のとおりです。"
+ },
+ "https://www.gearnews.com/isla-electronics-vanix-the-an1x-returns/": {
+  "t": "Isla Electronics VANIX: AN1x が帰ってきた!",
+  "d": "ASYX に続いて、ヤマハ初の仮想アナログ シンセサイザーである AN1x のソフトウェア エミュレーションである VANIX が登場しました。それは的中していますか？ The post Isla Electronics VANIX: AN1x が帰ってきた!最初に gearnews.com に掲載されました。"
+ },
+ "https://www.matrixsynth.com/2026/12/novation-peak-arturia-polybrute-ode-to.html": {
+  "t": "Novation Peak & Arturia PolyBrute - 「Ode To A Friend」ライブ",
+  "d": "LFOstore によるビデオアップロード \"このビデオでは、ニック・クリメンコが Arturia PolyBrute と Novation Peak をリンクして演奏しています。Peak が PolyBrute (MIDI 経由) から再生されると、Morphee から Peak の Mod ノブ 1&2 をオンにして、その後再生することができます。"
+ },
+ "https://www.matrixsynth.com/2026/12/unsoniq-editor-and-librarian-for.html": {
+  "t": "Unsoniq — Ensoniq ESQ-1 (Mac および iPad) のエディターおよびライブラリアン",
+  "d": "開発者経由で Unsoniq がアップロードしたビデオ: 「私は、Mac および iPad 用の Ensoniq ESQ-1 用のエディター、ライブラリアン、マルチティンバー コントローラーである Unsoniq をリリースしました。これは、スタンドアロンで、Logic Pro の AUv3 プラグインとして実行されます。Th…"
+ },
+ "https://news.google.com/rss/articles/CBMif0FVX3lxTE9hcTFuUEViakl5azlTOWdfdVhMMEZyVFY1MkJuSXEzNm5xaXVUOVpDNWtkWW8wbHpTVWduVEl3R0k4ZGxGbmlqR3llVDBlVHZuVm5ETEhhNDdKUkFLRmo2SWRua3hyME0yeVpRTEVtbndhdDZoUG9pbUppWDhqNlk?oc=5": {
+  "t": "XOR エレクトロニクス NerdSEQ V3.03 アップデート",
+  "d": "XOR エレクトロニクス NerdSEQ V3.03 アップデート Sonicstate"
  }
 }
