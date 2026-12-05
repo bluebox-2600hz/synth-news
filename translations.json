@@ -1110,5 +1110,37 @@
  "https://www.gearnews.com/fpga-oscillators-synth/": {
   "t": "FPGA オシレーター: 音の速度",
   "d": "FPGA 発振器が他のデジタル発振器とどのように異なるかについて興味がありますか?速度が音にどのような影響を与えるかを調べて、一緒に深く掘り下げてみましょう。この投稿「FPGA オシレーター: 音の速度」は、gearnews.com に最初に掲載されました。"
+ },
+ "https://cdm.link/as-eu-eases-its-rules-small-shippers-should-worry-more-about-usa-again/": {
+  "t": "EUが規則を緩和するにつれ、小規模荷主は米国についてもっと心配する必要がある（再び）",
+  "d": "当初の懸念にもかかわらず、ヨーロッパにおける包装コンプライアンスへの対応にとっては、今ではほとんど良いニュースとなっています。それについてはさらに詳しく述べますが、なぜトランプ政権提案の規則がより懸念されるのか、そして米国の読者はどのようにコメントしたいと思うでしょうか。"
+ },
+ "https://www.synthtopia.com/content/2026/12/05/groove-os-3-0-turns-m-vave-fm-1-into-a-standalone-groovebox-with-optional-ipad-screen/": {
+  "t": "Groove OS 3.0 は M-VAVE FM-1 をスタンドアロンの Groovebox に変え、オプションの iPad スクリーンも搭載",
+  "d": "Groove OS 3.0 は、M-VAVE FM-1 にソング モードとシーンベースのシーケンスを追加し、さらに曲のミキシング、エフェクト、エクスポート用の無料の iPhone および iPad Studio アプリも追加しました。… 続きを読む Groove OS 3.0 は M-VAVE FM-1 をスタンドアロンに…"
+ },
+ "https://www.synthtopia.com/content/2026/12/05/audio-modeling-swam-percussion-designer-uses-physical-modeling-to-create-percussion/": {
+  "t": "オーディオ モデリング SWAM パーカッション デザイナーは物理モデリングを使用してパーカッションを作成します",
+  "d": "Audio Modeling の SWAM Percussion Designer は、物理モデリングを使用して表現力豊かな打楽器をリアルタイムで作成します。7 つのパフォーマンス マクロと、レゾナンス、マテリアル、ストライクを形成するための詳細なコントロールを備えています。"
+ },
+ "https://www.synthtopia.com/content/2026/12/05/steve-dudas-shrub-adds-drum-machine-303-bass-synth-and-smk-37-support/": {
+  "t": "Steve Duda の SHRUB にドラムマシン、303 ベースシンセ、SMK-37 サポートが追加",
+  "d": "Xfer Records の M-VAVE FM-1 用無料 SHRUB ファームウェアには、12 ボイス ドラム マシン、303 スタイルのベース シンセ、USB MIDI ホストが追加され、M-VAVE の SMK-37 Pro および Elite キーボードのサポートが追加されます。… 続きを読む Steve Duda の SHRUB がドラム Mac を追加…"
+ },
+ "https://www.matrixsynth.com/2026/12/poly-800-sh-101-tr-707-live-jam-roland.html": {
+  "t": "Poly-800、SH-101、TR-707 ライブジャム | Roland Space Echo & Revox Tape",
+  "d": "BellaBellによるビデオアップロード「ワンテイクで録音されたライブシンセジャム。コードメモリーモードのコルグPoly-800は指1本でフルコードを演奏し、ローランドRE-201スペースエコーを供給し、SH-101はベースを押さえ、TR-707…"
+ },
+ "https://www.matrixsynth.com/2026/12/stop-buying-modules-start-connecting.html": {
+  "t": "モジュールの購入をやめてください。接続を開始します |パッチラボ02",
+  "d": "_marcozoppi によるビデオアップロード あなたの VCO は同じように聞こえるかもしれません - パッチ ラボ 01 も参照してください。 「このビデオで聞こえるすべてのものは 2 つの正弦波から来ています [ほぼ..] パッチ ラボ 02 では、複雑で進化するユーロラック パッチを 2 つの波形から構築しています。"
+ },
+ "https://www.matrixsynth.com/2026/12/buchla-music-easel-improvisation.html": {
+  "t": "Buchla ミュージック イーゼルの即興演奏",
+  "d": "synthemodulaire によるビデオのアップロード"
+ },
+ "https://www.synthtopia.com/content/2026/12/05/free-app-remotefm1-brings-fm-1-synths-to-ipad-iphone-mac/": {
+  "t": "無料アプリ RemoteFM1 が FM-1 シンセを iPad、iPhone、Mac にもたらします",
+  "d": "RemoteFM1 は、M-Vave FM-1 のコミュニティ ファームウェアを iPhone、iPad、Mac に提供します。スタンドアロンおよび AUv3 操作、USB または Bluetooth 経由のハードウェア制御、MIDI コントローラーのサポートを備えています。 続きを読む 無料アプリ、RemoteFM1…"
  }
 }
