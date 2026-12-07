@@ -1378,5 +1378,49 @@
  "https://www.gearnews.com/win-a-universal-audio-volt-2-max-xmas-raffle/": {
   "t": "Universal Audio Volt 2 Max を獲得しましょう – クリスマス抽選会!",
   "d": "クリスマス抽選会が帰ってきました！今年は、Universal Audio Volt 2 Max オーディオ インターフェイスが当たります。質問に答えて勝ちましょう！ The post Universal Audio Volt 2 Max が当たる - クリスマス抽選会!最初に gearnews.com に掲載されました。"
+ },
+ "https://www.gearnews.com/kv331-audio-synthmaster-2-deal/": {
+  "t": "KV331 Audio SynthMaster 2 は 1 週間無料です!",
+  "d": "KV331 Audio では、SynthMaster 2 を 1 週間無料で提供しています! Mac、Windows、iOS 対応の強力なハイブリッド ソフトウェア シンセを早めのクリスマス プレゼントとして手に入れましょう! KV331 Audio SynthMaster 2 の投稿は 1 週間無料です!真っ先に現れたのは…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/": {
+  "t": "SynthMaker Filament は、実際の回路シミュレーションを備えたブラウザベースのモジュラー シンセサイザーです",
+  "d": "SynthMaker Filament は、回路シミュレートされたモジュール、自動演奏 Kestrel ケース、ハードウェアにインスピレーションを得た設計を探求するガイド付きレッスンを備えた、ブラウザーで再生可能なモジュラー シンセサイザーです。… 続きを読む SynthMaker Filament は…"
+ },
+ "https://synthanatomy.com/2026/12/synthmaster-2-kv331-audio-s-flagship-synth-plugin-is-free-desktop-ios-for-one-week.html": {
+  "t": "Synthmaster 2: KV331 Audio のフラッグシップシンセプラグインは 1 週間無料 (デスクトップ/iOS)",
+  "d": "Synthmaster 2 のフルバージョンを 1 週間限定で無料でダウンロードできます: KV331 Audio のかつての主力マルチエンジン シンセサイザー プラグインです。 2 年前、KV331 Audio は人気のマルチエンジン シンセサイザー プラグイン Synthm を置き換えました。"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/": {
+  "t": "無料のポリフォニック ピッチ エディター、PitchNet 1.0 が利用可能になりました",
+  "d": "Session Loops の無料のオープンソース PitchNet 1.0 は、ボーカル チューニング ツール、ニューラル再合成、クラシック DSP エンジンとともに、コードやアンサンブルの個々のノートを編集します。… 続きを読む 無料のポリフォニック ピッチ エディター、PitchNet 1…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/free-six-operator-fm-synthesizer-psorvia-fm-designed-to-make-fm-easy/": {
+  "t": "無料の 6 オペレーター FM シンセサイザー、PSOrvia FM、FM を簡単にするように設計",
+  "d": "Petit Souris PSOrvia FM 1.0.1 は、32 のアルゴリズム、カスタム ルーティング、ステップ シーケンサー、1,153 のプリセットを備え、macOS、Windows、Linux をサポートする無料の 6 オペレーター FM シンセサイザーです。… 続きを読む 無料の 6 オペレーター FM シンセサイザー…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/soundedit-1-4-adds-sampler-focused-loop-editing-and-batch-conversion/": {
+  "t": "SoundEdit 1.4 はサンプラーに重点を置いたループ編集とバッチ変換を追加",
+  "d": "Audiofile Engineering の SoundEdit 1.4 は、永続的なサンプラー ループ メタデータ、バッチ変換ツール、およびハードウェア サンプラー用のサウンド準備のサポートを備えた Mac オーディオ エディターを更新します。… 続きを読む SoundEdit 1.4 サンプルを追加…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/korg-sq-1-mkii-adds-midi-in-transposition-custom-scales/": {
+  "t": "KORG SQ-1 mkII に MIDI イン、トランスポーズ、カスタム スケールを追加",
+  "d": "KORG SQ-1 mkII は、デュアル CV/GATE 出力と実践的なパフォーマンス コントロールを維持しながら、MIDI IN、USB-C、リアルタイム トランスポーズ、カスタム スケールを備えたコンパクトな 2 x 8 ステップ シーケンサーをアップデートします。… 続きを読む KORG SQ-1 mkII…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/terminal-vst-instant-8-sampler-sequencer/": {
+  "t": "Terminal VST Instant 8 はサンプリング、FM ドラム、ループ スライシングを組み合わせます",
+  "d": "Terminal VST Instant 8 は、Windows および macOS 向けのサンプル再生、FM ドラム合成、自動ループ スライス、再合成、トラックごとのエフェクトを組み合わせた 8 トラック サンプラーおよびステップ シーケンサーです。… 続きを読む Terminal V…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/spacekidlabs-intros-three-free-plugins-bird-gendy-granular-drums/": {
+  "t": "SpaceKidLabs が 3 つの無料プラグインを紹介: BIRD、GENDY、Granular Drums",
+  "d": "SpaceKidLabs は 3 つの無料 macOS プラグインをリリースしました。BIRD、物理モデリング シンセです。 GENDY、確率的波形計測器。 … 続きを読む SpaceKidLabs の紹介…"
+ },
+ "https://www.synthtopia.com/content/2026/12/07/kasser-synths-dapsg-pairs-two-real-sn76489-chips-for-stereo-chiptune-synthesis/": {
+  "t": "Kasser シンセ DAPSG は、ステレオ チップチューン合成用に 2 つの本物の SN76489 チップをペアにします",
+  "d": "Kasser Synths の手作り DAPSG は、アルペジエーター、モジュレーション、MIDI 入力、SD カード VGM プレーヤーを備えたステレオ楽器に 2 つの本物の SN76489 サウンド チップを搭載しています。… 続きを読む Kasser Synths DAPSG ペア 2 つの本物の SN76489 チップ…"
+ },
+ "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDJub1NqUXROZHE2ZVozNnM0Q2VhLUpQVVhqRWZrb0RrYkZ1WmRueW0zRkFsZTcwX3d5VXRXdlZTY0RiQUZCNnJlM1ZyZWF4TkdSVnpJYmp4NlFEWmNtcU91YTNyTDRVelhyTDJiMW9nNEl0Nkk2Zk90TU5TMk1TcjgtRWpIc1ZvQ3ZFc3pjbnd5VmM?oc=5": {
+  "t": "Hydrasynth Deluxe Oxygène 50 周年記念エディション",
+  "d": "Hydrasynth Deluxe Oxygène 50 周年記念エディション Sonicstate"
  }
 }
