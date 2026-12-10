@@ -2022,5 +2022,45 @@
  "https://www.matrixsynth.com/2026/12/fee-jp8k-roland-jp-8000-inspired.html": {
   "t": "JP8k Roland JP-8000 Inspired Synthesizer for iPad - アプリ不要",
   "d": "開発者経由: 「サンタさんを待つ間、ちょっと早めのクリスマス プレゼントです。JP8k シンセサイザーは iPad 用に作られた GUI を備えていますが、すべてのマルチタッチ スクリーンで動作します。Web アプリとしてインストールするか、ブラウザで実行してください。"
+ },
+ "https://www.matrixsynth.com/2026/12/the-polybrute-12-sounds-he-cant-stop.html": {
+  "t": "Polybrute 12 サウンドの演奏をやめられない!",
+  "d": "ARCZ によるビデオアップロード「私が大好きな Polybrute 12 を使ったちょっとしたサウンド操作です。使用されているサウンド パッチは Scott McAuley の Lustral vol 1 サウンド バンクからのものです。私のビデオとサウンドが気に入ったら、ぜひチェックしてください…"
+ },
+ "https://www.matrixsynth.com/2026/12/polyend-medusa-justin-maxwell-firmware.html": {
+  "t": "Polyend Medusa Justin Maxwell ファームウェア 5.0.58 303 エミュレーション",
+  "d": "TB303 code404.com/medusa によるビデオのアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/how-to-play-circuit-bent-fm-pss-synths.html": {
+  "t": "SMMP による Circuit Bent FM PSS シンセを演奏する方法",
+  "d": "この投稿に 2 番目のビデオを追加しました。"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/the-analog-resistance-manifesto-a-digital-representation-is-not-the-thing-itself/": {
+  "t": "アナログ抵抗宣言: デジタル表現そのものが重要なわけではない",
+  "d": "楽器デザイナーのレオン・ディーワンは、デジタル表現が物理的な経験に取って代わることができるという仮定に異議を唱え、アナログ システムの予測不可能性を擁護しながら、アナログ システムを拡張するデジタル ツールを採用しています。"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/": {
+  "t": "Bitwig Studio 6.2 がイベント モジュレーター、ステム分離、ARA 2 を備えたパブリック ベータ版に登場",
+  "d": "Bitwig Studio 6.2 は、イベント レベルのモジュレーション、組み込みのステム分離、ARA 2 クリップ編集、トラック プリセット、拡張されたステム ミキシングとエクスポート ワークフローに加え、Linux の機能強化を備えたパブリック ベータ版に入ります。… 続きを読む Bitwig Stud…"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/": {
+  "t": "Erica Synths Bullfrog Mix が Bullfrog エコシステムを完成",
+  "d": "Erica Synths は、オンボード ディレイとリバーブ、マスター コンプレッサー、DJ スタイルのフィルタリング、デュアル ヘッドフォン出力を備えた 4 チャンネル パフォーマンス ミキサーで Bullfrog インストゥルメント ファミリを完成させます。… 続きを読む Erica Synths…"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/add-an-external-audio-input-to-the-m-vave-fm-1-for-20/": {
+  "t": "20 ドルで M-VAVE FM-1 に外部オーディオ入力を追加",
+  "d": "20 ドルの USB ハードウェア回避策により、M-VAVE FM-1 に外部オーディオ入力が追加され、ライブ粒度処理、外部シンセ エフェクト、その他のサウンド デザインの可能性への扉が開かれます。… 続きを読む 外部オーディオ入力の追加…"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork/": {
+  "t": "Audial Synth が無料のオープンソース Vital Fork に AI 再合成を追加",
+  "d": "Audial Synth は、Vital の無料の GPLv3 フォークで、Audial がホストする Resynth エンジンを使用してワンショット サンプルを編集可能なシンセ プリセットに変換します。このプラグインは macOS と Windows で利用できます。… 続きを読む Audial Synth が AI 解像度を追加…"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/the-week-in-synths-for-november-30-december-6-2026/": {
+  "t": "2026 年 11 月 30 日から 12 月 6 日までのシンセ週間",
+  "d": "11 月 30 日から 12 月 6 日までを振り返る: FM-1 ファームウェア、実験的シンセ、制作ツール、クラシック ハードウェアの復活に関する 51 件の新しいストーリーに加え、その週で最も話題になった投稿とアーカイブ アクティビティを掲載します。… 続きを読む 今週…"
+ },
+ "https://www.synthtopia.com/content/2026/12/09/10-instrumental-electronic-music-albums-for-the-holidays-that-wont-chase-off-your-relatives-and-one-that-might/": {
+  "t": "親戚に追われないホリデー用のインストゥルメンタル電子音楽アルバム 10 枚 - もしかしたらそうなる可能性もある 1 枚",
+  "d": "死ぬほど演奏されたホリデー ソングの代替曲をお探しですか?これらのエレクトロニックでほとんどがインストゥルメンタルのアルバムは、集まりに冬の雰囲気をもたらし、暖炉のそばで静かな夜を過ごしたり、雪の降る窓辺で音楽を聴いたりします。"
  }
 }
