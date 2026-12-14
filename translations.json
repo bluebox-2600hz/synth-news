@@ -2802,5 +2802,25 @@
  "https://www.synthtopia.com/content/2026/12/13/steve-reichs-electric-counterpoint-on-m-vave-fm-1/": {
   "t": "Steve Reich の M-VAVE FM-1 によるエレクトリック カウンターポイント",
   "d": "Steve Reich のエレクトリック カウンターポイントは、Cubase からの MIDI コントロールを使用して、Shrub ファームウェアを実行する M-VAVE FM-1 で実行されます。… 続きを読む Steve Reich の M-VAVE FM-1 でのエレクトリック カウンターポイント"
+ },
+ "https://synthanatomy.com/2026/12/supercritical-redshift-6-desktop-analog-poly-synth-with-demon-core-and-mpe.html": {
+  "t": "超臨界 Redshift 6: デスクトップ アナログ ポリシンセがファームウェア 2.0 で Delta Wave DCO エンジンを取得",
+  "d": "Supercritical Redshift 6: ファームウェア 2.0 の革新的な Delta Wave DCO エンジンは、ポリシンセをまったく新しい次元のアナログ合成に導きます。 2024 年に超臨界シンセサイザーが Redshift 6 を発表したとき、シンセサイザーは…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/audiothing-introduces-patchyard-modular-instrument-and-effects-rack/": {
+  "t": "AudioThingがPatchyardモジュラーインストゥルメント＆エフェクトラックを発表",
+  "d": "AudioThing の Patchyard は、モジュラー シンセサイザー、シーケンサー、エフェクト ラックを 100 以上のモジュール、プラグイン ホスティング、デスクトップおよび iOS 用のバージョンと組み合わせています。このソフトウェアは現在早期アクセスで利用可能です。… 続きを読む…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/crux-combines-six-synthesis-engines-multisampling-deep-modulation-in-ios-synth/": {
+  "t": "CRUX は iOS シンセの 6 つの合成エンジン、マルチサンプリングとディープ モジュレーションを組み合わせます",
+  "d": "Marek Dendes の CRUX は、iPhone および iPad 用のスタンドアロンおよび AUv3 インストゥルメントで 6 つの合成エンジン、マルチサンプリング、ディープ モジュレーション、エフェクト、オーディオ録音を組み合わせています。… 続きを読む CRUX は、6 つの合成エンジン、マルチ…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/strange-eight-adds-a-mixing-desk-to-elektron-digitakt-digitone/": {
+  "t": "Strange Eight が Elektron Digitakt と Digitone にミキシング デスクを追加",
+  "d": "Strange Eight は、Elektron の Digitakt、Digitakt II、および Digitone II 用の Mac ミキシング デスクで、トラックごとのドライブ、EQ、コンプレッションに加え、ハードウェアから制御される 8 つのセンド エフェクトを追加します。… 続きを読む Strange Eight Adds A M…"
+ },
+ "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/": {
+  "t": "Noaidi はオープンハードウェア 32 ボイス FPGA シンセサイザー (初見)",
+  "d": "Noaidi は、FPGA を中心に構築された 32 ボイスの仮想アナログ シンセサイザーで、ボイスごとに 8 つのオシレーター要素とデュアル フィルターを備えています。そのハードウェア設計、ファームウェア、サウンド エンジンはオープンです。… 続きを読む Noaidi はオープンハードです…"
  }
 }
