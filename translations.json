@@ -2822,5 +2822,177 @@
  "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/": {
   "t": "Noaidi はオープンハードウェア 32 ボイス FPGA シンセサイザー (初見)",
   "d": "Noaidi は、FPGA を中心に構築された 32 ボイスの仮想アナログ シンセサイザーで、ボイスごとに 8 つのオシレーター要素とデュアル フィルターを備えています。そのハードウェア設計、ファームウェア、サウンド エンジンはオープンです。… 続きを読む Noaidi はオープンハードです…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/universal-audio-opens-luna-to-community-built-tools-with-ua-universe/": {
+  "t": "Universal Audio、UA Universe で LUNA をコミュニティ構築ツールに開放",
+  "d": "Universal Audio は、LUNA ユーザーが無料の DAW を拡張し、インストールされているプラグインと接続するカスタム アドオンを構築、共有、発見できるプラットフォームである UA Universe のパブリック ベータ版をオープンしました。… 続きを読む Universal Audio…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/modbap-tape-theory-brings-vhs-cassette-and-reel-to-reel-wear-into-a-plug-in/": {
+  "t": "Modbap テープ理論により、VHS、カセット、オープンリールの摩耗をプラグインに組み込む",
+  "d": "Modbap の Tape Theory プラグインは、追加のバイアスとノイズ コントロールを使用して、単一のコントロールを使用して、安定したテープ再生と、ますます使い古される VHS、カセット、オープン リール サウンドの間を移動します。… 続きを読む Modbap Tape Theory…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/light-reft-octopus-eight-port-midi-interface-usb-hub/": {
+  "t": "Light Reft OCTOPUS は 8 ポート MIDI インターフェースおよび USB ハブです",
+  "d": "Light Reft の OCTOPUS は、8 つの独立した DIN MIDI 出力、デュアル USB-C ホスト/デバイス ポート、スタンドアロン MIDI スプリッター機能をハードウェアベースのスタジオ向けのコンパクトなインターフェイスに組み合わせています。… 続きを読む Light Reft OCTOPUS I…"
+ },
+ "https://www.matrixsynth.com/2026/12/minimoog-prophet-6-analog-synthesizer.html": {
+  "t": "minimoog & prophet-6 / アナログシンセサイザー即興演奏",
+  "d": "itramtal によるビデオアップロード「Moog Minimoog Model D と Sequential Prophet-6 をフィーチャーしたアナログ シンセサイザーの即興演奏。Prophet-6 は常に進化するアルペジオの基盤を作成し、Minimoog は経験をもたらします。"
+ },
+ "https://www.matrixsynth.com/2026/12/pandemonoizium-norns-script-by-spike.html": {
+  "t": "pandemoNOIZium - パーカッショニスト SPIKE によるノルン スクリプト",
+  "d": "thenoiztemple によるビデオアップロード 「これは当初、ニンテンドー DS カートのエレクトロプランクトンとヒエロニムス・ボスの絵画「快楽の園」の地獄絵からインスピレーションを受けました。」v2.0 · SPIKE the Perc によるノルン スクリプト…"
+ },
+ "https://www.matrixsynth.com/2026/12/erica-synths-elektor-formant-test-drive.html": {
+  "t": "Erica シンセ - Elektor Formant - テストドライブ",
+  "d": "Tumeni Knobs によるビデオアップロード 「これは、Erica Synths による Elektor Formant シンセサイザーの簡単な「テストドライブ」デモです。DIY キットとしてのみ入手可能で、つい最近組み立てを完了したところです。ビデオはかなり粗いですが、…"
+ },
+ "https://www.matrixsynth.com/2026/12/psychedelic-trap-meditation-1484.html": {
+  "t": "サイケデリック トラップ メディテーション [1484]",
+  "d": "Buchla Explorations (Demut Wesen) によるビデオアップロード「Buchla Easel Command [1484] 00:00 Trap 03:52 Meditation からのすべてのシンセ音」"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/giorgio-sancristoforo-synthesizes-cinema-with-sa-mere/": {
+  "t": "ジョルジョ・サンクリストフォロ、映画と「サ・メール」を融合",
+  "d": "実験的なソフトウェア シンセサイザーとバーチャル スタジオで知られるジョルジオ サンクリストフォロ氏は、AI によって生成された 85 分の長編映画「サ メール」を制作し、12 月 20 日にオンライン公開される予定です。… 続きを読む ジョルジオ サンクリストフォロ…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/free-physically-modeled-concert-piano-resonant-grand-for-mac-windows/": {
+  "t": "無料の物理モデルのコンサート ピアノ、Resonant Grand、Mac および Windows 用",
+  "d": "Resonant Grand は、リアルタイムの物理モデリング、18 のプリセット、調整可能なマイク、および応答を形成するための詳細なコントロールを使用する、無料の Windows および macOS 仮想コンサート ピアノです。 続きを読む 無料の物理モデリング…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/": {
+  "t": "Boberg 700 が希少な Buchla 700 をソフトウェアとして復活",
+  "d": "Boberg 700 は、Don Buchla の 1987 年デジタル シンセサイザーを、FM 合成、チェビシェフ ウェーブシェイピング、マルチティンバー コントロール、複雑なシーケンサー システムを備えた現代の Mac 用の macOS インストゥルメントとして再現しました。… 続きを読む Boberg 700 Brin…"
+ },
+ "https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/": {
+  "t": "超臨界 Redshift 6: 2.0 ファームウェア アップデートにより Delta Wave DCO エンジンが導入",
+  "d": "Supercritical Redshift 6 は 2.0 への新しいアップデートを取得し、新しい Delta Wave DCO エンジンが導入されました。超臨界 Redshift 6: 2.0 ファームウェア アップデートで Delta Wave DCO エンジンが導入されるという記事は、 最初に gearnews.com に掲載されました。"
+ },
+ "https://www.matrixsynth.com/2026/12/movement-computer-systems-drum-computer.html": {
+  "t": "ムーブメント コンピューター システム ドラム コンピューター MKII 完全復元 & eMOTION - エミュレートされたムーブメント",
+  "d": "Lek Trix Discotheque Services によるビデオアップロード「この復元されたパーカッション コンピューター MCS MK11 でちょっと遊んで」上記のものを見つけて、以下のデモを探していましたが、見つかりませんでした。そのため、それが何であるかを聞くまで待つ必要があります…"
+ },
+ "https://www.matrixsynth.com/2026/12/12132026-e-mu-modular-by-exclusively.html": {
+  "t": "2026 年 12 月 13 日 Exclusively Analogue UK による E-mu モジュラー",
+  "d": "バッチによるビデオアップロード「サンプル＆ホールドによるパッチ」。 2026 年 12 月 13 日 Exclusively Analogue UK による E-mu モジュラー [02] ビデオ アップロード (batchas による) 「サンプル & ホールドによって駆動されるパッチ。外部エフェクトはありません。」"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/dwgs-8000-turns-the-m-vave-fm-1-into-a-dw-8000-style-synth/": {
+  "t": "DWGS-8000 は M-VAVE FM-1 を DW-8000 スタイルのシンセに変身させます",
+  "d": "Conte Audio Lab の無料 DWGS-8000 ファームウェアは、M-VAVE FM-1 を 512 のプログラム、アルペジエーター、ユークリッド シーケンス、ブラウザー ベースのエディターを備えた 8 ボイスのデジタル波形シンセに変換します。… 続きを読む DWGS-8000 Tu…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/emotion-movement-systems-mcs-ii-drum-machine-emulator/": {
+  "t": "eMOTION はヴィンテージムーブメントシステム MCS-II ドラムマシンを再現します",
+  "d": "eMOTION は、ヴィンテージ Movement Systems MCS-II ドラム マシンを、オリジナルのファームウェア、新しいシーケンサー ROM、カスタマイズ可能なサンプル ボイスを備えた Windows および Linux アプリケーションとして再作成します。… 続きを読む eMOTION は、…"
+ },
+ "https://www.matrixsynth.com/2026/12/he-turned-launch-control-xl3-into-synth.html": {
+  "t": "彼は Launch Control XL3 をシンセプログラマーに変えました",
+  "d": "Starsky Carr と Novation によるビデオアップロード「Novation Launch Control XL 3 は、DAW、ソフト シンセ、Dreadbox Nymphes や Modal Cobalt5S などの最新のハードウェア、さらには 80 年代のクラシック シンセでも使用できます。"
+ },
+ "https://www.matrixsynth.com/2026/12/sunday-haze-relaxing-analog-syntheziser.html": {
+  "t": "Sunday Haze - リラックスできるアナログ シンセサイザー ジャム - #sequential Fourm",
+  "d": "RandomVoltage によるビデオアップロード「Sunday Haze - アナログ シンセサイザー ジャム ご覧いただきありがとうございます。」「セットアップ Arturia Minifreak- Drone Moog mother32- Bass Arp2600 - ノイズ FX プラス リングモード トーン Arp2500 (ユーロラック) - ノイズ リズム シーケンス…"
+ },
+ "https://www.matrixsynth.com/2026/12/big-in-japan-alphaville-yamaha-montage.html": {
+  "t": "日本のビッグ - Alphaville - Yamaha Montage と Prophet 6",
+  "d": "jami.m によるビデオのアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-prophet-rev2-presets-genesis.html": {
+  "t": "Sequential Prophet Rev2 プリセット | GENESIS Vol.2 | 128のアナログサウンド",
+  "d": "ULTIMATE X SOUNDS によるビデオのアップロード |プレミアム シンセ プリセット 「私はこの美しいアナログ シンセサイザーの特性を探求することに多くの時間を費やし、自分の音楽で本当に使いたいサウンドを作成してきました。GENESI を入手…"
+ },
+ "https://www.matrixsynth.com/2026/12/dive-bomb-bass-oberheim-synthwave-music.html": {
+  "t": "ダイブボムベース #oberheim #synthwave #music #original #sounddesign #synth #arturia",
+  "d": "JJのWAVによるビデオアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/how-to-make-synth-sound-for-odd-look.html": {
+  "t": "Odd Look のシンセ音の作り方 - Kavinsky、The Weeknd",
+  "d": "Ben Brown によるビデオアップロード「Odd Look のシンセサウンドのプログラミング - Kavinsky、The Weeknd on the Oberheim Teo-5 と Ableton Wavetable」"
+ },
+ "https://www.matrixsynth.com/2026/12/an-extended-techniques-generator-for.html": {
+  "t": "ユーロラック用の拡張テクニック ジェネレーター // Konstantine の CROAK",
+  "d": "DivKid によるビデオのアップロードはこちらの発表投稿をご覧ください。 **タイミング インデックス // 章***イントロ*00:00:00 こんにちは & パッチ プレビュー00:02:18 Croak とは何ですか?00:03:30 機能の概要 - 音声コントロール00:06:20 FX - テレポート スペース*F…"
+ },
+ "https://www.matrixsynth.com/2026/12/custom-mpc-directory-of-community-mpc.html": {
+  "t": "CUSTOM MPC - コミュニティ MPC MOD、プラグイン、カスタム ファームウェアのディレクトリ",
+  "d": "MPC のあらゆるものを扱う新しいリポジトリ。サイトの作成者経由: 「custommpc.com は、コミュニティが作成した Akai MPC 用の MOD、プラグイン、アプリ、カスタム ファームウェアのオープン ディレクトリを保持しています。Akai が MPC をオープンしてから急速に成長しました…"
+ },
+ "https://www.matrixsynth.com/2026/12/hwj-wc-bah-humbug-wip.html": {
+  "t": "HWJ WC - バー・ハムバグ (WIP)",
+  "d": "SynthAddict によるビデオアップロード 「騒がしく、グリッチがあり、必要に応じて「ハミー」なジャムを演奏しました。締め切りまでに計画していたすべてを終える時間がありませんでしたが、楽しかったです。」"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/atoma-is-a-new-modular-spatial-workstation-plugin-suite-for-mac-windows/": {
+  "t": "Atoma は、Mac および Windows 用の新しいモジュラー空間ワークステーションおよびプラグイン スイートです",
+  "d": "Mirak Audio の Atoma は、モジュラー パッチ キャンバス上に 45 のネイティブ インストゥルメント、シーケンサー、エフェクトを組み合わせ、サードパーティのプラグイン ホスティング、バイノーラル空間処理、および 4 シーン モーフィングを備えています。… 続きを読む Atoma は新しいモジュールです…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/cardenza-is-a-card-sized-open-source-synthesizer-and-groovebox/": {
+  "t": "Cardenza はカードサイズのオープンソース シンセサイザーおよびグルーブボックスです",
+  "d": "203 Systems の Cardenza は、カード サイズのオープンソース ミュージック コンピューターに 4 トラック シンセサイザーとグルーブボックスを詰め込み、56 キー LED グリッド、拡張可能なファームウェア プラットフォーム、コミュニティ アプリを備えています。… 続きを読む Cardenza はカード サイズです…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/free-mac-app-voicecanvas-turns-humming-into-editable-midi/": {
+  "t": "無料の Mac アプリ、VoiceCanvas、ハミングを編集可能な MIDI に変える",
+  "d": "VoiceCanvas は、ハミングや歌を編集可能な MIDI に変換する無料の Mac アプリです。スタンドアロンの Apple Silicon アプリケーションには、MIDI を DAW にエクスポートする前にノートを修正するためのピアノロールが含まれています。… 続きを読む 無料の Mac アプリ、…"
+ },
+ "https://synthanatomy.com/2026/12/kymatica-aum-1-5-kymatica-s-brilliant-audio-mixer-now-supports-midi-clock-receive.html": {
+  "t": "AUM 1.5: Kymatica の優れたオーディオ ミキサー アプリが MIDI クロック受信をサポートするようになりました",
+  "d": "Kymatica AUM 1.5: iOS 用の素晴らしいオーディオ ミキサーおよびプラグイン ハブの新しいアップデートで、MIDI クロック受信がサポートされるようになりました。長年にわたり、iPad は私のライブ パフォーマンスのハブでした。 iPad [...] AUM 1.5 以降: Kymat…"
+ },
+ "https://www.matrixsynth.com/2026/12/mother-lode-synth-meetup-5-pics.html": {
+  "t": "MOTHER LODE SYNTH MEETUP #5 写真",
+  "d": "MOTHER LODE SYNTH MEETUP #5 の一連の写真はここにあります。クリックしてフルセットをご覧ください。ご覧のとおり、写真は David Battino によるものです。これは、主催者でありサポートメンバーであるブライアン・コムズ（左の写真）からのものです。 …"
+ },
+ "https://www.matrixsynth.com/2026/12/plinky-12-drawing-lfo-endless.html": {
+  "t": "Plinky 12 描画 LFO、無限の可能性",
+  "d": "Meska (Meska) によるビデオアップロード「plinky 12 の描画 LFO のクイックデモ、クレイジーなサウンドと複雑なモジュレーションを作成できます! ご覧いただきありがとうございます。私の名前は statik コレクティブの Meska です。私は主に…"
+ },
+ "https://www.matrixsynth.com/2026/12/leploop-and-fx-rig-3-full-industrial.html": {
+  "t": "Leploop と FX リグ 3: 完全な産業力",
+  "d": "Infin-D によるビデオアップロード「ここで実証されているように、L.E.P. Leploop はミニマル テクノ/インダストリアルに優れています。トリガーされた Wave Bard サンプルは、Behringer Skies モジュールのグラニュラー プロセッサーを通過します。最終製品は…"
+ },
+ "https://www.matrixsynth.com/2026/12/arpegizer-wavetable-arpeggiator-vcv.html": {
+  "t": "アルペジエーター：ウェーブテーブル・アルペジエーター（VCVラック・バージョン）",
+  "d": "Pete Midi によるビデオアップロード「アルペジザーは、別の種類のアルペジエーターです。VCV Rack 2 用に無料で提供されており、仮想モジュールを演奏しているか、MIDI 経由でハードウェア シンセを演奏しているかにかかわらず、ライブ パフォーマンスやインタラクティブな作曲用に構築されています。Wit…"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/chimebrain-models-wind-chimes-in-real-time-without-samples/": {
+  "t": "ChimeBrain はサンプルなしで風鈴をリアルタイムでモデル化します",
+  "d": "AudioBrain の ChimeBrain は、リアルタイムの物理モデリングを使用して、最大 36 本の構成可能な金属バー、ジェスチャーと MIDI パフォーマンス、仮想マイク、調整可能な室内音響を備えた風鈴の音を作成します。… 続きを読む Chi…"
+ },
+ "https://www.matrixsynth.com/2026/12/fm-1-hv-303-and-hv-101-in-radio-mode.html": {
+  "t": "FM-1 / HV-303 および HV-101 の RADIO モード",
+  "d": "HanzVolt によるビデオのアップロード Roland SH-101 を改造した回路を HV-303 に追加しました… RADIO モードでチェックしてください!!」 M-VAVE FM-1 は Amazon で見つけることができます。"
+ },
+ "https://www.matrixsynth.com/2026/12/m-vsynth2-for-fm-1-dub-techno-test.html": {
+  "t": "FM-1用M-Vsynth2 |ダブテクノテスト",
+  "d": "動画アップロード by e y l v y M-VAVE FM-1 は Amazon で見つけることができます。 https://thefirmwarehub.com/firmware/m... 「Synth2 は、Synth1 をオープンソースで再現したもので、両方のコアに 8 つのボイスがあります: 2 つのオシレーターと 1 つのサブ、5 つのオシレーター…"
+ },
+ "https://www.matrixsynth.com/2026/12/monome-norns-programmable-sound.html": {
+  "t": "Monome Norns プログラマブルサウンドコンピューター (ブラック)",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/leploop-v3-desktop-synthesizer-groovebox.html": {
+  "t": "Leploop V3 デスクトップ シンセサイザー / グルーブボックス",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/leploop-v2-miminalist-groovebox.html": {
+  "t": "Leploop V2 ミミナリスト グルーブボックス",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/crumar-spirit-slider-cap.html": {
+  "t": "Crumar スピリット スライダー キャップ",
+  "d": "この eBay リスト経由 追加のアナログ米国リスト 「このリストは Crumar Spirit スライダー キャップ 1 個です。これが明らかではない場合のために、このリストはスライダー キャップのみであり、シンセサイザーではありません。私の知る限り、このスライダー キャップは…"
+ },
+ "https://www.gearnews.com/best-samplers-grooveboxes-drum-machines-2026/": {
+  "t": "2026 年のベストサンプラー、グルーブボックス、ドラムマシン: トップ 5",
+  "d": "いくつかの素晴らしい新作がリリースされた 2026 年は、グルーヴ マシンにとって素晴らしい年でした。今年最高のサンプラー、グルーヴボックス、ドラムマシンをチェックします。 The post 2026 年のベストサンプラー、グルーブボックス、ドラムマシン: O…"
+ },
+ "https://www.gearnews.com/how-to-use-outboard-gear-for-beginners/": {
+  "t": "初心者のための船外機の使い方: ハードウェアを簡単に",
+  "d": "DAW でハードウェアを使用するのは、最初は混乱するかもしれません。初心者向けの船外機では、船外機の取り扱いに関する重要な側面について説明します。初心者のための船外機の使い方: ハードウェアを簡単に…"
+ },
+ "https://synthanatomy.com/2026/12/roland-jupiter-08-review-jupiter-8-in-mini-boutique-format-but-with-drawbacks.html": {
+  "t": "Roland Jupiter-08 レビュー: ミニブティック形式の Jupiter-8、ただし欠点もある",
+  "d": "レビュー: Roland Jupiter-08 は、Jupiter-8 を Boutique フォーマットに持ち込み、より多くの音声と機能を備えていますが、欠点もかなりあります。 2015 年 10 月、ローランドはブティックで最初の 3 つのシンセサイザーをリリースしました。"
+ },
+ "https://www.synthtopia.com/content/2026/12/14/drizzlet-hygrostat-lets-you-customize-beads-firmware-controls/": {
+  "t": "Drizzlet Hygrostat を使用すると、ビーズのファームウェア制御をカスタマイズできます",
+  "d": "Drizzlet Hygrostat は、Mutable Instruments Beads 上の Drizzlet ファームウェアをカスタマイズするためのブラウザベースのエディターで、ユーザーが機能を選択し、コントロールを配置し、デフォルトを設定し、更新ファイルを構築できるようにします。… 続きを読む Drizzlet Hygro…"
  }
 }
