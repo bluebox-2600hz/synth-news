@@ -1,16 +1,4 @@
 {
- "https://cdm.link/free-supermassive-6/": {
-  "t": "太陽の光を輝かせましょう: 無料の Supermassive リバーブでソルの驚異を巡りましょう",
-  "d": "Valhalla DSP の無料の Supermassive リバーブ/ディレイは、与え続ける贈り物です。今年のエディションでは、豪華な新しい Sól モードが追加されました。 80 年代のデジタル ホールからインスピレーションを得たものですが、それを限界まで拡張し、繰り返しのないものにしています。"
- },
- "https://www.synthtopia.com/content/2026/12/01/riemann-synth-is-a-free-open-source-instrument-inspired-by-prime-numbers/": {
-  "t": "Riemann Synth は素数からインスピレーションを得た無料のオープンソース インストゥルメントです",
-  "d": "Riemann Synth は、リーマン ゼータ関数のゼロを使用してスーパーソー ボイスを調整する無料のオープンソースの楽器で、素数もサウンド エンジンの一部を形成します。ブラウザ上で、または Mac および Windows として実行されます。"
- },
- "https://www.matrixsynth.com/2026/12/a-small-but-powerful-setup-this-is.html": {
-  "t": "小さいながらも強力なセットアップ: これは信じられないほど満足です!",
-  "d": "The Midlife Synthesist と Novation によるビデオアップロード「@NovationTV Launchkey MK4 49 を Peak と Push 3 で使用してとても楽しかったです! このビデオをスポンサーしてくださった Novation に感謝します! Novation ギアはここで入手してください: Launchkey: https…"
- },
  "https://www.synthtopia.com/content/2026/12/01/nusofting-sinnah-2-0-modern-macos-windows/": {
   "t": "NUSofting Sinnah 2.0 が実験的なシンセを最新の Mac や Windows に導入",
   "d": "NUSofting Sinnah 2.0 は、実験的なハイブリッド シンセサイザーを、ネイティブ Apple Silicon サポート、最新の Windows VST3 互換性、CPU 使用率の削減、ポリフォニック パフォーマンスの向上、および共鳴遅延エンジンの修正により更新します。"
@@ -3162,5 +3150,53 @@
  "https://www.synthtopia.com/content/2026/12/15/noystoise-ntd-v-e-is-a-compact-drone-synth-with-dual-joysticks-and-pt2399-echo/": {
   "t": "NOYSTOISE NTD V.E はデュアルジョイスティックと PT2399 エコーを備えたコンパクトなドローンシンセです",
   "d": "NOYSTOISEのNTD V.Eは、デュアルジョイスティック、セルフレベリングPT2399エコー、スクエアおよびサンプルアンドホールドLFOモード、エンベロープ変調、外部オーディオ入力を備えたコンパクトなドローンシンセです。… 続きを読む NOYSTOISE NTD V.Eは…"
+ },
+ "https://www.matrixsynth.com/2026/12/adagio-for-strings-beautiful-sounding.html": {
+  "t": "弦楽のためのアダージョ |美しいサウンドのアナログ GS Music e7 | Erica シンセエコロケーター |",
+  "d": "TeknoBaby によるビデオアップロード「オンラインでピアノの MIDI ファイルを見つけて、Ableton に入れました。Live のアルペジエーターを使用して、中間セクションに面白みを加えました。e7 にはドライブがないので、Echolocator の入力を上げました…"
+ },
+ "https://synthanatomy.com/2026/12/all-the-machines-unt-02-a-semi-modular-fm-drum-machine.html": {
+  "t": "All The Machines UN/T-02: セミモジュラー FM ドラム マシン プラグイン (デスクトップおよび iOS)",
+  "d": "All The Machines UN/T-02 は、macOS、Windows、iOS 用の新しい 6 トラック セミモジュラー FM ドラム マシン プラグインです。開発者の All The Machines は実験的なものを好む傾向があります。彼の以前のプラグインと iOS アプリ […]"
+ },
+ "https://www.matrixsynth.com/2026/12/driving-new-yorks-taconic-parkway-part.html": {
+  "t": "ニューヨークのタコニック・パークウェイをドライブ |パート 2: ヨークタウンからポキプシーまで",
+  "d": "CatSynth TV によるビデオアップロード 「ニューヨーク州の美しく風光明媚なタコニック パークウェイに戻ります。このビデオで紹介されているこの牧歌的なストレッチは、ウェストチェスター郡のヨークタウンから伸びています (以前のタコニック パークウェイがあった場所です)。"
+ },
+ "https://www.gearnews.com/polyend-tracker-synth/": {
+  "t": "Polyend Tracker CE アップデート 1.1.0 は、シリーズへのコミュニティの貢献、新しいシンセ エンジンなどをもたらします",
+  "d": "OXIDE、すべての改良点、および新しいエフェクト プラグインを入手するには、今すぐこれをダウンロードすることをお勧めします。 Polyend Tracker CE アップデート 1.1.0 は、シリーズへのコミュニティの貢献、新しいシンセ エンジン、その他の機能をもたらします。"
+ },
+ "https://synthanatomy.com/2026/12/ruben-terron-rodriguez-s-new-ios-app-blends-handpan-playing-with-a-synthesizer.html": {
+  "t": "Rubén Terron Rodriguez の新しい iOS アプリはハンドパン演奏とシンセサイザーを融合させています",
+  "d": "Rubén Terron Rodriguez は、カリンバの特性とシンセサイザーを融合させた新しい iOS アプリ、Handpan: Pocket Synth をリリースしました。 11 月、Rubén Terron Rodriguez は iOS 用 Kalimba: Pocket Synth アプリをリリースしました。"
+ },
+ "https://www.synthtopia.com/content/2026/12/15/arturia-releases-mix-vocals-all-in-one-vocal-processor/": {
+  "t": "Arturia、オールインワン・ボーカル・プロセッサー「Mix VOCALS」を発売",
+  "d": "Arturia Mix VOCALS は、EQ、ノイズ除去、圧縮、ディエッシング、クリエイティブなエフェクトを組み合わせたオールインワンのボーカル プロセッサーで、ジャンル プリセット、ライブ モード、アドバンスト コントロールを備えています。… 続きを読む Arturia、Mix VOCALS All-In…をリリース"
+ },
+ "https://www.synthtopia.com/content/2026/12/15/hampshire-electronics-cerberus-pairs-ssi2130-analog-vco-with-two-digital-engines/": {
+  "t": "Hampshire Electronics Cerberus は SSI2130 アナログ VCO と 2 つのデジタル エンジンを組み合わせます",
+  "d": "Hampshire Electronics の Cerberus は、SSI2130 スルーゼロ アナログ VCO と、FM、ウェーブテーブル、コードおよびチューニングされたノイズ合成用の 2 つの構成可能なデジタル エンジンを、コンパクトな 16HP ユーロラック ボイスで組み合わせています。"
+ },
+ "https://www.gearnews.com/akai-mpc-3-synth/": {
+  "t": "AKAI MPC 3.11: リアルタイムでオーディオを MIDI に変換し、さらに多くの機能をロード",
+  "d": "もう MPC アップデートがもう 1 つありますか?! AKAI MPC 3.11 は、ライブでもオーディオを MIDI に変換し、ループを自動的にドラムキットに変換し、さらにロードします。投稿 AKAI MPC 3.11: リアルタイムでオーディオを MIDI に変換し、さらに読み込み可能…"
+ },
+ "https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/": {
+  "t": "RedSynth Pad は写真を iPhone、iPad、Mac 用のシンセサイザーに変えます",
+  "d": "RedSynth Pad は、写真を iPhone、iPad、Mac で再生可能なシンセサイザーに変えます。MIDI および AUv3 サポート、3D サウンド スペース、スカルプト ツール、内蔵ループ、ドラム、サンプリングを備えています。… 続きを読む RedSynth Pad Turns Photos Into…"
+ },
+ "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/": {
+  "t": "Acustica Audio、無料のオーディオ測定ラボ「VISTA」をリリース",
+  "d": "Acustica Audio の無料 VISTA アプリケーションは、自動分析、詳細な視覚化、スクリプト化されたワークフロー、および開発者とプロデューサー向けのエクスポート可能な結果を使用して、プラグインとハードウェア プロセッサーを測定および比較します。"
+ },
+ "https://www.synthtopia.com/content/2026/12/15/ocean-swift-releases-tyrian-temple-and-free-jingle-jazmine-instruments/": {
+  "t": "オーシャン・スウィフト、ティリアン・テンプルと無料ジングル・ジャズミン・インストゥルメントをリリース",
+  "d": "Ocean Swift は、DevOcean Player 用のモデリングされたクリスマスベルの無料コレクションである Jingle Jazmine と並行して、ハイブリッド ウェーブテーブルとグラニュラー インストゥルメントである Tyrian Temple をリリースしました。… 続きを読む Ocean Swift が Tyrian T…"
+ },
+ "https://www.synthtopia.com/content/2026/12/15/dawless-brings-a-clip-based-performance-environment-to-the-ipad/": {
+  "t": "DAWless はクリップベースのパフォーマンス環境を iPad にもたらします",
+  "d": "DAWless は、クリップの起動、シーケンス、ライブ パフォーマンスを中心に構築された新しい iPad 音楽アプリで、AUv3 ホスティング、9 つの内蔵インストゥルメント、MIDI ハードウェア統合、マルチトラック レコーディングを備えています。… 続きを読む DAWless がもたらす…"
  }
 }
