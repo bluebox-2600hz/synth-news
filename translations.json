@@ -1,16 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/arp-foundation-giving-tuesday.html": {
-  "t": "ARP Foundation Giving Tuesday",
-  "d": "via the Alan R. Pearlman Foundation 親愛なる皆さん、アラン R. パールマンは、これまで誰も聞いたことのない音を出せる楽器を作ることに人生を費やしました。 ARP 2500、2600、Odyssey、その他十数台が音楽を形作りました。"
- },
- "https://www.matrixsynth.com/2026/12/getting-started-with-origami-duo.html": {
-  "t": "ORIGAMI DUO、ユーロラックモジュールの使い方",
-  "d": "LARIX ELEKTRO によるビデオアップロード 「はい、一見すると、ORIGAMI DUO は使い方が複雑に見えるかもしれません。しかし、いいえ、ノブやジャックがたくさんあるにもかかわらず、使い方はそれほど難しくありません :) これを簡単に始める方法は次のとおりです。"
- },
- "https://www.matrixsynth.com/2026/12/crumar-brassman-fifty-shades-of-brass.html": {
-  "t": "CRUMAR Brassman - フィフティ・シェード・オブ・ブラス!ブラスサウンドに特化した最初の最も珍しいシンセ (1974)",
-  "d": "Alberto Napolioni によるビデオアップロード「ブラスのサウンドに特化したシンセのユニークな例で、ブラスのあらゆる色合いと色をカバーしています。素晴らしいサウンドを奏でる非常に初期の Crumar ブラス シンセです。素敵な、ブラッシーで木のようなオルガ…"
- },
  "https://www.matrixsynth.com/2026/12/35-up.html": {
   "t": "35 アップ",
   "d": "Memetune Studio によるビデオアップロード 「ここ Memetune Central では非常に大きなことがいくつか進行中です - すべてはすぐに明らかになります。現時点で意味するのは、スタジオのスペースと機材へのアクセスが限られているということです。"
@@ -3198,5 +3186,17 @@
  "https://www.gearnews.com/elektron-digitakt-ii-forest-brown-synth/": {
   "t": "Elektron Digitakt II フォレスト ブラウン & Digitone II フォレスト グリーン: 正しい木に向かって吠える",
   "d": "Elektron Digitakt II フォレスト ブラウンと Digitone II フォレスト グリーンで木に触れてみましょう。各400ユニット限定なので、チョップチョップしてください！ The post Elektron Digitakt II Forest Brown & Digitone II Forest Green: Barking Up t…"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/jam-pedals-matt-johnson-zenotron-true-stereo-analog-multi-effects/": {
+  "t": "JAM ペダル Zenotron はキーボードに真のステレオアナログエフェクトをもたらします",
+  "d": "ジャミロクワイのキーボーディスト、マット・ジョンソンと開発した JAM ペダルの Zenotron は、ステレオ アナログ オーバードライブ、コーラス、ビブラート、デュアル BBD ディレイを組み合わせた、キーボード、ギター、ベース、スタジオでの使用に適した多用途のエフェクト ユニットです。"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/rubigo-electric-piano-is-a-free-physically-modeled-rhodes-style-instrument/": {
+  "t": "Rubigo エレクトリック ピアノは、物理的にモデリングされた無料のローズ スタイルの楽器です",
+  "d": "Rubigo Electric Piano は、サンプルを使用するのではなく、Rhodes スタイルのタイン楽器をモデリングするコンパクトな無料のエレクトリック ピアノ プラグインで、VST3、CLAP、AU をサポートしています。… 続きを読む Rubigo Electric Piano は物理的に無料です…"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/dragger-synth-1-3-adds-sound-editor-free-packs-midi-learn/": {
+  "t": "Dragger Synth 1.3 にサウンド エディター、無料パック、MIDI 学習が追加",
+  "d": "Dragger Synth 1.3 は、231 サウンドのサウンド エディター、3 つの無料パック、iOS および Android 用の XY パッド シンセと 5 パート ルーパーに MIDI Learn を追加します。… 続きを読む Dragger Synth 1.3 は、サウンド エディター、無料パック、MIDI Learn を追加します。"
  }
 }
