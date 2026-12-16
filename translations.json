@@ -1,8 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/ambient-explorations-oberheim-two-voice.html": {
-  "t": "アンビエント探索 - Oberheim Two Voice Pro",
-  "d": "Pete Calandra によるビデオアップロード「2 つの SEM (シンセサイザー エキスパンダー モジュール) ボイスを中心に構築された注目のアナログ シンセサイザーである Oberheim Two Voice Pro をフィーチャーしたアンビエント ミュージックの探求。表現力の可能性を探…"
- },
  "https://www.matrixsynth.com/2026/12/remnants-sequential-prophet-x.html": {
   "t": "レムナント - シーケンシャル預言者 X パフォーマンス",
   "d": "GEOSynths によるビデオアップロード「最後のストリーム [ここに投稿] の直前に、「Heart Strings GEO」と呼ばれる自分で作成したパッチを使用してこの小さな作品を思いつき、ショーの冒頭で演奏しました。私はめったにこのようなことはしません…"
@@ -3198,5 +3194,9 @@
  "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnBSWWMwSHNpZklJTEFwUGVMV1dlV3FfMVBwUmNtY014WmUzWEZfZXpuQk5fRkdEUnV1YmJ3VGNuTThGal8zZ0o3cWxCSWsySUkyMGxCdHB3UjJoT1RzdG1YNFN6ajNCSmlrTk0yVXZLbEpLa3Rwd3Z1dUVIak9PSndZRzQ?oc=5": {
   "t": "Anukari 3D 物理シンセサイザーが更新されました",
   "d": "Anukari 3D 物理シンセサイザーが更新された Sonicstate"
+ },
+ "https://www.gearnews.com/xln-audio-addictive-drums-studio/": {
+  "t": "XLN Audio Addictive Drums Update v2.10: New Reverbs, Bus FX, and a Ton of New Presets",
+  "d": "XLN Audio Addictive Drums の最新アップデートでは、サウンドを形作るためのエキサイティングな新しい方法がいくつか導入され、コア コンテンツ ライブラリが大幅にアップデートされました。 The post XLN Audio Addictive Drums Update v2.10: New Reverbs, Bus FX,…"
  }
 }
