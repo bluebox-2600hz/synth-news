@@ -1,28 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/01/nusofting-sinnah-2-0-modern-macos-windows/": {
-  "t": "NUSofting Sinnah 2.0 が実験的なシンセを最新の Mac や Windows に導入",
-  "d": "NUSofting Sinnah 2.0 は、実験的なハイブリッド シンセサイザーを、ネイティブ Apple Silicon サポート、最新の Windows VST3 互換性、CPU 使用率の削減、ポリフォニック パフォーマンスの向上、および共鳴遅延エンジンの修正により更新します。"
- },
- "https://www.synthtopia.com/content/2026/12/01/sonicbits-exakt-1-4-mpe-clap/": {
-  "t": "Sonicbits Exakt 1.4 に MPE サポート、CLAP プラグイン形式が追加",
-  "d": "Sonicbits Exakt 1.4 は、ノートごとの MPE ピッチとモジュレーション コントロール、macOS と Windows の CLAP サポート、27 の新しいプリセット、改善されたヤマハ 4 オペレーター SysEx インポートを追加します。… 続きを読む Sonicbits Exakt 1.4 は MPE サポート、CLAP サポートを追加…"
- },
- "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/": {
-  "t": "Silicon Antiques が VCS3 スタイルのピン・マトリックス・モジュレーションを備えた 3 つの無料シンセを紹介",
-  "d": "Silicon Antiques は、変調に VCS3 からインスピレーションを得たピン マトリックスを使用する 3 つの無料 Mac シンセサイザーをリリースしました。 Mellt FM-1 はウェーブテーブル FM を提供し、Tant KS-2 は Karplus-Strong 合成を使用し、Tonnau WT-3 はウェーブテーブル シンセです。"
- },
- "https://synthanatomy.com/2026/12/headwind-lab-pp-1-an-op-1-inspired-groovebox-for-ios-and-macos.html": {
-  "t": "Headwind Lab PP-1: OP-1 にインスピレーションを得た iOS および macOS 用グルーブボックス",
-  "d": "Headwind Lab PP-1 は、Teenage Engineering OP-1 のコンセプトとワークフローに大きく影響を受けた、iOS および macOS 用の新しいグルーブボックスです。多くのシンセサイザー プラグインは、メーカーの伝説的なヴィンテージ クラシックをモデルにしています。"
- },
- "https://www.matrixsynth.com/2026/12/bank-1-of-oberheim-obx8-no-talking.html": {
-  "t": "Oberheim OBX8 のバンク #1 (会話禁止)",
-  "d": "JJ の WAV によるビデオのアップロード \"ビデオをお楽しみください ;) #oberheim #synthwave #synthesizer #originalmusic #sounddesign #presets\""
- },
- "https://www.matrixsynth.com/2026/12/this-oberheim-ob-x-repair-is-more-than.html": {
-  "t": "この Oberheim OB-X の修理は「見た目以上のもの」です - Synthchaser #186",
-  "d": "Synthchaser によるビデオアップロード「このビデオでは、ヴィンス ディコーラのオリジナル オーバーハイム OB-X シンセサイザーを修理およびサービスします。彼は準備中に、ロッキー IV、ステイイング アライブ、トランスフォーマー ザ ムービーのサウンドトラックを作曲するために使用しました。"
- },
  "https://www.matrixsynth.com/2026/12/ambient-explorations-oberheim-two-voice.html": {
   "t": "アンビエント探索 - Oberheim Two Voice Pro",
   "d": "Pete Calandra によるビデオアップロード「2 つの SEM (シンセサイザー エキスパンダー モジュール) ボイスを中心に構築された注目のアナログ シンセサイザーである Oberheim Two Voice Pro をフィーチャーしたアンビエント ミュージックの探求。表現力の可能性を探…"
@@ -3198,5 +3174,29 @@
  "https://www.synthtopia.com/content/2026/12/15/dawless-brings-a-clip-based-performance-environment-to-the-ipad/": {
   "t": "DAWless はクリップベースのパフォーマンス環境を iPad にもたらします",
   "d": "DAWless は、クリップの起動、シーケンス、ライブ パフォーマンスを中心に構築された新しい iPad 音楽アプリで、AUv3 ホスティング、9 つの内蔵インストゥルメント、MIDI ハードウェア統合、マルチトラック レコーディングを備えています。… 続きを読む DAWless がもたらす…"
+ },
+ "https://www.gearnews.com/best-electronic-drums-drums-1/": {
+  "t": "2026 年のベスト電子ドラム: 素晴らしい新しい初心者セットと強力なプロレベルのモンスター キット",
+  "d": "2026 年の最高の電子ドラムは、Roland、Gretsch、Alesis、Efnote、Millenium の製品です。あなたのお気に入りは何ですか？ The post 2026 年のベスト電子ドラム: 素晴らしい新しい初心者セットと強力なプロレベルのモンスター キット アプリ…"
+ },
+ "https://www.gearnews.com/deal-gforce-software-ob-ez-is-free/": {
+  "t": "取引: GForce ソフトウェア OB-EZ は無料です!さらにプラグインとバンドルが最大 70% オフ!",
+  "d": "現在、GForce Software OB-EZ は無料で、さらに他のプラグインやバンドルも 70% オフです。投稿 取引: GForce ソフトウェア OB-EZ は無料です!さらにプラグインとバンドルが最大 70% オフ!最初に gearnews.com に掲載されました。"
+ },
+ "https://synthanatomy.com/2026/12/icegear-mochizuki-a-four-oscillator-multi-engine-synthesizer-for-ios-and-macos.html": {
+  "t": "IceGear Mochizuki マルチエンジン シンセ (iOS/macOS): アップデート 2.0 でウェーブテーブルとロンプラーが追加",
+  "d": "IceGear Mochizuki: 無料の 2.0 アップデートにより、6 オシレーターのマルチエンジン シンセサイザー (iOS/macOS) になり、ウェーブテーブルとロンプラーが追加されました。夏には、日本の開発者iceGearが長い休止期間から復帰し…"
+ },
+ "https://www.gearnews.com/u-he-tyrell-pro-synth/": {
+  "t": "うーへー Tyrell Pro: 無料パブリック ベータ版で拡張および改良された仮想アナログ シンセ",
+  "d": "u-he は、モッド マトリックス、より多くのオシレーター機能、拡張されたエフェクト セクションなどを備えたフリーウェア シンセを Tyrell Pro にしています。 The post u-he Tyrell Pro: 無料公開サイトで拡張および改良された仮想アナログ シンセ…"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZ2x6N25TSHlqQTRMSVVZbEFXUHd0Q3phWDZoYUlKN2FxU2gzc1BkMmphcWUzZmRUNlFqRnVwUGZoQnJfYnRRZDZXNEJMaU5vYmhVRU1TdzZiVDRJeExNeXNaWDV4bnJYRU9uQnBiOUt4TkZNS0wtX0gtMlJWUQ?oc=5": {
+  "t": "無限のサステイン シネマティック ピアノ",
+  "d": "インフィニット・サステイン・シネマティック・ピアノ・ソニックステート"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxNYnBSWWMwSHNpZklJTEFwUGVMV1dlV3FfMVBwUmNtY014WmUzWEZfZXpuQk5fRkdEUnV1YmJ3VGNuTThGal8zZ0o3cWxCSWsySUkyMGxCdHB3UjJoT1RzdG1YNFN6ajNCSmlrTk0yVXZLbEpLa3Rwd3Z1dUVIak9PSndZRzQ?oc=5": {
+  "t": "Anukari 3D 物理シンセサイザーが更新されました",
+  "d": "Anukari 3D 物理シンセサイザーが更新された Sonicstate"
  }
 }
