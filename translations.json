@@ -1,40 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/11/30/midi-room-connects-hardware-synths-on-a-visual-canvas-without-a-daw/": {
-  "t": "MIDI ルームは DAW を使わずにビジュアル キャンバス上でハードウェア シンセを接続します",
-  "d": "MIDI Room は、DAW を使わずにハードウェア シンセ、サンプラー、キーボードを接続する Mac および iPad 用のビジュアル MIDI ルーターです。バージョン 1.2.4 では、保存されたルーティング プリセットと MIDI プログラム チェンジ リコールが追加されました。… 続きを読む MIDI ルーム接続…"
- },
- "https://www.synthtopia.com/content/2026/11/30/corenular-is-a-granular-effect-plugin-that-turns-audio-into-evolving-textures/": {
-  "t": "Corenular はオーディオを進化するテクスチャに変えるグラニュラー エフェクト プラグインです",
-  "d": "Corenular は、Windows および macOS 用の粒度の高いエフェクトであり、3 つの追加のグレイン ストリーム、キー認識処理、テンポ同期のリズミカル ゲーティング、およびプリセット ベースのワークフローを備えています。ブラック フライデー オファーにより、価格が半額になります。…"
- },
- "https://www.synthtopia.com/content/2026/11/30/sting-algorithmic-acid-sequencer-ios/": {
-  "t": "Sting が iOS にアルゴリズム アシッド シーケンスとカウンターポイントを導入",
-  "d": "Sting は、アシッド ライン、アルペジオ、ベース パート、マルチボイス カウンターポイントを生成する iPhone および iPad のシーケンス インストゥルメントであり、AUv3、MIDI、Ableton Link、Launchpad をサポートしています。… 続きを読む Sting がアルゴリズム アク…"
- },
- "https://www.synthtopia.com/content/2026/11/30/linnstrument-app-brings-expressive-instrument-to-ios-mac/": {
-  "t": "LinnStrument アプリは表現力豊かな楽器を iOS、Mac にもたらします",
-  "d": "開発者の Geert Bevin は、タッチに重点を置いたインターフェイスを備えた新しい LinnStrument アプリを、ファームウェア 2.4.0 および表現力豊かな MIDI コントローラーのカスタマイズと開発のための拡張されたオープンソース ツールとともに紹介します。… 続きを読む Li…"
- },
- "https://www.synthtopia.com/content/2026/11/30/reverseaudioonline-free-browser-audio-reverser/": {
-  "t": "ReverseAudioOnline はオーディオを反転するための無料のブラウザ ツールです",
-  "d": "ReverseAudioOnline は、短いオーディオ クリップを逆再生するための無料のブラウザ ユーティリティです。オリジナルの音と反転した音を比較し、ソフトウェアをインストールしたりアカウントを作成したりすることなく、結果を WAV ファイルとしてダウンロードします。… 続きを読む"
- },
- "https://synthanatomy.com/2026/11/plugin-fatigue-is-real-but-the-black-friday-cyber-monday-2026-deals-arent-over-yet.html": {
-  "t": "プラグイン疲れは現実ですが、2026 年のブラック フライデーとサイバー マンデーのセールはまだ終わっていません",
-  "d": "プラグインへの疲労は高まっていますが、ブラック フライデー/サイバー マンデーのセールはまだ終わっていません。土壇場での発見に興奮するかもしれません。過去数か月間は、プラグインについてレポートするかどうかにかかわらず、プラグインに興味がある人にとっては非常に激しいものでした。"
- },
- "https://cdm.link/free-obliterate-2/": {
-  "t": "叫びたい気分ですか？泣いていますか？喜びの叫び？無料の Obliterate 2 は理解しています",
-  "d": "Newfangled Audio のすべてを破壊する Obliterate は、無料で激怒に値する逸品でした。今回、「より幅広い感情パレット」に合わせてまったく新しいバージョンになって戻ってきました。新しい形式の抹消、ノイズを生成する冒涜、モジュールなどを備えています。"
- },
- "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html": {
-  "t": "ベリンガー、ドイツの開発センターを37年ぶりに閉鎖",
-  "d": "従業員によると、ベリンガーは 37 年間続いたドイツの開発センター (Wing…) を閉鎖するそうです。過去数か月間、ベリンガーはオープンソース プロジェクトや新製品について数多くの発表を行ってきました。"
- },
- "https://synthanatomy.com/2026/11/black-friday-2026-hardware-best-deals-on-synths-drum-machines-and-more.html": {
-  "t": "2026 年のブラック フライデー ハードウェア: シンセ、ドラム マシンなどのお買い得品",
-  "d": "音楽テクノロジー ハードウェア、シンセ、ドラム マシン、ユーロラック モジュール、グルーブボックスなどに関する 2026 年のブラック フライデー セールの概要。ブラックフライデーがやって来ました！そう、一年で最もお買い得な日です。 [...]投稿Bは何でしたか?"
- },
  "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html": {
   "t": "Sonicware ELZ_1 コアが利用可能になりました: コンパクトなシンセの ELZ_1 マルチエンジン シンセ",
   "d": "Sonicware ELZ_1 コアは、ELZ_1 Play のカラフルなマルチ エンジンをよりコンパクトなデスクトップ インストゥルメントにもたらします: 現在入手可能です アップデート: 新しい Sonicware ELZ_1 コアが現在入手可能です…"
@@ -3198,5 +3162,41 @@
  "https://www.gearnews.com/carillons-splinters-sounds-presets-synths/": {
   "t": "カリヨン、スプリンター、アメジスト、ガム！ – サウンドとプリセット",
   "d": "クリスマスの鐘はランゲ ヤン カリヨンと、優れたトラベラー シンセ用の新しいバンクで鳴り響きます。カリヨン、スプリンター、アメジスト、ガム! – サウンドとプリセットは、gearnews.com に最初に掲載されました。"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-fourm-mpc-sample-uncut-how.html": {
+  "t": "シーケンシャル Fourm + MPC サンプル ノーカット: トラックは実際にどのように結合するのでしょうか?",
+  "d": "Retrothusiast によるビデオアップロード 「これは、Sequential Fourm を初めて使用したときの完全なノーカットセッションです。私が試したすべてのサウンド、Akai MPC サンプルで作成したすべてのシーケンス、そして途中でのすべてのミス。ピーリン…"
+ },
+ "https://www.matrixsynth.com/2026/12/robert-moogs-overlooked-monosynth.html": {
+  "t": "Robert Moog の見落とされたモノシンセ |クルーマー・スピリット",
+  "d": "ビデオのアップロード: 「私たちは、Robert Moog、Jim Scott、Tom Rhea によって設計された 1983 年のモノシンセである Crumar のスピリットの再発行について、いくつかのパッチを実行しました。2 つのオシレーターが、Moog が設計した一対のフィルター、つまり共鳴低域フィルターにフィードします。"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/native-instruments-maschine-plus-2-4-custom-vst-scripting-ai-control/": {
+  "t": "Native Instruments、Maschine+ をカスタム VST、スクリプティング、AI コントロールに開放",
+  "d": "Native Instruments の Maschine+ 2.4.0 アップデートでは、サードパーティの Linux VST サポート、カスタム Lua スクリプトとインターフェイス、AI 制御用の MCP サーバー、開発者向けの SSH ルート アクセスが追加されています。… 続きを読む Native Instruments が Masc…"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/elektron-introduces-limited-urskog-editions-of-digitakt-ii-and-digitone-ii/": {
+  "t": "Elektron が Digitakt II および Digitone II の限定 Urskog エディションを発表",
+  "d": "Elektron は、森をイメージした仕上げ、番号付きの楽器、バンドルされたアクセサリーを備えた Digitakt II と Digitone II の限定 Urskog Edition をリリースしました。それぞれ 400 台のみ製造されます。… 続きを読む Elektron の紹介…"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/m-vave-fm-1-gets-eno-inspired-usb-tape-loop-workstation-with-flutter-firmware/": {
+  "t": "M-VAVE FM-1 は、「Flutter」ファームウェアを備えた Eno からインスピレーションを得た USB テープ ループ ワークステーションを採用",
+  "d": "67 ドルの M-VAVE FM-1 は、USB ストレージから WAV ファイルを再生できるようになりました。 Substatica の実験的な FLUTTER ファームウェアは、ポケット シンセサイザーを、ブライアン イーノにインスピレーションを得た 4 デッキのテープループ ワークステーションに変えます。… 続きを読む M-VAVE FM-1 Ge…"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/m-vave-fm-1-gets-roland-d-50-synthesizer-emulation-firmware/": {
+  "t": "M-VAVE FM-1 が Roland D-50 シンセサイザー エミュレーション ファームウェアを取得",
+  "d": "fm1-d50 コミュニティ ファームウェアは、Roland D-50 の 16 ボイス サウンド エンジン、キー モード、エフェクト、パッチ バンク、LCD を M-VAVE FM-1 に提供し、ユーザーは独自の ROM データを提供します。… 続きを読む M-VAVE FM-1 が Roland D-50 を取得…"
+ },
+ "https://synthanatomy.com/2026/12/the-usual-suspects-flv99-a-yamaha-sy99-emulator.html": {
+  "t": "ユージュアル・サスペクツ FLV99: Yamaha SY99 エミュレータが近日公開予定",
+  "d": "The Usual Suspects FLV99 は、macOS、Linux、および Windows 用の Yamaha SY99 シンセサイザー用の今後の ROM エミュレーターです。今晩、ユージュアル・サスペクツは SoniqVX プラグインのアルファ版をリリースしました。それはエミュレータです [...]…"
+ },
+ "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSlVkelVBUl9tT0w3YjRDZ1JFYnNWejE1S3hHU0JETnA0ak5BQUNub09Jb3pRWjlpNHl2cGN0OS04QWpGN2FSSE1MSnVsaVM5N21ibjcwN2Jtb2JRcDE0eXBNVTVQeC1pT1dlLVdxc0xoMHNrcnE5STlYV1VtZFdtS2RaeEN6ZEF2aFE4OV9IOUcxNkQ0LUlQeFh4bFB0R050NTUtS3BTbDJoTktEWW1UQWN3UE5iSm1DWEk4V3VkdG8wSlRYVU5Ta0duaFFsdW02c0VMN0V2RQ?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZSVlxQmVBUWl3QVBiVlBKaHQtajNRQUgzRUxfaDRkVVhseVRDalE0TlRuM05LeTRvejExb1VGUjRlakdtUFZRZmVmTUptNk5iZjhJLXNKeXhOdFFPdlFVNTVEX2N2YTFkXzA0T19ZbWM4RGp4ZlE?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
  }
 }
