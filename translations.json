@@ -1,24 +1,4 @@
 {
- "https://cdm.link/the-gentle-sounds-of-a-tiny-acoustic-piano-from-denmark/": {
-  "t": "デンマークから届いた小さなアコースティックピアノの優しい音色",
-  "d": "北ヨーロッパでは、厚い雲に覆われて日の光が消えてしまい、日中の時間が灰灰色に溶けて消えてしまうような季節です。それには、快適な快適さが必要です。そしてこれを見てください：いくつかの新しいアコースティック…"
- },
- "https://cdm.link/jamaica-suk-producer-dj-and-friend-has-died/": {
-  "t": "プロデューサー、DJ、そして友人のジャマイカ・スクが死去",
-  "d": "昨日、私たちは比類のない音楽の力であるジャマイカ・スークを失いました。これが非常に当てはまっていると言っても過言ではありません。より良い友達になったり、より大きなインスピレーションを与えたりする人はほとんどいません。私の思いは彼女の家族、特に…"
- },
- "https://cdm.link/photophore-2-auv3/": {
-  "t": "Photophore 2、12 年かけて開発された 100 オシレーターの iOS/AUv3 群シンセ",
-  "d": "Photophore は、100 個の振動子の群れを、3 次元の生息地を移動する群れとしてレンダリングします。 2014 年に初めて CDM で公開された Taika Systems の機器のバージョン 2 では、iOS での AUv3 サポートが追加され、パラメータ モデルが追加されました。"
- },
- "https://cdm.link/nin-live-streaming/": {
-  "t": "ナイン・インチ・ネイルズのファンは約 2000 のライブ録音をストリーミングできるようになりました",
-  "d": "NIN ファンの皆さん、今週は重要な週です。ナイン・インチ・ネイルズのアーカイブは、20 年近くにわたり、1988 年から今日までのライブ ショーを編集してきました。これは現在、1,200 回を超えるコンサートの約 2,000 件の録音に相当します。このサイトはナビゲートするのが楽しいです…"
- },
- "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM1VFN3pvQ2lsRm9KQnV0djhOQ0FfQnMtVngtNl90anpLcWtzT1RmSGxrUHhkOC15bTFURGw3VkhxS0c1eS1FdmRBbExLRl9XLXhlbjNBMndndFNuNFV2ZUxEd1ZaT0VXVEdpaXJwYm13UV9aYzAyMWwwWHhLZ0NlYS14QlY?oc=5": {
-  "t": "Nektar が Impact GX49 および GX61 mk3 を発表",
-  "d": "Nektar が Impact GX49 および GX61 mk3 Sonicstate を発表"
- },
  "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSnBiSk56QVZfb2lGaUlZcjBuSU9fUTNxLXlvV3p6aHZEX3JzODZZWDBmQkRTMS1XNTJNN0JDbGh4NmpvZm81UVhkdXRxUWt6UHVJZnFtWVVDdEtvbjgtOW9JQlhMV3dBcmJmc2NTZ1JwbmFraUNZdFBISEhrb0NyWXdyMjhHczJIbDRUYVBrbDFjRVg3bmc?oc=5": {
   "t": "Ready2Mix Studio Reverb Free IR プラグイン By Yoad Nevo",
   "d": "Ready2Mix Studio Reverb Free IR プラグイン By Yoad Nevo Sonicstate"
@@ -3198,5 +3178,25 @@
  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbmJLSG1aeUZBLWxHamVnN0hOdTdmR1FVbWprZThIbnJhNkI3MERabms5VWRCQWkwWHFJYjVqbFRsbUJPU3N2RGYyN241RlVKcVRKb2ZGZ3ZEMTh3REZUaU1DVEM5Q1BiUjlKekxUTE13MWZoS0E?oc=5": {
   "t": "音楽テクノロジー音楽ニュース速報",
   "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://www.synthtopia.com/content/2026/12/16/icegear-mochizuki-2-0-expands-to-six-oscillators-with-wavetable-and-rompler-engines/": {
+  "t": "IceGear Mochizuki 2.0 はウェーブテーブルと Rompler エンジンを備えた 6 つのオシレーターに拡張",
+  "d": "IceGear Mochizuki 2.0 は、iOS および Apple Silicon Mac 用のマルチエンジン AUv3 シンセサイザーに、2 つのオシレーター スロット、ウェーブテーブルおよびロンプラー エンジン、オシレーターごとのエンベロープ、および新しいアルペジエーター モードを追加します。"
+ },
+ "https://synthanatomy.com/2026/12/nystrom-hum-2-multi-timbral-synthesizer-combines-generative-sequencing-with-sensory.html": {
+  "t": "Nyström HUM 2: マルチティンバー、マルチエンジンの感覚的シンセが入手可能になりました",
+  "d": "SB 2026 で発表された Nyström HUM 2 は、マルチティンバー、マルチエンジン、感覚的、ポリフォニック シンセサイザーです。現在入手可能です。入手可能です。Superbooth 2026 で、Nyström Instruments の Albert Florén が、後継機種である HUM 2 を紹介しました。"
+ },
+ "https://www.matrixsynth.com/2026/12/ambientws-self-playing-ambient.html": {
+  "t": "AMBIENTWS - ブラウザ内にある自動再生アンビエント ワークステーション (Raspberry Pi Pico 2 ビルドから)",
+  "d": "Plantssytem 経由 「AMBIENTWS は、Raspberry Pi Pico 2 (Waveshare Pico-Audio と 1.3 インチ LCD) 上のハードウェア機器として始まりました。現在、すべてを Web Audio に移植しました。そのため、誰でも開いて、入力なしで聞くことができます…"
+ },
+ "https://www.matrixsynth.com/2026/12/raga-indian-classical-raga-plug-in-with.html": {
+  "t": "RAGA: Bansuri、Rudra Veena、Tanpura、Tabla を使用したインド古典ラーガ プラグイン (サンプルなし)",
+  "d": "Dave Whiting によるビデオアップロード「RAGA は、インドの古典的なラーガを練習、探索、作曲するためのプラグインおよびデスクトップ アプリです。聞こえるすべての楽器はリアルタイムで物理的にモデリングされています。サンプルはありません。Ch…"
+ },
+ "https://synthanatomy.com/2026/12/drolofx-kanopi-a-dual-stereo-granular-looper-pedal-with-butterfly-effects.html": {
+  "t": "DroloFXKananopi: バタフライエフェクトを備えたデュアルステレオグラニュラールーパーペダル",
+  "d": "DroloFXKananopi は、Butterfly Effects とのコラボレーションにより作られた、エフェクト内蔵の新しいクリエイティブなデュアル ステレオ グラニュラー ルーパー ペダルです。ほとんどの場合、シンセサイザー、エフェクト、プラグインなどの音楽テクノロジー製品は…"
  }
 }
