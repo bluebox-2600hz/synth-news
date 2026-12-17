@@ -1,20 +1,4 @@
 {
- "https://synthanatomy.com/2026/11/sonicware-elz-1-core-the-elz_1-multi-engine-synth-gets-a-compact-desktop-version.html": {
-  "t": "Sonicware ELZ_1 コアが利用可能になりました: コンパクトなシンセの ELZ_1 マルチエンジン シンセ",
-  "d": "Sonicware ELZ_1 コアは、ELZ_1 Play のカラフルなマルチ エンジンをよりコンパクトなデスクトップ インストゥルメントにもたらします: 現在入手可能です アップデート: 新しい Sonicware ELZ_1 コアが現在入手可能です…"
- },
- "https://cdm.link/in-moll-reworks-premiere/": {
-  "t": "独占プレミア: マルクス・ゲントナーが 25 年ぶりにクラシック アルバムを再訪",
-  "d": "Markus Guentner の In Moll は、Kompakt のクラシック リリースで 00 年代初頭の「ポップ アンビエント」サウンドを定義した同時代のウルフ ローマン、デッティンガー、ヴォルフガング フォークトと同じ時代を超越した空間に生きています。 25年も経つのか…"
- },
- "https://cdm.link/the-best-black-friday-deals-on-music-software-to-shop-right-now/": {
-  "t": "今すぐ購入できる音楽ソフトウェアの最高のブラック フライデー セール",
-  "d": "あらゆる状況にもかかわらず、ブラック フライデーは音楽ソフトウェアやプラグインの年間最大のセール品を買いだめするのに最適な時期です。手作業でコード化され、人間が作り上げた良さを味わうのに最適な時期です。だから助けてあげましょう…"
- },
- "https://cdm.link/laurie-spiegel-in-space/": {
-  "t": "ローリー・シュピーゲルのケプラーの宇宙音は地球から一光日で通過しました",
-  "d": "今月初め、NASA のボイジャー 1 号宇宙船は地球から 259 億 200 万 km を超え、光が 24 時間で到達する距離に達しました。今こそ、そのレコードに対するローリー シュピーゲルの貢献を聴く絶好の機会です。"
- },
  "https://cdm.link/the-gentle-sounds-of-a-tiny-acoustic-piano-from-denmark/": {
   "t": "デンマークから届いた小さなアコースティックピアノの優しい音色",
   "d": "北ヨーロッパでは、厚い雲に覆われて日の光が消えてしまい、日中の時間が灰灰色に溶けて消えてしまうような季節です。それには、快適な快適さが必要です。そしてこれを見てください：いくつかの新しいアコースティック…"
@@ -3197,6 +3181,22 @@
  },
  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBZSVlxQmVBUWl3QVBiVlBKaHQtajNRQUgzRUxfaDRkVVhseVRDalE0TlRuM05LeTRvejExb1VGUjRlakdtUFZRZmVmTUptNk5iZjhJLXNKeXhOdFFPdlFVNTVEX2N2YTFkXzA0T19ZbWM4RGp4ZlE?oc=5": {
   "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://synthanatomy.com/2026/12/polyend-drums-a-hybrid-drum-machine-a-la-tr-1000-from-poland.html": {
+  "t": "Polyend Drums: ハイブリッド アナログ デジタル ドラム マシンが登場",
+  "d": "Superbooth 2026 で発表された Polyend Drums は、サンプルを含むアナログおよびデジタル ドラム エンジンを備えた新しいハイブリッド ドラム マシンです。今すぐ利用可能です！ホリデーシーズンにぴったりの Polyend からの朗報です。新しい [...] T…"
+ },
+ "https://www.gearnews.com/maschine-3-is-coming/": {
+  "t": "NI Maschine+ OS 2.4は、あらゆるプラグイン、新しいモード、新しいファームウェア、エージェント制御を可能にします",
+  "d": "Native Instruments は OS 2.4 を搭載した Maschine+ をクラックオープンしました。これはグルーブボックスのこれまでで最大のアップデートであり、コードを自由自在に使えるようにするものです。 NI Maschine+ OS 2.4 はあらゆるプラグイン、新しいモード、新しいフィ…"
+ },
+ "https://cdm.link/airraid-for-free/": {
+  "t": "最もばかばかしいReasonエフェクトが無料で死から甦りました",
+  "d": "どの効果も基本的には同じだと思うかもしれません。そうではありません。 Mutagen のような Airraid Audio の作品を例に挙げてみましょう。Mutagen は、音と生命を破壊する可能性のあるマルチバンドのディストーションとモジュレーションを重ね合わせた神風カクテルです。アイライ…"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBNbmJLSG1aeUZBLWxHamVnN0hOdTdmR1FVbWprZThIbnJhNkI3MERabms5VWRCQWkwWHFJYjVqbFRsbUJPU3N2RGYyN241RlVKcVRKb2ZGZ3ZEMTh3REZUaU1DVEM5Q1BiUjlKekxUTE13MWZoS0E?oc=5": {
+  "t": "音楽テクノロジー音楽ニュース速報",
   "d": "音楽テック音楽ニュース速報 Sonicstate"
  }
 }
