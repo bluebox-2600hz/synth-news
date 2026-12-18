@@ -1,20 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/02/vexon-audio-tensile-turns-electric-bass-performance-into-a-synth-voice/": {
-  "t": "Vexon Audio Tensile がエレクトリック ベースのパフォーマンスをシンセ音声に変える",
-  "d": "Vexon Audio Tensile は、クリーンなエレクトリック ベース信号を分析し、ピッチ、アタック、演奏ダイナミクスを使用して、A/B モーフィング、フィルター、リズミカル モジュレーションを使用して 3 レイヤーのモノフォニック シンセ ボイスを制御します。… 続きを読む Vexon…"
- },
- "https://www.matrixsynth.com/2026/12/he-vibecoded-hdrasynhthe-durst-new.html": {
-  "t": "彼は H*DRASYN*H...DURST をバイブコーディングしました [新規]",
-  "d": "ERROR KIT によるビデオアップロード「DURST は、ASM Hydrasynth の精神に基づいた無料のウェーブ モーフィング シンセ プラグインです。音声ごとに 4 つのミュータント、ディープ モジュレーション マトリックス、マクロ、ラチェット アルペジエーターを備えています。30 秒、短調、ダー…"
- },
- "https://www.gearnews.com/analog-modeling-plugins-studio/": {
-  "t": "アナログ モデリング プラグイン: ソフトウェアの柔軟性を備えたハードウェア サウンド",
-  "d": "アナログ モデリング プラグインは、再現された回路動作とクラシックなインターフェイスを備えた、現在最も人気のあるタイプのオーディオ プラグインです。 The post アナログ モデリング プラグイン: ソフトウェア フレキシブルを備えたハードウェア サウンド…"
- },
- "https://www.matrixsynth.com/2026/12/sticking-with-that-80s-cinematic-mood.html": {
-  "t": "80年代の映画のような雰囲気をそのままにしています。",
-  "d": "Sebastian Galassi によるビデオアップロード「80 年代のテーマにこだわり、当時のアメリカ映画に見られるあの魅力的なサウンドを本当に呼び起こす別のトラックをスケッチしました。いくつかのシンセ パートを演奏することにしました。"
- },
  "https://www.matrixsynth.com/2026/12/modor-nf1k-dreamy-winter-chords.html": {
   "t": "Modor NF1k 夢のような冬のコード ❄️",
   "d": "Modor Music によるビデオアップロード 「初冬が❄️に落ち着きつつある中、私たちは Modor NF-1k のメランコリックなユニゾンパッドに夢中になり、夢を見ていることに気づきました... 😌🎹」"
@@ -3198,5 +3182,21 @@
  "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT2MyeVJnb1NtdHFuWG5ybm5LRVI5cHlvNXhRNE9lY3RId2pXcjF6X3lXS3FBS0Z5Z0hwZDNuNl82N1pvT0FmWGRIMU9WQV91RndfeW1CZGk1VmtaVW5ZOUlZVXljQTZlcmpiZ19DWGZ5TDFqbjVnSHo3ZFJ6ejJITmln?oc=5": {
   "t": "Torso Electronics S4 ハードウェア アップデート",
   "d": "Torso Electronics S4 ハードウェア アップデート Sonicstate"
+ },
+ "https://www.synthtopia.com/content/2026/12/17/is-the-korg-arp-2600fs-worth-the-premium-over-the-arp-2600m/": {
+  "t": "Korg ARP 2600FS は ARP 2600M よりもプレミアムな価値がありますか?",
+  "d": "詳細なビデオ比較では、コルグ ARP 2600FS と ARP 2600M をセクションごとに検証し、アナログ アーキテクチャ、サウンド、キーボード配置、サイズ、実用的な違いを比較しています。… 続きを読む コルグ ARP 260 とは…"
+ },
+ "https://www.synthtopia.com/content/2026/12/17/spacekidlabs-releases-alias-synth-and-fax-audio-effect-as-free-open-source-plugins/": {
+  "t": "SpaceKidLabs が ALIAS シンセと FAX オーディオ エフェクトを無料のオープンソース プラグインとしてリリース",
+  "d": "SpaceKidLabs の無料 ALIAS シンセは、意図的なハーモニック エイリアシングを再生可能な音源に変換し、FAX はオーディオをシミュレートされた 1 ビット FAX イメージに変換し、その逆の変換を行います。… 続きを読む SpaceKidLabs が ALIAS シンセと FAX オーディオをリリース…"
+ },
+ "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZjlWUUtkb2M2d29TenVXU1VLYVh2cTIyaW9BNmVKX0JGT2FubmhpT2RGR1dMai1HRDR4SzlUTHFIZV9sNEs0VlVjb1ZCdG5tSXBicThMY3JLX0NMY0hpdkxEQXJDT0dLeTBvczhhRjVNbERrWmV5dktMQjRza0FCUTc5T2RvOF9TR3ZzNHZn?oc=5": {
+  "t": "NI、Maschine+ を AI エージェントに公開",
+  "d": "NI、Maschine+ を AI エージェントに公開 Sonicstate"
+ },
+ "https://www.synthtopia.com/content/2026/12/17/oniroy-announces-logos-midi-controller-for-orchestral-sample-libraries/": {
+  "t": "Oniroy、オーケストラサンプルライブラリ用のロゴスMIDIコントローラーを発表",
+  "d": "Oniroy は、割り当て可能なフェーダーと専用のキースイッチ ボタンを備えた、オーケストラ サンプル ライブラリ用に設計された MIDI コントローラーである Logos を発表しました。 Kickstarter キャンペーンは 2027 年 2 月に予定されています。 続きを読む Oniroy A…"
  }
 }
