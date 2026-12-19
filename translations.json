@@ -1,12 +1,4 @@
 {
- "https://synthanatomy.com/2026/12/the-usual-suspects-jade-a-free-roland-jd-990-super-jd-synthesizer-simulator.html": {
-  "t": "ユージュアル・サスペクツ JADE: 無料の Roland JD-990 スーパー JD シンセサイザー エミュレーターがリリースされました",
-  "d": "ユージュアル・サスペクツ JADE は、macOS、Linux、Windows 用の新しい無料の Roland JD-990 シンセサイザー エミュレーターです – 現在入手可能です 更新: 無料のダウンロードとして入手可能です 音楽制作に携わっている人は皆 [...] The po…"
- },
- "https://www.matrixsynth.com/2026/12/trails-tutorial-recording-gestures.html": {
-  "t": "Trails チュートリアル: ジェスチャーの記録とメロディーの作成",
-  "d": "Bela Platform によるビデオアップロード「Trails チュートリアル シリーズの最初のビデオでは、ジェスチャの記録の基礎を説明しています。Bela チームの Mark が、タッチパッドの周りを移動すると何が出力されるのか、記録する方法を示しています。"
- },
  "https://www.matrixsynth.com/2026/12/introducing-randoms.html": {
   "t": "ランダムの紹介",
   "d": "Verbos Electronics GmbH によるビデオのアップロード 「パッチの途中では、一部のパラメーターに不確実性の要素を導入する機能が必要になることがよくあります。ランダム サンプリングを使用する場合、いくつかの…"
@@ -3196,6 +3188,14 @@
   "d": "音実験のShirato_Noiseスケッチによるビデオアップロード。 IG：/shirato_hideaki"
  },
  "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zSUtJZDlNak4zeXJNRTB5cDRvMDVhQTdKZmNNZFlTYmxHdzFPYXU5cmpEWUNYcWxMc2Z0Rjlqd2FzUloyY3A0d3E2MENMZzZiQTdjaG1GeGhHM0dKcXZLUjZ6WVRFcW5mc3hZ?oc=5": {
+  "t": "音楽テクノロジー音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkcFd1ektrLXd5cG12U2JKWkJGV2M2SmkxMDBkQV9hVVhzZXEySmhxcVRlakxacld4MC15cjB5QWNzRXFPTThLUGpac3RLel96eGFnVlFWZ3FOQjdXcWVWSjQyRGw2NW1RRlVvZU9ISQ?oc=5": {
+  "t": "音楽テクノロジー音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBfN3FRM2QwWUk4YWY0X1Vfa0VYUEVQN3FGdm1IWFU0bmlUbnlGSmZ6bmszSDlGT2YtSUd3WGhBZGliSU9YNThvUkxwdWhRRnhBeHhvWDMwQXNRR1JpTXU2Y282REFDT2ItSmd2czVwWDBGWlE2X2c?oc=5": {
   "t": "音楽テクノロジー音楽ニュース速報",
   "d": "音楽テック音楽ニュース速報 Sonicstate"
  }
