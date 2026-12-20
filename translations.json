@@ -1,24 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/first-love-by-love-synths-fm.html": {
-  "t": "FIRST LOVE by LOVE Synths | Lorna Dune による FM シンセサイザー サウンドの探求",
-  "d": "VCO USA によるビデオアップロード「電子ミュージシャン、作曲家によるこの 6 分間の音楽パフォーマンスで、アイスランドの楽器メーカー @LOVESynthesizers による革新的な FM シンセサイザー、FIRST LOVE の音の可能性を探ってください。"
- },
- "https://www.matrixsynth.com/2026/12/cherry-audio-dw-8k-mpe-presets-sampler.html": {
-  "t": "チェリーオーディオ | DW-8K MPE プリセット サンプラー with Andrew Longhurst",
-  "d": "Cherry Audio によるビデオアップロード「DW-8K シンセサイザーは、互換性のある MPE コントローラーに対する DW-8K の応答を微調整するための MIDI ポリフォニック エクスプレッション (MPE) 設定の新しい実装を備えています。これらのコントロールにより、…"
- },
- "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OT3VSOFlSS0VKbTNybEkxQ2ZucGR0Nl85VmFSSjJ4bXBzc2F6S2JueXlST2NoWEFERTdBU3hIdDM1NzNjOUlJQjV4c25DQTFFNDBzd3pIcnVFbUFVQVBYS3FqbzM5MEw4RVBNeWd5bG16NEltS1hBT2tmZTNRd0k?oc=5": {
-  "t": "BLEASS がスペクトル共鳴器を更新",
-  "d": "BLEASS がスペクトル共鳴器 Sonicstate を更新"
- },
- "https://news.google.com/rss/articles/CBMifkFVX3lxTE1PdkZyWHptMW5MckduTEhTNEw3WjRxeVdMU1hfOU82cHVmeGRuY2dDN21hRkE1blpjZURIYmg5OEZDYUgxeVNwbHlBM3d0Z2Y4UzZXcDdFTUV2bllkZmRZcW9EZ1pDdHM1bUZuVmJTaDBDeDJyampBNWlubnBSdw?oc=5": {
-  "t": "インテリジェントなリズム＆ドラムジェネレーター",
-  "d": "インテリジェントなリズム＆ドラムジェネレーター Sonicstate"
- },
- "https://www.matrixsynth.com/2026/12/1225-electrocomp-eml-200-cxm-1978.html": {
-  "t": "1/2/25 エレクトロコンプ EML 200 + CXM 1978",
-  "d": "Cfpp0 によるビデオアップロード"
- },
  "https://synthanatomy.com/2026/12/audiokit-pro-super-c80-review-a-yamaha-cs-80-emulation-for-ios-musicians.html": {
   "t": "AudioKit Pro Super C80 レビュー: iOS ミュージシャン向けの Yamaha CS-80 エミュレーション",
   "d": "AudioKit Pro Super C80 は、iOS 用の最初の Yamaha CS-80 エミュレーションです。ズボンのポケットに収まり、macOS で動作します。先週、新シリーズ『ブレードランナー 2099』が Amazon Prime で初公開され、[...] The post AudioKit P…"
@@ -3198,5 +3178,25 @@
  "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/": {
   "t": "Steinberg Cubasis 3.9 にステムセパレーション、テープサチュレーション、新しいアルペジエーターが追加",
   "d": "Steinberg Cubasis 3.9 では、MediaBay の改善と iOS 27 と iPhone Duo のサポートに加え、最大 6 パートのステム分離、AUv3 MIDI Learn、テープ サチュレーション エフェクト、新しいアルペジエーターが追加されています。… 続きを読む Steinberg Cuba…"
+ },
+ "https://www.gearnews.com/stimmverk-free-plugins/": {
+  "t": "STIMMVERK、VORLAN、loadNgo: 今週の無料プラグイン",
+  "d": "STIMMVERK は Kraftwerk のロボット ボイスを DAW にもたらし、VORLAN はマルチエンジン シンセ、loadNgo で IR を組み合わせて使用できます: 今週の無料プラグイン!投稿 STIMMVERK、VORLAN、loadNgo: 今週の無料プラグインが登場…"
+ },
+ "https://www.matrixsynth.com/2026/12/k-sequential-fourm-torso-s-4-kaoss-pad_099555777.html": {
+  "t": "K&B#055 – シーケンシャル フォーム、トルソー S-4 + カオス パッド nts-3 – 短い IDM 即興演奏",
+  "d": "fbnfrtg によるビデオアップロード「Sequential Fourm、Torso S-4、kaoss Pad nts-3 を使用した短い IDM 即興セッション。#sequentialfourm #torsos4 #IDM #ExperimentalMusic #Synthesizer #LiveImprovisation」"
+ },
+ "https://www.matrixsynth.com/2026/12/svensson-49-almost-ready.html": {
+  "t": "スヴェンソン 49 – ほぼ準備完了!",
+  "d": "True Cuckoo によるビデオアップロード「Svensson 49 の最初のバッチの予約注文は 1 日で完売しました。非常に誇りに思います! すべてのサウンドを完成させました! それも非常に誇りに思います! 最初のバッチは 2027 年初めにヨーロッパのほとんどの地域に出荷される予定です。Make…"
+ },
+ "https://www.matrixsynth.com/2026/12/stage-for-heritage-modular-webapp.html": {
+  "t": "Heritage モジュラー Web アプリの STAGE",
+  "d": "f1oat3d によるビデオアップロード「Heritage Modular Web アプリの新しい STAGE のテスト」"
+ },
+ "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUm9qdzM0cW10aGptaDZ5Wl9Lc3N4TlMtaTUxQVp0UFNEdXhhMmludWgta2w5Y2dwVW5GNU90eGtRd1Qwd19xQzN1NktuMWlES2E4N0hVZk5jVlpSN3prdjdQcnJiVUpaazliT1NObW1oMFZkQ1ZnQklFTVBEN1ZnZWlB?oc=5": {
+  "t": "Darkglass Electronics のアナグラム更新",
+  "d": "Darkglass Electronics がアナグラム Sonicstate を更新"
  }
 }
