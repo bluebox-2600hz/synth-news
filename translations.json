@@ -1,8 +1,4 @@
 {
- "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYURJeEh5NFJfaVVzdDYxcWNFQUpUaGtJRjlIeXVTUS11NmM5ZzMyby1OYmdqdzFyY0pqWnE5YzJCZUxxZVFDWDI0V0hPOEdZX19yZHdZZVQ4N3V3QWlDOENIYWJZN0w1MGtyS3lfTTgzREtwdFhPZFRBd3FwWkxvekM5TDVpWEE?oc=5": {
-  "t": "ファンキーなグルーヴとリズムのコレクション",
-  "d": "ファンキーなグルーヴとリズムのコレクション Sonicstate"
- },
  "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcXFDNG51WTRvRDhMY3JWZ3FadUtsUEN5R1E3dXJIR3gxUENWemRqSGk2UjVrTHJDZGJPcEZwc2hVc0dRZVlxamVvcFdiWk9YR1docUVRNE5XUHRRTUxHUDdxUkZUYTV2NHBlVmd1V0VWczhQVFhpdzlFOGVGcl9ERGQ0N3ltYjd2U3c?oc=5": {
   "t": "VAV X-WAVE を使用したホリデー モジュール レシピ",
   "d": "VAV X-WAVE Sonicstate を使用したホリデー モジュラー レシピ"
@@ -3198,5 +3194,9 @@
  "https://news.google.com/rss/articles/CBMicEFVX3lxTFBIeVVhLU5VeGtKQkdHcjM1TUwybGc4bktNZEV5QXRrUVh2NmpXX2FZaWpmWDlseS1PWXY2LXFEQlhxZ2xHOU0ySTEwVnJ2djk1dVNjMG12Z1lXQmlmU3RDZGI2dEZWbG1sUnl0aDhNVG0?oc=5": {
   "t": "音楽テクノロジー音楽ニュース速報",
   "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://www.synthtopia.com/content/2026/12/20/virsyn-tera-pro-3-4-sample-oscillator/": {
+  "t": "VirSyn Tera Pro 3.4 にグラニュラー モードとヴィンテージ モードを備えたサンプル オシレーターが追加",
+  "d": "VirSyn Tera Pro 3.4 は、ユーザー録音、Freesound 検索、粒状テクスチャー、ビンテージ サンプラー キャラクターをモジュラー合成アーキテクチャに組み込むサンプル オシレーターを追加します。… 続きを読む VirSyn Tera Pro 3.4 はサム…"
  }
 }
