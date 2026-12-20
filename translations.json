@@ -1,24 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/atrium-midi-scale-takeover.html": {
-  "t": "アトリウム MIDI スケール テイクオーバー",
-  "d": "Whimsical Raps によるビデオアップロード 「Atrium は他の人たちとうまくプレイでき、幅広い仲間と一緒に快適に走ることができます! ドラムマシン、DJ ソフトウェア、DAW、または単純に MIDI キーボードに接続することもできます。Atrium は喜んでさまざまなものを提供します。"
- },
- "https://synthanatomy.com/2026/12/virsyn-addstation-futuristic-additive-synthesizer-with-morph-sequencing-for-ios.html": {
-  "t": "VirSyn AddStation: モーフィング加算シンセ (iOS/macOS) が無料の 2.0 アップデートを取得",
-  "d": "VirSyn AddStation 2.0: iOS および macOS 用のモーフィングシーケンス可能な加算シンセサイザーが、無料の 2.0 アップデートを取得しました。 6 年前、VirSyn の Harry Gohs は、彼の以前の加算機能を取り入れたシンセサイザーである AddStation をリリースしました。"
- },
- "https://www.matrixsynth.com/2026/12/midi-sequencer-with-external-trigger.html": {
-  "t": "外部トリガー付きMIDIシーケンサー",
-  "d": "Collector Current によるビデオアップロード「外部 MIDI トリガーを使用してパターンを進める、私が作成したシンプルな SH-101 スタイルの MIDI シーケンサーのデモ。ソース コードはこちら: https://github.com/jacobvosmaer/midi-... ブログ: htt…"
- },
- "https://www.matrixsynth.com/2026/12/acid-mode.html": {
-  "t": "アシッドモード",
-  "d": "sequentix によるビデオアップロード「ACID モードは、注意深くモデリングされた TB303 フィルターのモジュレーションとアクセントの動作を備えた MKS8E のモノフォニック アサイン モードです。カットオフはエンベロープ モジュレーションの深さに合わせて調整され、レゾナンスがコントロールされたスイープで…"
- },
- "https://www.matrixsynth.com/2026/12/santa-rocking-blipblox.html": {
-  "t": "サンタが揺れる Blipblox",
-  "d": "Blipblox Sound Labによるビデオアップロード「ジングルベルのことは忘れてください…今年のサンタクロースは、シンセリードとエレクトロビートがすべてです。私たちは北極に立ち寄り、赤いスーツを着た男性にビートメイキングを試してもらいました。そして、これが…"
- },
  "https://www.matrixsynth.com/2026/12/first-love-by-love-synths-fm.html": {
   "t": "FIRST LOVE by LOVE Synths | Lorna Dune による FM シンセサイザー サウンドの探求",
   "d": "VCO USA によるビデオアップロード「電子ミュージシャン、作曲家によるこの 6 分間の音楽パフォーマンスで、アイスランドの楽器メーカー @LOVESynthesizers による革新的な FM シンセサイザー、FIRST LOVE の音の可能性を探ってください。"
@@ -3198,5 +3178,25 @@
  "https://www.synthtopia.com/content/2026/12/19/native-instruments-massive-xl-2-1-mpe-support/": {
   "t": "Native Instruments Massive XL 2.1 に MPE とノートごとのエクスプレッションが追加",
   "d": "Native Instruments Massive XL 2.1 では、MPE、VST3 Note Expression、より高速なサンプルベースのパッチ生成が追加されているほか、ワークフローの改善と主力ウェーブテーブル シンセサイザー用の新しい拡張ブラウザが追加されています。… 続きを読む Na…"
+ },
+ "https://www.matrixsynth.com/2026/12/complete-vintage-1983-alpha-syntauri.html": {
+  "t": "完全なヴィンテージ 1983 Alpha Syntauri コンピューター ミュージック システム",
+  "d": "MR TUNA Music によるビデオアップロード「箱、オリジナルのソフトウェアとマニュアル、Apple IIe コンピューター + 2 つのディスクドライブ、1 つの Roland DG モニターシステム、2 つのペダル、2 つの周辺機器を完備した 1983 Alpha Syntauri コンピューター ミュージック システムを販売します…"
+ },
+ "https://www.synthtopia.com/content/2026/12/19/microwave-sampler-brings-beatmaking-and-scratching-to-iphone-and-ipad/": {
+  "t": "MICROWAVE//SAMPLER は iPhone と iPad にビートメイキングとスクラッチをもたらします",
+  "d": "MICROWAVE//SAMPLER は、サンプルのチョッピング、ステムの分離、パフォーマンス エフェクト、タッチ コントロールのスクラッチを組み合わせた iPhone および iPad のビートメイキング アプリで、記録されたジェスチャーがアレンジ タイムラインに統合されています。… R…"
+ },
+ "https://www.synthtopia.com/content/2026/12/19/chroma-audio-announces-free-chroma-pocket-groovebox-and-plugin-collection/": {
+  "t": "Chroma Audio が無料の Chroma Pocket Groovebox とプラグイン コレクションを発表",
+  "d": "Chroma Audio は、無料の 8 トラック ブラウザーおよびモバイル グルーヴボックスである Chroma Pocket を、Windows のプラグイン コレクションと音楽制作用の追加の無料オーディオ エフェクトとともに発表しました。… 続きを読む Chroma Audio Announce…"
+ },
+ "https://www.matrixsynth.com/2026/12/slow-notion-just-exploring.html": {
+  "t": "Slow Notion - ただ探索するだけです。 。 。 。 。 。 。",
+  "d": "ビデオのアップロード者: • Will's Witchcraft •"
+ },
+ "https://www.synthtopia.com/content/2026/12/19/steinberg-cubasis-3-9-adds-stem-separation-tape-saturation-and-a-new-arpeggiator/": {
+  "t": "Steinberg Cubasis 3.9 にステムセパレーション、テープサチュレーション、新しいアルペジエーターが追加",
+  "d": "Steinberg Cubasis 3.9 では、MediaBay の改善と iOS 27 と iPhone Duo のサポートに加え、最大 6 パートのステム分離、AUv3 MIDI Learn、テープ サチュレーション エフェクト、新しいアルペジエーターが追加されています。… 続きを読む Steinberg Cuba…"
  }
 }
