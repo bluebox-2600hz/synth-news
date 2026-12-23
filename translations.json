@@ -1,128 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/07/synthmaker-filament-is-a-browser-based-modular-synthesizer-with-real-circuit-simulation/": {
-  "t": "SynthMaker Filament は、実際の回路シミュレーションを備えたブラウザベースのモジュラー シンセサイザーです",
-  "d": "SynthMaker Filament は、回路シミュレートされたモジュール、自動演奏 Kestrel ケース、ハードウェアにインスピレーションを得た設計を探求するガイド付きレッスンを備えた、ブラウザーで再生可能なモジュラー シンセサイザーです。… 続きを読む SynthMaker Filament は…"
- },
- "https://synthanatomy.com/2026/12/synthmaster-2-kv331-audio-s-flagship-synth-plugin-is-free-desktop-ios-for-one-week.html": {
-  "t": "Synthmaster 2: KV331 Audio のフラッグシップシンセプラグインは 1 週間無料 (デスクトップ/iOS)",
-  "d": "Synthmaster 2 のフルバージョンを 1 週間限定で無料でダウンロードできます: KV331 Audio のかつての主力マルチエンジン シンセサイザー プラグインです。 2 年前、KV331 Audio は人気のマルチエンジン シンセサイザー プラグイン Synthm を置き換えました。"
- },
- "https://www.synthtopia.com/content/2026/12/07/free-polyphonic-pitch-editor-pitchnet-1-0-now-available/": {
-  "t": "無料のポリフォニック ピッチ エディター、PitchNet 1.0 が利用可能になりました",
-  "d": "Session Loops の無料のオープンソース PitchNet 1.0 は、ボーカル チューニング ツール、ニューラル再合成、クラシック DSP エンジンとともに、コードやアンサンブルの個々のノートを編集します。… 続きを読む 無料のポリフォニック ピッチ エディター、PitchNet 1…"
- },
- "https://www.synthtopia.com/content/2026/12/07/free-six-operator-fm-synthesizer-psorvia-fm-designed-to-make-fm-easy/": {
-  "t": "無料の 6 オペレーター FM シンセサイザー、PSOrvia FM、FM を簡単にするように設計",
-  "d": "Petit Souris PSOrvia FM 1.0.1 は、32 のアルゴリズム、カスタム ルーティング、ステップ シーケンサー、1,153 のプリセットを備え、macOS、Windows、Linux をサポートする無料の 6 オペレーター FM シンセサイザーです。… 続きを読む 無料の 6 オペレーター FM シンセサイザー…"
- },
- "https://www.synthtopia.com/content/2026/12/07/soundedit-1-4-adds-sampler-focused-loop-editing-and-batch-conversion/": {
-  "t": "SoundEdit 1.4 はサンプラーに重点を置いたループ編集とバッチ変換を追加",
-  "d": "Audiofile Engineering の SoundEdit 1.4 は、永続的なサンプラー ループ メタデータ、バッチ変換ツール、およびハードウェア サンプラー用のサウンド準備のサポートを備えた Mac オーディオ エディターを更新します。… 続きを読む SoundEdit 1.4 サンプルを追加…"
- },
- "https://www.synthtopia.com/content/2026/12/07/korg-sq-1-mkii-adds-midi-in-transposition-custom-scales/": {
-  "t": "KORG SQ-1 mkII に MIDI イン、トランスポーズ、カスタム スケールを追加",
-  "d": "KORG SQ-1 mkII は、デュアル CV/GATE 出力と実践的なパフォーマンス コントロールを維持しながら、MIDI IN、USB-C、リアルタイム トランスポーズ、カスタム スケールを備えたコンパクトな 2 x 8 ステップ シーケンサーをアップデートします。… 続きを読む KORG SQ-1 mkII…"
- },
- "https://www.synthtopia.com/content/2026/12/07/terminal-vst-instant-8-sampler-sequencer/": {
-  "t": "Terminal VST Instant 8 はサンプリング、FM ドラム、ループ スライシングを組み合わせます",
-  "d": "Terminal VST Instant 8 は、Windows および macOS 向けのサンプル再生、FM ドラム合成、自動ループ スライス、再合成、トラックごとのエフェクトを組み合わせた 8 トラック サンプラーおよびステップ シーケンサーです。… 続きを読む Terminal V…"
- },
- "https://www.synthtopia.com/content/2026/12/07/spacekidlabs-intros-three-free-plugins-bird-gendy-granular-drums/": {
-  "t": "SpaceKidLabs が 3 つの無料プラグインを紹介: BIRD、GENDY、Granular Drums",
-  "d": "SpaceKidLabs は 3 つの無料 macOS プラグインをリリースしました。BIRD、物理モデリング シンセです。 GENDY、確率的波形計測器。 … 続きを読む SpaceKidLabs の紹介…"
- },
- "https://www.synthtopia.com/content/2026/12/07/kasser-synths-dapsg-pairs-two-real-sn76489-chips-for-stereo-chiptune-synthesis/": {
-  "t": "Kasser シンセ DAPSG は、ステレオ チップチューン合成用に 2 つの本物の SN76489 チップをペアにします",
-  "d": "Kasser Synths の手作り DAPSG は、アルペジエーター、モジュレーション、MIDI 入力、SD カード VGM プレーヤーを備えたステレオ楽器に 2 つの本物の SN76489 サウンド チップを搭載しています。… 続きを読む Kasser Synths DAPSG ペア 2 つの本物の SN76489 チップ…"
- },
- "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZDJub1NqUXROZHE2ZVozNnM0Q2VhLUpQVVhqRWZrb0RrYkZ1WmRueW0zRkFsZTcwX3d5VXRXdlZTY0RiQUZCNnJlM1ZyZWF4TkdSVnpJYmp4NlFEWmNtcU91YTNyTDRVelhyTDJiMW9nNEl0Nkk2Zk90TU5TMk1TcjgtRWpIc1ZvQ3ZFc3pjbnd5VmM?oc=5": {
-  "t": "Hydrasynth Deluxe Oxygène 50 周年記念エディション",
-  "d": "Hydrasynth Deluxe Oxygène 50 周年記念エディション Sonicstate"
- },
- "https://www.gearnews.com/bitwig-studio-6-studio/": {
-  "t": "Bitwig Studio 6.2 がパブリック ベータ版に登場!",
-  "d": "現在パブリックベータ版の Bitwig Studio 6.2 には、イベント モジュレーター、ステム分離、ARA 2 サポート、ワークフローの改善などの強力な新機能が追加されています。 The post Bitwig Studio 6.2 がパブリック ベータ版に登場!最初にギアに登場しました…"
- },
- "https://www.gearnews.com/roland-n-vision-review-synth/": {
-  "t": "Roland n/vision: ウェーブテーブル シンセ用の新しい Momo Müller ソフトウェア エディター",
-  "d": "Momo Müller は、Roland n/vision 用に人気のソフトウェア エディターの 1 つをリリースしました。 DAW からウェーブテーブル シンセを快適にコントロール! The post Roland n/vision: ウェーブテーブル用の新しい Momo Müller ソフトウェア エディタ…"
- },
- "https://www.synthtopia.com/content/2026/12/08/drumboy-pro-firmware-1-10-adds-10-synth-engines-expanded-routing/": {
-  "t": "Drumboy Pro ファームウェア 1.10 は 10 個のシンセ エンジンと拡張されたルーティングを追加します",
-  "d": "Randomwaves Drumboy Pro ファームウェア 1.10 は、オープンソース DIY ドラム マシンに 10 個のサンプルまたはシンセ レイヤー、5 つのドラム エンジンと 5 つのメロディック エンジン、拡張されたルーティング、新しいエフェクト、およびより深いシーケンスを追加します。… 続きを読む Drumboy Pro F…"
- },
- "https://www.synthtopia.com/content/2026/12/08/fm-1-multiverse-1-0-brings-12-new-audiovisual-instruments-to-m-vave-fm-1/": {
-  "t": "FM-1 Multiverse 1.0 は 12 の新しいオーディオビジュアル機器を M-VAVE FM-1 に導入します",
-  "d": "Matias Gay の無料 FM-1 Multiverse 1.0 は、12 のオーディオビジュアル インストゥルメントを、個別のサウンド、ビジュアル、コントロール、GPL ライセンスのソース コードを備えた M-VAVE FM-1 用の 2 つの選択可能なファームウェア パッケージに結合します。… 続きを読む FM-1…"
- },
- "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/": {
-  "t": "ブルー ランタン、購入前に試せるユーロおよびムーグ フォーマット用の 5 つの新しいモジュールを紹介",
-  "d": "Blue Lantern Modules には、アンビエント合成、ドラム、スピーチ、ウェーブテーブル、テクノに及ぶ 5 つの新しいデジタル モジュールがあります。それぞれが独自のファームウェアを実行し、無料のブラウザー デモでプレビューできます。… 続きを読む ブルー ランタンの紹介…"
- },
- "https://www.synthtopia.com/content/2026/12/08/tonecraft-tokyo-locus-wave-is-a-free-spatial-wavetable-synth-for-mac-windows/": {
-  "t": "Tonecraft Tokyo LOCUS WAVE は Mac および Windows 用の無料の空間ウェーブテーブル シンセです",
-  "d": "LOCUS WAVE は、完全なシンセ エンジン、アルペジエーター、シーケンサー、ランドスケープ ベースのウェーブテーブル エディターと、空間的なサウンドの定位と移動を組み合わせた、Windows および macOS 用の無料のウェーブテーブル シンセです。… 続きを読む Tonecraf…"
- },
- "https://www.synthtopia.com/content/2026/12/08/tacta-percussion-a-nord-drum-inspired-drum-synth-for-iphone-ipad/": {
-  "t": "TACTA Percussion Nord Drum にインスパイアされた iPhone & iPad 用ドラムシンセ",
-  "d": "Trambustissimo TACTA Percussion は、Nord Drum 3P キットのインポート、AUv3 サポート、ソングおよびセットリスト モード、およびライブ パフォーマンス ツールを備えた、iPhone および iPad 用の 6 ボイス ドラム シンセサイザーおよびステップ シーケンサーです。… 続きを読む TACTA Per…"
- },
- "https://www.synthtopia.com/content/2026/12/08/altered-labs-releases-four-drum-machines-for-ios-desktop-vcv-rack/": {
-  "t": "Altered Labs が iOS、デスクトップ、VCV ラック用の 4 つのドラムマシンをリリース",
-  "d": "Altered Labs は、個別の音声ディストーション、柔軟なステップ シーケンス、iOS、デスクトップ プラグイン、Linux、VCV ラックのバージョンを備えた、クラシックな Roland リズム ユニットにインスピレーションを得た 4 つのドラム マシンをリリースしました。… 続きを読む Alte…"
- },
- "https://www.gearnews.com/neve-elements-studio/": {
-  "t": "Neve Elements: 完全なリコール可能なアナログ エコシステム",
-  "d": "新しい Neve Elements と 8424E は、24 チャンネルのコンソールと 8 チャンネルのアウトボード プロセッサーを備えた包括的なリコール可能なミキシング システムを形成します。 The post Neve Elements: 完全なリコール可能なアナログ エコシステム appeared first on…"
- },
- "https://www.gearnews.com/behringer-polivoks-synth/": {
-  "t": "ベリンガー・ポリヴォクス: ボリヴォクスが上陸した!",
-  "d": "Behringer Polivoks がついに登場しましたが、この新しいバージョンもオリジナルと同じくらい神秘的です。 The post ベリンガー・ポリヴォクス：ボリヴォクスが上陸！最初に gearnews.com に掲載されました。"
- },
- "https://www.gearnews.com/behringer-mini-pops-7-synth/": {
-  "t": "Behringer Mini Pops 7: Jean-Michel Jarre のドラムマシンがベリンガー仕様に",
-  "d": "ベリンガー ミニ ポップス 7 がついに登場しました。 KORG アナログ プリセットのすべての優れた機能が、手頃な価格のプログラマブル ボックスで入手可能になりました。 The post Behringer Mini Pops 7: Jean-Michel Jarre のドラムマシンが Behring を獲得…"
- },
- "https://www.gearnews.com/the-usual-suspects-jade-synth/": {
-  "t": "ユージュアル・サスペクツ ジェイド: DAW に Roland JD-990 を入れてみよう",
-  "d": "ユージュアル・サスペクツ ジェイドは、Roland の豪華な JD-900 をソフトウェアで再現したものです。 Roland および BOSS エフェクトのスイートも入手できます。 The post ユージュアル・サスペクツ ジェイド: DAW に Roland JD-990 を入れてみよう appeared first on gearn…"
- },
- "https://synthanatomy.com/2026/12/warsaw-wave-revolt-a-synthesizer-plugin-that-is-quick-easy-and-flexible-to-patch.html": {
-  "t": "Warsaw Wave Revolt: パッチを迅速、簡単、かつ柔軟に適用できるシンセサイザー プラグイン",
-  "d": "Warsaw Wave Revolt は、使いやすさ、スピード、柔軟性に重点を置いた、macOS、Linux、Windows 用の新しいパッチ可能なシンセサイザー プラグインです。新しいモジュラー スタイルのシンセサイザー プラグインがいくつあるか数え切れません [...]"
- },
- "https://synthanatomy.com/2026/12/is-behringer-working-on-an-oxygene-korg-mini-pops-7-clone.html": {
-  "t": "Behringer Mini Pops 7 は予約注文の準備ができています (EU および US): Korg アナログ リズム ボックスのクローン",
-  "d": "Behringer Mini Pops 7 は予約注文の準備ができています。同じ RD-78 フォーマットの同じ名前のコルグ アナログ リズム ボックスのクローンです。 Sweetwater が Behringer Mini Pops 7 の予約注文を開始した後 [...] Behringer M 以降…"
- },
- "https://www.matrixsynth.com/2026/12/noiz-virus-norns-script-by-spike.html": {
-  "t": "noiz ウイルス - SPIKE the Percussionist による Norns スクリプト",
-  "d": "GitHub フォーラムのリンク: https://llllllll.co/.. 「noiz ウイルスは 42 個のウイルスの実際のゲノムを読み取り、それらを再生します。(42 という数字はウイルスですらない。) 3 文字ごと (コドン) がアミノ酸を作り、すべてのアミノ酸が…"
- },
- "https://www.matrixsynth.com/2026/12/modal-resonance.html": {
-  "t": "モーダル共鳴",
-  "d": "Manic Modular によるビデオアップロード「Analogue Solution Filtopia にディレイとリバーブを加えて遊んでいます。シーケンスは Five12 シーケンスからの 16 ステップで、トランスポーズとレートの調整のためのモジュレーションが含まれています。"
- },
- "https://synthanatomy.com/2026/12/behringer-polivoks-new-duophonic-analog-synth-in-collaboration-with-vladimir-kuzmin.html": {
-  "t": "Behringer Polivoks が予約注文の準備ができました: ヴィンテージのソビエトのデュオフォニック アナログ シンセのクローン",
-  "d": "Vladimir Kuzmin (RIP) との共同制作による、ビンテージのソビエト製デュオフォニック アナログ シンセのクローンである Behringer Polivoks が現在予約注文可能です。 10 月末、ソニックステートはベリンガーのポリヴォクス セキュリティを発見しました。"
- },
- "https://www.matrixsynth.com/2026/12/prophet-rev2-sound-demo-genesis-vol1.html": {
-  "t": "Prophet Rev2 サウンドデモ |ジェネシス Vol.1 | 128 のカスタムパッチとプリセット",
-  "d": "ULTIMATE X SOUNDS によるビデオのアップロード |プレミアム シンセ プリセット 「このビデオでは、ULTIMATE X SOUNDS が Sequential / DS 用に開発した 128 個のカスタム パッチのコレクションである GENESIS X SOUNDS Vol.1 から厳選したサウンドを紹介します。"
- },
- "https://www.matrixsynth.com/2026/12/buchla-de-poitrine-unfolded.html": {
-  "t": "展開されたポワトリンのブーシュラ",
-  "d": "トッド・バートンによるビデオのアップロード 「数週間前にこれを私の Patreon / synthtodd でリリースしました。そして、これを楽しんでくれる人がもっといるかもしれないと思いました。」"
- },
- "https://www.matrixsynth.com/2026/12/arpeggiator-going-nuts-1485.html": {
-  "t": "アルペジエーターがおかしくなる [1485]",
-  "d": "Buchla Explorations (Demut Wesen) によるビデオアップロード「[1485] 今回は、Buchla Easel Command での Kaitly Aurelia Smith スタイルのジャムで、ゆっくりとブレイクビート トラックに融合し、再び Daphne スタイル トラックに融合しています…"
- },
- "https://www.matrixsynth.com/2026/12/93026-cabs-rearranged-rolandryk-system.html": {
-  "t": "9/30/26 (キャブ再配置) Roland/RYK System 100m + Waveform LPG + PV DDL-3 + CXM 1978 + MIDIVERB II",
-  "d": "Cfpp0 によるビデオアップロード \"9/30/26 (キャビネットを再配置) Roland/RYK System 100m + Waveform LPG + Peavey DDL-3 + CXM 1978 + Alesis MIDIVERB II (40) 110 個の VCO が漂流していたため、最上部の E-licktronic キャビネットに移動されました…"
- },
  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWZta1Bhd2NrUkRTZElUT3pwbW05SFBLbEtZajdyZ3hpbGlhb2pFbzhQX0JhYzR4TFdLeWVaeEpnU2c1UVJYSWRYXzF3S2VYWV9pVzd1Z3FVMzVOa3V2NndsV21ITEdsZmQtYnBObkZFbjhDRFhnZGN2RVBZYmEwd1JLYUlLb3ZL?oc=5": {
   "t": "PhotonDSP が 3D プラグイン革命を発表",
   "d": "PhotonDSP が 3D プラグイン革命を発表 Sonicstate"
@@ -3198,5 +3074,129 @@
  "https://synthanatomy.com/2026/12/low-hiss-systems-espi-mini-an-open-sp-1200-clone-for-under-1000.html": {
   "t": "Low Hiss Systems eSPi Mini: 1000 ドル未満のオープン SP-1200 クローン",
   "d": "フランスの Low Hiss Systems は、1000 ドル未満で電池駆動のオープン SP-1200 クローンである eSPi Mini をプレビューしています。 SP-1200は今年、音楽テクノロジーの世界で再び注目を集めています。ベリンガーが発表 [...] T…"
+ },
+ "https://www.matrixsynth.com/2026/12/he-got-to-play-unreleased-c25-synth.html": {
+  "t": "彼は未発表の C25 シンセを演奏することになりました",
+  "d": "Anthony Marinelli Music によるビデオアップロード 「発売前に、Nonlinear Labs の C25 を手に入れました。これはプロトタイプで、Nonlinear Labs の Tim Sund が私が演奏している間、一緒に座ってくれました。あまり話はありません。私は…"
+ },
+ "https://www.matrixsynth.com/2026/12/s2400-gets-huge-update-sp1200-mode-dj.html": {
+  "t": "S2400が大幅アップデート！ SP1200モード、DJモード、新DSPエンジン",
+  "d": "Isla Electronics によるビデオ アップロード 「S2400 向けにこれまでに行った最大のファームウェア アップデートがもうすぐ登場します! このビデオでは、DSP システムの完全な書き換えなど、私たちがこれまで取り組んできたことを紹介します。"
+ },
+ "https://www.matrixsynth.com/2026/12/12232026-synton-fenix-2-3.html": {
+  "t": "2026 年 12 月 23 日 シントン フェニックス 2 および 3",
+  "d": "バッチシャによるビデオアップロード 「ワークショップの後、Synton モジュラーシンセサイザーで短いセッションを行う前に服を着替えるという考えはありませんでした。虫食いされた古い青いボックスシーツも悪くありません!!!」"
+ },
+ "https://www.matrixsynth.com/2026/12/introducing-lifeforms-sv-1v-software.html": {
+  "t": "Lifeforms SV-1v ソフトウェア シンセサイザーのご紹介",
+  "d": "ピッツバーグ モジュラー シンセサイザーによるビデオ アップロード こちらもご覧ください Lifeforms SV-1v: ピッツバーグ モジュラー ソフトウェア - PatchFLIP 「当社の最も人気のあるインストゥルメントのエミュレーションである Lifeforms SV-1v は、クラシックなピッツバーグ サウンドをキャプチャします。"
+ },
+ "https://www.matrixsynth.com/2026/12/noisespace-iosmac-updated-to-ver-12.html": {
+  "t": "NoiseSpace（iOS/Mac）がver.1にアップデートされました。 1.2",
+  "d": "Igor Vasiliev によるビデオアップロード「NoiseSpace で忘れられた世界のサウンドを探索してください。放棄された宇宙ステーション、失われた異星文明、無限の回廊、黙示録的な風景、そして現実を超えた奇妙な場所。…"
+ },
+ "https://www.gearnews.com/1980s-rack-gear-studio/": {
+  "t": "1980 年代のラックギア: 現在のプラグインよりサウンドが優れていますか?",
+  "d": "お気に入りのレコードの作成に役立ったエフェクトや現代のオルタナティブをいくつか紹介しながら、1980 年代のラックギアを振り返ります。 1980 年代以降のラックギア: 現在のプラグインよりもサウンドが優れていますか?食欲をそそる…"
+ },
+ "https://www.matrixsynth.com/2026/12/one-last-time-this-year-and-then-f-it.html": {
+  "t": "今年最後にもう一度、そしてF@#& It",
+  "d": "Isobutane によるビデオアップロード「@Polyend Drums で作成しました。ご視聴いただきありがとうございます。」"
+ },
+ "https://www.matrixsynth.com/2026/12/ems-keyboard-driven-electronic-music.html": {
+  "t": "EMS — キーボード駆動の電子音楽作曲",
+  "d": "Intermynd Instruments によるビデオのアップロード Intermynd Instruments は PS VITA 用の DS-8 Drumstream を購入しました。プレイリスト: 1. EMS — キーボード駆動の電子音楽作曲 2. EMS → Ableton Live | MIDIアウト、ステム、編集可能なMI…"
+ },
+ "https://www.matrixsynth.com/2026/12/modal-electronics-carbon8-sound-demo-no.html": {
+  "t": "Modal Electronics Carbon8 - サウンドデモ (会話なし) |ハイファン",
+  "d": "Hi-Fans によるビデオアップロード"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/templo-devices-introduces-4-track-portable-multitrack-recorder/": {
+  "t": "Templo Devices、4トラックポータブルマルチトラックレコーダーを発表",
+  "d": "Templo Devices の 4 Track は、アナログ チャンネル ストリップ、可変テープ速度、逆再生、内蔵リバーブ、USB-C オーディオ インターフェイス機能を備えたバッテリー駆動の 4 トラック レコーダーおよびルーパーです。… 続きを読む Templo De…"
+ },
+ "https://synthanatomy.com/2026/12/surge-xt-1-4-0-free-flagship-synth-plugin-gets-a-major-feature-update.html": {
+  "t": "Surge XT 1.4.0: 無料のフラッグシップシンセプラグインが主要な機能アップデートを取得",
+  "d": "macOS、Linux、Windows 用の無料のオープンソース フラッグシップ シンセサイザー プラグインである Surge XT 1.4.0 が、メジャーな機能アップデートを取得しました。 2026 年、無料のシンセサイザー プラグインを求める競争が勃発しました。誰もが望んでいます [...] T…"
+ },
+ "https://www.gearnews.com/dazzle-zebra-sounds-presets-synths/": {
+  "t": "素晴らしい Zebra サウンドとプリセット",
+  "d": "うーん、彼のゼブラエンジンはすごいですね。今回、Expressive E は、300 個の新しい MPE 中心のプリセットを素晴らしいバンドルとして提供します。この投稿は、Zebra のサウンドとプリセットの魅力が最初に gearnews.com に掲載されました。"
+ },
+ "https://cdm.link/muro-box-midi-controlled-music-box/": {
+  "t": "MIDIコントロールオルゴール「Muro Box」の魅惑の世界",
+  "d": "ミュージシャンが電子音響サウンドと「音響合成」への情熱を再燃させる中、MIDI コントロール下に置かれた精巧なクラシックがここにあります。 Mura Box N40は、2つのオルゴール機構を組み合わせた楽器です。"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/phantom-sun-semi-modular-synth-for-ipad-adds-generative-patch-tools-more/": {
+  "t": "iPad 用 Phantom Sun セミモジュラーシンセに生成パッチツールなどを追加",
+  "d": "Electric Atlas Instruments の Phantom Sun 1.1 アップデートでは、Generate および Vary パッチ ツール、Wabi Sabi Waves による 138 個のプリセット、再設計されたプリセット ブラウザ、タッチ コントロールと AUv3 操作の改良が追加されています。… 続きを読む Phan…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/wavy-industries-beacon-wireless-midi/": {
+  "t": "Wavy Industries ビーコンは超低遅延ワイヤレス MIDI をコンパクトなハードウェアに実現",
+  "d": "Wavy Industries のビーコンは、最小遅延 0.75 ミリ秒のコンパクトな Bluetooth 6.2 ワイヤレス MIDI インターフェイスで、TRS および USB-C MIDI の 4 つのデバイスをサポートし、接続プロファイルと常時オンの MIDI レコーダーを備えています。… 続きを読む Wavy…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/z1-is-an-open-source-korg-m1-emulator-that-runs-original-firmware/": {
+  "t": "Z1 は、オリジナルのファームウェアを実行するオープンソースの Korg M1 エミュレータです",
+  "d": "Z1 は、オリジナルの機器ファームウェアを実行できる DSP チップのエミュレーションを含む、ハードウェア レベルで Korg M1 を再現することを目的としたオープンソース ソフトウェア プロジェクトです。… 続きを読む Z1 はオープンソース K…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/unfiltered-audio-haze-brings-experimental-audio-processing-to-ios/": {
+  "t": "フィルタリングされていない Audio Haze が iOS に実験的なオーディオ処理をもたらす",
+  "d": "Unfiltered Audio により、Haze が iPhone と iPad に導入され、リキッド オーディオ バッファー、テープ、グラニュラー、スペクトル モードがスタンドアロン アプリおよび AUv3 エフェクトとして利用可能になりました。… 続きを読む Unfiltered Audio Haze Brings Experiment…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/acustica-audio-boy-8-virtual-analog-synthesizer/": {
+  "t": "Acustica Audio、BOY-8 バーチャル アナログ シンセサイザーを発表",
+  "d": "Acustica Audio の BOY-8 は、オシレーター ドリフト、ステレオ ボイス パンニング、MPE サポート、統合エフェクト ラックを備えた 8 ボイスのバーチャル アナログ シンセサイザーです。… 続きを読む Acustica Audio、BOY-8 バーチャル アナログ シンセサイザーを発表…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/free-kns-synth-e-inspired-by-classic-ems-synthesizers/": {
+  "t": "クラシックな EMS シンセサイザーからインスピレーションを得た無料の KNS Synth-E",
+  "d": "Jonathan Knightsnare の無料 KNS Synth-E は、EMS VCS3 と Synthi を利用しており、16 x 16 ピン マトリクス、6 ボイス ポリフォニー、800 のプリセット、内蔵エフェクトを備えています。… 続きを読む クラシックな EMS シンセサイザーからインスピレーションを得た無料 KNS Synth-E"
+ },
+ "https://www.gearnews.com/the-best-synths-for-beginners-1/": {
+  "t": "初心者に最適なシンセサイザー 2027: 初めてのシンセサイザーの購入",
+  "d": "初めてのシンセサイザーを購入する準備はできていますが、何を買えばいいのかわかりませんか?初心者に最適なシンセサイザーをいくつか紹介します。 The post The Best Synths for Beginners 2027: Buy Your First Synth appeared first on gearnews.com 。"
+ },
+ "https://www.matrixsynth.com/2026/12/erica-synths-resonant-filterbank-lofi.html": {
+  "t": "Erica Synths Resonant Filterbank: LoFi プリセット デモ (トークなし)",
+  "d": "Richard DeHove によるビデオアップロード 「シンセサイザーで行う最初のテストは、レゾナンスを慎重に調整することです。そこに興味深いものが存在する傾向があります。つまり、名前の一部に「レゾナント」が含まれ、複数の周波数帯域を持つマシンです。"
+ },
+ "https://synthanatomy.com/2026/12/studiologic-supersledge-the-yellow-sledge-synthesizer-lives-on-in-software.html": {
+  "t": "Studiologic SuperSledge: 黄色の Sledge シンセサイザーはソフトウェアでも生き続けています",
+  "d": "Studiologic SuperSledge は、黄色の Sledge Synthesizer をソフトウェア シンセとして macOS、Linux、Windows、iOS に提供します。 今年は多くの驚きをもたらしました。ビンゴ カードには決して載っていなかったものです。ちょうどキリストに間に合うように…"
+ },
+ "https://synthanatomy.com/2026/12/ixox-preenfm3-firmware-2-0-from-an-fm-synth-to-a-multi-layer-multi-engine-open-powerhouse.html": {
+  "t": "ixox preenFM3 ファームウェア 2.0: FM シンセからマルチレイヤー、マルチエンジンのオープンパワーハウスへ",
+  "d": "ixox preenFM3 の新しいファームウェア 2.0 は、FM シンセサイザーをマルチレイヤー、マルチエンジンの強力なシンセサイザーに変えます。ポータブル FM シンセは、大々的に宣伝された FM-1 シンセサイザーよりもずっと前から存在していました。たとえば、preenFM、crea…"
+ },
+ "https://www.synthtopia.com/content/2026/12/22/level-mirror-plugin-compares-audio-before-and-after-processing-at-matched-levels/": {
+  "t": "レベルミラープラグインは、一致したレベルで処理する前と後のオーディオを比較します",
+  "d": "Tokyomeltdown の Level Mirror プラグインを使用すると、プロデューサーは処理済みオーディオと未処理オーディオを一致するラウドネスで比較でき、サイドチェーン ルーティングや macOS DAW でのレイテンシーの追加を行わずに 2 つのインスタンスを自動的に調整できます。… 続きを読む L…"
+ },
+ "https://www.matrixsynth.com/2026/12/technosaurus-system-d-handmade.html": {
+  "t": "テクノサウルス システム D - ハンドメイドのミニチュア 1/6 スケール。",
+  "d": "ロナウド・ロペス・テイシェイラROLTによるビデオアップロード"
+ },
+ "https://www.synthtopia.com/content/2026/12/22/genoma-turns-dna-into-music-sneak-preview/": {
+  "t": "Genoma が DNA を音楽に変える (スニーク プレビュー)",
+  "d": "Genoma は、Giorgio Sancristoforo によるゲノム ミュージック ワークステーションで、グラニュラー シンセシス、VSTi および MIDI 出力、10 トラック レコーダーを備え、DNA データを音楽シーケンスに変換します。… 続きを読む Genoma が DNA を音楽に変える…"
+ },
+ "https://www.matrixsynth.com/2026/12/the-legendary-studiologic-sledge-is.html": {
+  "t": "伝説の Studiologic Sledge が帰ってきました。そして、これまで以上に強力になっています。",
+  "d": "Studiologic によるビデオアップロード「SuperSledge をご紹介します。次世代ソフトウェア シンセサイザーとして再考された、象徴的な Sledge サウンドです。オリジナルのすべてのキャラクター、個性、クリエイティブな精神が受け継がれています。さらに可能性が拡張されました。"
+ },
+ "https://news.google.com/rss/articles/CBMiekFVX3lxTE1fLXhDVDlqeWdkTS0zdkhKbHlqQ2JFWnNucGRNcmZMMk8tbEluTi1DQ1ZGS3lfZ05MRnp4YzVtUXAwX1UzbW9OVUNSQWdSbTJKbnk3aGQ0ZDRyS3IwZUdEWHlVaUdlMGh3VGpfSW0wcDlzcWRhUjl3LUdB?oc=5": {
+  "t": "BLEASS がスペクトラル ゲートをリリース",
+  "d": "BLEASS が Spectral Gate Sonicstate をリリース"
+ },
+ "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDhYdno4UHZIa3Y4SmxTaEpTWnZPWlJXRzF4eWZMRTJhMGRacWtJb255TXJlWlVqVWtoTmhYSi1Eb3Voak52am12Zk9zYVhTRGRNUEM1RVR2WF9qMkQxcUtRczZFTUloZ1VYUjNKcXFMRTlPdHRvaUVwSVFvZldPOXZMeTNld29wLVE?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMijwFBVV95cUxPVFFWcE42bHlybG9sTWxlWjZwZlh6QTJnRGVHbzV6QVhTbGNOWDhZcU81MUtWRTZ0LXkyNEFMdDQ2bWdMVlBrOGpaS3RUc2JET05PLVdrZ0NpT3ZkY0dtQ3dlX094T2NpUGtnU3FkMWppYTg0Rl9pczl6LUNjMWk4ZUczcnB3Ym1LeEs1eV80SQ?oc=5": {
+  "t": "NI、Maschine+ を AI エージェントに公開",
+  "d": "NI、Maschine+ を AI エージェントに公開 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wY2RPV0F5c3JTZUR3Y1ZJMnVfTEsyQmYzYk1jR2JsdUNESkppZmZPa3gyRzBDeXRJWWRuTXlhVndMdF90NjhiVENhcjNvWFppVFhxUTg0NVlkS0ZBV3J1SGY3TVNJQUxWZUJVYVZScFd6TkVkOFpWMHdpTzRRdw?oc=5": {
+  "t": "DAW 用の Roland JD-990 を無料で提供",
+  "d": "DAW Sonicstate 用の Roland JD-990 を無料で提供"
  }
 }
