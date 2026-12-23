@@ -1,104 +1,4 @@
 {
- "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeWZta1Bhd2NrUkRTZElUT3pwbW05SFBLbEtZajdyZ3hpbGlhb2pFbzhQX0JhYzR4TFdLeWVaeEpnU2c1UVJYSWRYXzF3S2VYWV9pVzd1Z3FVMzVOa3V2NndsV21ITEdsZmQtYnBObkZFbjhDRFhnZGN2RVBZYmEwd1JLYUlLb3ZL?oc=5": {
-  "t": "PhotonDSP が 3D プラグイン革命を発表",
-  "d": "PhotonDSP が 3D プラグイン革命を発表 Sonicstate"
- },
- "https://www.synthtopia.com/content/2026/12/07/10-ways-to-get-more-from-m-vave-fm-1/": {
-  "t": "M-VAVE FM-1 シンセサイザーをさらに活用する 10 の方法",
-  "d": "M-VAVE FM-1 はポケット FM シンセの枠を超えました。オープン ファームウェア、MIDI コントローラー、タブレット統合、DAW コントロール、DIY 改造、有望な交換用マザーボードについて調べてください。… 続きを読む… もっと読む 10 の方法…"
- },
- "https://www.synthtopia.com/content/2026/12/07/arctone-studio-1-0-lets-you-create-multi-synth-patches-splits-more/": {
-  "t": "Arctone.studio 1.0 でマルチシンセ パッチ、スプリットなどを作成可能",
-  "d": "Arctone Systems arctone.studio 1.0 は、サポートされているプラグインからプリセットを検索可能なブラウザに収集し、サウンドベースの検索、レイヤー化されたパッチ、パフォーマンス ツール、遡及的なオーディオおよび MIDI 録音を備えています。… 続きを読む Arc…"
- },
- "https://www.matrixsynth.com/2026/12/zak-sound-protonium-raizes-player.html": {
-  "t": "ZAKサウンドプロトニウム＆レイズプレイヤー",
-  "d": "ZAK Sound によるビデオアップロード「Raizes Player で選択された Protonium プリセットのキーボード プレイスルー。雰囲気のあるテクスチャから未来的なシンセ サウンドまで、ピッチとモ…"
- },
- "https://www.synthtopia.com/content/2026/12/07/kv331-audio-gives-away-synthmaster-2-for-windows-mac-ios/": {
-  "t": "KV331 Audio が Windows、Mac、iOS 用 SynthMaster 2 をプレゼント",
-  "d": "KV331 Audio は、2026 年 12 月 14 日まで、Windows、macOS、iOS で完全な SynthMaster 2 ハイブリッド シンセサイザーを無料で提供しています。このプロモーションには、デスクトップ プラグインとスタンドアロン/AUv3 iOS アプリが含まれます。… 続きを読む KV331 Audi…"
- },
- "https://www.synthtopia.com/content/2026/12/07/1010music-opens-bento-blackbox-2-to-third-party-plugins-with-new-sdk/": {
-  "t": "1010music が新しい SDK で Bento と blackbox 2 をサードパーティのプラグインに開放",
-  "d": "1010music は、Bento および blackbox 2 用のベータ版プラグイン SDK をリリースしました。これにより、開発者は、将来のバージョンで予定されている MIDI エフェクトとオーディオ ジェネレーターを使用して、トラックおよび DJ スタイルの XY パフォーマンス エフェクトを作成できます。"
- },
- "https://www.synthtopia.com/content/2026/12/07/modwerk-brings-community-firmware-mods-to-seven-elektron-instruments-zoom-ms70-cdr/": {
-  "t": "Modwerk が 7 つの Elektron Instruments、Zoom MS70-CDR にコミュニティ ファームウェア Mod を導入",
-  "d": "Modwerk は、Elektron Octatrack、Digitakt、Digitakt II、Digitone、Analog Rytm、Analog Four、Mode 用の新しい合成、エフェクト、シーケンス、ワークフロー オプションを備えた、コミュニティ ファームウェア MOD のためのブラウザベースのワークショップです。"
- },
- "https://www.synthtopia.com/content/2026/12/07/paintiano-turns-music-into-paintings-and-photos-into-music/": {
-  "t": "Paintiano は音楽を絵画に、写真を音楽に変える",
-  "d": "Paintiano は、MIDI、オーディオ、ライブ マイク入力を繰り返し可能な絵画に変換する音楽視覚化アプリで、ペインター スタイルと AI 作曲ツールを使用して写真を音楽として解釈することもできます。… 続きを読む Paintian…"
- },
- "https://www.synthtopia.com/content/2026/12/07/free-browser-based-groovebox-features-four-synth-engines/": {
-  "t": "無料のブラウザベースの Groovebox には 4 つのシンセ エンジンが搭載されています",
-  "d": "Jonny Larsson Synth は、バーチャル アナログ、FM、ウェーブテーブル、物理モデリング エンジンを備えた無料のブラウザ ベースの楽器で、さらにドラム キット、シーケンス、ループ レコーディング、コード ツール、MIDI サポートも備えています。… 続きを読む 無料ブラウザ B…"
- },
- "https://www.synthtopia.com/content/2026/12/07/dystopian-waves-intros-krusis-algorithmic-drum-generator/": {
-  "t": "Dystopia Waves イントロズ Krusis アルゴリズム ドラム ジェネレーター",
-  "d": "Dystopia Waves は、RHETON と DBot MIDI Humanizer の無料リリースに加えて、20 のグルーブ スタイル、8 つのフィル タイプ、統合サンプラーを備えたアルゴリズム ドラム ジェネレーター KRUSIS をリリースしました。"
- },
- "https://www.synthtopia.com/content/2026/12/07/orthrus-a-two-layer-sampler-with-cross-sculpting-now-available/": {
-  "t": "クロススカルプティングを備えた 2 レイヤーサンプラー、Orthrus が登場",
-  "d": "Sinai Audio の Orthrus は 2 レイヤー サンプラーで、各レイヤーが 5 つのスカルプティング モード、5 つのフィルター タイプ、モジュレーションおよびコンボリューション リバーブを使用して他のレイヤーのサウンドを形作ることができます。パブリック ベータ版は 12 月 10 日まで実施されます。…読む…"
- },
- "https://www.matrixsynth.com/2026/12/amazing-analog-gs-music-e7-arpeggios.html": {
-  "t": "素晴らしいアナログ GS ミュージック e7 |アルペジオ |エリカシンセナイトバーブ |",
-  "d": "TeknoBaby によるビデオアップロード「このシンセは、トランスやメロディックなテクノ アルペジオに最適です。Nightverb に入力され、UAD Struder Tape エミュレーションとタッチの EQ と穏やかなコンプレッションで処理されます。Sub Bass は…"
- },
- "https://www.matrixsynth.com/2026/12/zlobs-filter-just-got-insane-expander.html": {
-  "t": "Zlob のフィルターに非常識なエキスパンダーが追加されました",
-  "d": "Metamyther によるビデオアップロード「Zlob 状態変数フィルターからさらに創造的な可能性を解き放ちたい場合は、この新しいエキスパンダーの詳細な説明で、このコンパクトなユーロラック モジュールがどのように変化するかを正確に示します。"
- },
- "https://www.matrixsynth.com/2026/12/bodysynths-laboratory-feedback-filter.html": {
-  "t": "Bodysynths Laboratory - フィードバック - フィルター - ディレイ - Sonic LAB",
-  "d": "sonicstate によるビデオアップロード「Løst LVLS ( / @lostlvls ) は、コンパクトなデュアルチャンネル電圧制御エフェクトユニットおよびノイズマシンである @BodySynths Laboratory を紹介します。これは、フィードバック、ゲインステージング、自己オシ…"
- },
- "https://www.matrixsynth.com/2026/12/exploring-eurorack-ecosystem-with.html": {
-  "t": "Plinky と LD3 によるユーロラック エコシステムの探索",
-  "d": "Meska (Meska) によるビデオアップロード「ユーロラックエコシステムサウンドの出現順のクイックジャム: MI ワープによるボコード音声、ベースライン: FM OP プラス、フォルダーへのノイズと、クリッピングとフィードバックの並列処理によるバキューム VCA…"
- },
- "https://www.matrixsynth.com/2026/12/nexus-5.html": {
-  "t": "ネクサス5",
-  "d": "DATABROTH によるビデオアップロード 「私の完全なレビューはここで読むことができます: https://www.databroth.com/blog/nexus-... https://gumroad.com/databroth で私のウェーブテーブルとプリセットをチェックしてください。私の Patreon に参加してください https://www.patreon.com/databroth」"
- },
- "https://www.matrixsynth.com/2026/12/korg-opsix-mkii-module-altered-fm.html": {
-  "t": "Korg Opsix MkII Module 変更された FM シンセサイザー",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/korg-wavestate-mkii-module-wave.html": {
-  "t": "Korg Wavestate MkII モジュール ウェーブ シーケンシング シンセサイザー",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/korg-modwave-mk1-mk2-module-wavetable.html": {
-  "t": "Korg Modwave MK1 & MK2 モジュール ウェーブテーブル シンセサイザー",
-  "d": "MK1 (上) このリストから MK2 (下) このリストから 追加の Perfect Circuit リスト 興味深いことに、KORG は、MKII キーボードの赤いタッチ パッドのように 2 つを区別しませんでした。あなたはできる…"
- },
- "https://cdm.link/liquid-sky-xxxmas/": {
-  "t": "Liquid Sky の V4CO、GLITHc、PPG W2.2×4 モジュールの驚異的なフラッシュ セール",
-  "d": "これは超限定的であり、CDM のみに公開されていますが、Liquid Sky d-vices は、ワイルドでユニークな V4CO デュアル ウェーブテーブル オシレーター、PPG W2.2x4 ボイス、…"
- },
- "https://www.matrixsynth.com/2026/12/korg-ms2000b-virtual-analog-keyboard.html": {
-  "t": "コルグ MS2000B バーチャル アナログ キーボード シンセサイザー SN 001058",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/arp-3620-keyboard-controller-original.html": {
-  "t": "ARP 3620 キーボード コントローラー - オリジナル",
-  "d": "この eBay 出品経由 追加のアナログ米国出品 これは表面の状態は良好ですが、修理が必要です。おそらく20年以上保管されていたものと思われます。いくつかの 3604 と一緒にこれを見つけました。これは…"
- },
- "https://www.matrixsynth.com/2026/12/fundus-12-retro-synths-for-your.html": {
-  "t": "FUNDUS – ハンドヘルド用の 12 台のレトロなシンセ | TrimUI ブリック + アンバーニック RG40XX H",
-  "d": "grosserd によるビデオアップロード Trimui Brick は Amazon で見つけることができます 0:00 MIDI キーボードを接続します0:05 12 台のレトロ シンセ、1 台ずつ0:30 STAPEL、今後さらに追加予定 – Brick と RG40XX H \"FUNDUS は 12 台のクラシック シンセの棚です…"
- },
- "https://www.matrixsynth.com/2026/12/ernte-every-sound-becomes-pad-listening.html": {
-  "t": "ERNTE – あらゆるサウンドがパッドになる | TrimUI Brick + Anbernic RG40XX H 用リスニング サンプラー",
-  "d": "grosserd によるビデオアップロード Trimui Brick は Amazon で見つけることができます 章: 0:00 ERNTE が聴く - マイクからライブ 0:10 ビートがキットを演奏する - 各パッドを形成する 0:22 演奏モード 0:33 ファイルからジャズ ループを収集する 0:44 S…"
- },
- "https://www.matrixsynth.com/2026/12/korg-sq-1-mk2-meets-swen2-unforeseen.html": {
-  "t": "Korg SQ-1 MK2 と SWEN2 の出会い: 予期せぬもの |オメガdB",
-  "d": "OMEGA dB によるビデオアップロード 「「Meets」シリーズのこの新しいエピソードでは、KORG SQ-1 MK2 が、ゲートと CV 信号のランダムなシーケンスによる予測不可能なアナログ シンセサイザーとハードウェア ジャムでアナログ スウェーデン SWEN2 と出会います…"
- },
  "https://www.matrixsynth.com/2026/12/hum-2-totally-unique-synthesizer.html": {
   "t": "HUM 2 — まったくユニークなシンセサイザー",
   "d": "BoBeats によるビデオアップロード「今日は Nyström Instruments の HUM 2 をテストしています!」内容: 00:00 イントロとサウンドデモ 02:50 HUM2 とは何ですか? 04:15 HUM2の使い方 13:50 「ループ」の仕組み 16:00 クールなサウンドの例 17:3…"
@@ -3198,5 +3098,105 @@
  "https://news.google.com/rss/articles/CBMifkFVX3lxTE8wY2RPV0F5c3JTZUR3Y1ZJMnVfTEsyQmYzYk1jR2JsdUNESkppZmZPa3gyRzBDeXRJWWRuTXlhVndMdF90NjhiVENhcjNvWFppVFhxUTg0NVlkS0ZBV3J1SGY3TVNJQUxWZUJVYVZScFd6TkVkOFpWMHdpTzRRdw?oc=5": {
   "t": "DAW 用の Roland JD-990 を無料で提供",
   "d": "DAW Sonicstate 用の Roland JD-990 を無料で提供"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/addac-system-introduces-addac322-wireless-controller-module-for-eurorack/": {
+  "t": "ADDAC System がユーロラック用 ADDAC322 ワイヤレス コントローラ モジュールを発表",
+  "d": "ADDAC System の ADDAC322 は、ワイヤレス デュアル ジョイスティック コントローラーとユーロラック レシーバーを組み合わせ、再パッチせずに CV およびゲート コントロールを提供するほか、表現力豊かなモジュラー パフォーマンスを実現するスタンドアロン Bluetooth MIDI を提供します。"
+ },
+ "https://www.matrixsynth.com/2026/12/dance-of-sugar-plum-fairy-synth-and-sax.html": {
+  "t": "シュガープラムフェアリーのダンス - シンセとサックスジャム",
+  "d": "Gregory Ney によるビデオアップロード「チャイコフスキーの「砂糖梅の妖精の踊り」のテーマに基づいたシンセサイザーとサクソフォンのジャム」"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-prophet-5-c-o-n-t-i-n-u-o-s.html": {
+  "t": "連続預言者-5 |継続的なドリフト |ヴァルハラ・スーパーマッシブ",
+  "d": "Timm Brockmann によるビデオのアップロード 「このビデオでは、Sequential Prophet-5 を使用した新しい球状サウンドによる即興演奏が見られます。」"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-fourm-synthesizer-and.html": {
+  "t": "シーケンシャル FOURM シンセサイザーと KEYSOLUTIONS FX スイート",
+  "d": "James Dyson によるビデオアップロード「Sequential FOURM Synthesizer And KEYSOLUTIONS FX Suite Custom JD Patches FX 'Space' 'Dual Delay' 'KeyView' https://www.keysolutionssounds.com/」"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/digital-digger-is-a-free-sampling-app-with-ai-stem-separation-more/": {
+  "t": "Digital Digger は AI ステム分離などを備えた無料のサンプリング アプリです",
+  "d": "Digital Digger は、波形編集、6 ステム AI 分離、サンプル ライブラリ管理を無料のデスクトップ アプリで組み合わせて、サウンドを整理し、個人的なサンプリング コレクションを構築します。… 続きを読む Digital Digger は無料です…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/studiologic-revives-the-sledge-synthesizer-as-supersledge-software-instrument/": {
+  "t": "Studiologic、Sledge シンセサイザーを SuperSledge ソフトウェア インストゥルメントとして復活",
+  "d": "Studiologic は、Sledge シンセサイザーを SuperSledge として復活させます。SuperSledge は、6 つのオシレーター、PPG ウェーブテーブル、拡張されたサウンド デザイン、VST3 および AU プラグインのサポートを備えた強力なソフトウェア インストゥルメントです。"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/schmidt-vi-software-recreation-of-the-schmidt-eightvoice-now-available/": {
+  "t": "Schmidt Eightvoice を再現した Schmidt Vi ソフトウェアが利用可能になりました",
+  "d": "UJAM は、Schmidt Vi を自社ストアに導入し、490 のハードウェア プリセットと 3 つの無料ボーナス プラグインを備えた 20,000 ユーロの Schmidt Eightvoice のソフトウェア再作成を提供します。… 続きを読む Schmidt Vi ソフトウェアの Schm…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/nonlinear-labs-c25-synthesizer-first-look/": {
+  "t": "Nonlinear Labs C25 シンセサイザーのファーストルック",
+  "d": "アンソニー マリネリとティム サンドが未発表の Nonlinear Labs C25 を探索し、そのサウンド、ペダル モジュレーション、表現力豊かなピッチ ベンド コントロールを新しいファーストルック ビデオでデモしています。… 続きを読む Nonlinear Labs C25 シンセ…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/first-look-pittsburgh-modular-lifeforms-sv-1v-software-synthesizer/": {
+  "t": "ファーストルック: Pittsburgh Modular Lifeforms SV-1v ソフトウェア シンセサイザー",
+  "d": "Pittsburgh Modular の Lifeforms SV-1v は、コンポーネント モデル化されたオシレーター、パッチ可能な信号パス、7 つのエフェクトを備え、クラシックなセミモジュラー アナログ シンセをソフトウェアで再現しています。"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/zynthian-makes-big-bet-on-vibe-coding-opening-platform-to-ai-assisted-development/": {
+  "t": "Zynthian が「Vibe コーディング」に大きな賭けをし、AI 支援開発にプラットフォームを開放",
+  "d": "Zynthian は、オープンソースの楽器プラットフォームを AI 支援開発に適応させ、ミュージシャンや開発者がカスタム シンセ エンジンを構築し、楽器を拡張できるようにすることを目指しています。… 続きを読む Zynthian は大きな賭けをします…"
+ },
+ "https://www.matrixsynth.com/2026/12/christmas-songs-on-diy-polysynth-on.html": {
+  "t": "ブレッドボード上の DIY ポリシンセでクリスマスソング",
+  "d": "LOOK MUM NO COMPUTER によるビデオアップロード「ITS のクリスマス ダウンロード クリスマス ジャムをダウンロード Patreon でクリスマスを検索してください。たくさんの録音があります。その他にもたくさんあります。そして、このチャンネルをここでサポートしてください:- https:// / lookmumnocomputer」"
+ },
+ "https://www.matrixsynth.com/2026/12/its-christmas-most-fantastic-synth.html": {
+  "t": "クリスマスだよ！ (ポーリー・ボウによる最も素晴らしいシンセ・アドベンチャー)",
+  "d": "Modal Electronics と Magic Synth Adventure によるビデオ アップロード「究極のノスタルジックなクリスマス ポップ サウンドを作成するために、過去に戻った Paulee Bow に参加してください! このビデオでは、Paulee がパワフルで温かみのあるエンジンを探求します。"
+ },
+ "https://www.matrixsynth.com/2026/12/122226-christmas-song-roland-sh-101-cxm.html": {
+  "t": "12/22/26 (ザ・クリスマス・ソング) Roland SH-101 + CXM 1978 + Alesis MIDIVERB II",
+  "d": "動画アップロード by Cfpp0 「12/22/26 (The Christmas Song) Roland SH-101 + CXM 1978 + Alesis MIDIVERB II 急性咽頭炎の直火で焼く栗。メリークリスマス！」"
+ },
+ "https://www.matrixsynth.com/2026/12/melbourne-instruments-roto-control_0754218516.html": {
+  "t": "Melbourne Instruments Roto-Control、Bitwig、Sting VST、インセイン アシッド ミュージック ジャム",
+  "d": "Your Will Be Done On Earth によるビデオアップロード「2026 12 22 14 42 48 私はハンドモデルではありません、ごめんなさい ❤️ Melbourne Instruments Bitwig Sting VST」"
+ },
+ "https://www.matrixsynth.com/2026/12/library-for-roto-control-store.html": {
+  "t": "ROTO-CONTROL 用ライブラリ: 無制限のプラグイン マッピングを保存し、ワンクリックでロード",
+  "d": "Manatee Audio によるビデオアップロード「ROTO-CONTROL は 64 のプラグイン マッピングを保持します。ROTO-CONTROL のライブラリは、Mac 上で作成したすべてのマッピングを保持し、ワンクリックでそれらをユニットにロードします。ライブラリを入手します (早期購入で £19…"
+ },
+ "https://www.matrixsynth.com/2026/12/awakening-analog-pads-with-prophet-rev.html": {
+  "t": "Awakening - Prophet Rev-2、Prophet 6、Mother-32 のアナログ パッド",
+  "d": "lucafrancinimusic によるビデオアップロード「Prophet Rev-2、Prophet 6、Mother-32 を備えたアナログ パッド。シンセは Cubase から MIDI を受け取り、フィルターを微調整するだけです。」"
+ },
+ "https://www.matrixsynth.com/2026/12/when-i-grow-up-i-want-to-be-synthesizer.html": {
+  "t": "大きくなったらシンセサイザーになりたい",
+  "d": "Ehsan Gelsi によるビデオアップロード https://ehsangelsi.bandcamp.com/"
+ },
+ "https://www.matrixsynth.com/2026/12/roland-juno-106-80s-retro-synthwave.html": {
+  "t": "ローランド Juno-106 | 80 年代のレトロなシンセウェーブ – アナログ ヴィンテージ シンセで音楽をドライブ",
+  "d": "RetroSound によるビデオアップロード「1980 年代の黄金のシンセ時代への旅に戻りましょう! このデモでは、伝説的な Roland Juno-106 アナログ シンセサイザーを使用して、スムーズで再現性のある本格的なビンテージ シンセ サウンドを作成しています。"
+ },
+ "https://www.matrixsynth.com/2026/12/forest-of-silara-access-virus-ti2-piano.html": {
+  "t": "シララの森 |アクセス ウイルス TI2 とピアノ",
+  "d": "Modularis によるビデオアップロード「遠い惑星に到着して、なんだか我が家にいるような気分になったら、どんな気分になりますか? Forest of Silara は、Access Virus TI2 とピアノをフィーチャーしたオリジナルの映画のような作品です。それはすべて始まりました…"
+ },
+ "https://www.matrixsynth.com/2026/12/post-apocalyptic-xmas-jam-with-some.html": {
+  "t": "ギターペダルを使った黙示録的なクリスマスジャム",
+  "d": "Christian's Sonic Spaces によるビデオアップロード「曲を推測してください;-) 次のギター ペダルを、Akai Headrush E1 の再生ヘッドの 4 つの個別の出力に接続しました: SubDecay Vitruvian Mod と Walrus Aud…"
+ },
+ "https://www.matrixsynth.com/2026/12/tales-of-chaos-dark-experimental-ambient.html": {
+  "t": "TALES OF CHAOS - ダークな実験的アンビエント",
+  "d": "FL3SHB4CK によるビデオアップロード「TALES OF CHAOS BEAN JELLY、Cutlasses GLOOP、MI Beads、Syntakt ディレイとリバーブを使ってライブ録音しました、Make some Noise!」"
+ },
+ "https://www.matrixsynth.com/2026/12/tearing-modulation-apart-exvoto-ecorche.html": {
+  "t": "モジュレーションを引き裂く | EXVOTO ÉCORCHÉ - 高度なランダム電圧発生器およびステレオ ノイズ ソース",
+  "d": "DANIELE によるビデオアップロード「EXVOTO は独立したユーロラック ブランドであり、完全に私によって作成され、運営されています。私は現在、その最初のモジュールである Écorché を現実のものにすることに取り組んでいます。これは独立したプロジェクトであるため、最初の製品は…"
+ },
+ "https://www.matrixsynth.com/2026/12/make-noise-strega-desktop-semi-modular.html": {
+  "t": "Make Noise Strega デスクトップ セミモジュラー アナログ シンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/moog-spectravox-semi-modular-analog.html": {
+  "t": "Moog Spectravox セミモジュラー アナログ スペクトル プロセッサー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/korg-volca-kick-analog-kick-drum.html": {
+  "t": "KORG Volca Kick アナログ キック ドラム シンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
  }
 }
