@@ -1,36 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/hum-2-totally-unique-synthesizer.html": {
-  "t": "HUM 2 — まったくユニークなシンセサイザー",
-  "d": "BoBeats によるビデオアップロード「今日は Nyström Instruments の HUM 2 をテストしています!」内容: 00:00 イントロとサウンドデモ 02:50 HUM2 とは何ですか? 04:15 HUM2の使い方 13:50 「ループ」の仕組み 16:00 クールなサウンドの例 17:3…"
- },
- "https://www.matrixsynth.com/2026/12/system80-eurorack-voice-jam.html": {
-  "t": "System80ユーロラックボイスジャム",
-  "d": "System80 (System80) によるビデオアップロード「友人の Solvent によるユーロラックジャム。パッチノート: フレーム外の 880 ドラムマシンが 16 ステップ、2 列のアナログシーケンサーをクロックし、個々のドラムアウトが WMD パフォーマンスを介してルーティングされます…"
- },
- "https://www.matrixsynth.com/2026/12/new-beta-1010music-plugin-sdk.html": {
-  "t": "新しいベータ版 1010music プラグイン SDK",
-  "d": "1010music によるビデオアップロード「🔌 新しいベータ プラグイン SDK、サンプル プラグイン + ベータ BENTO ファームウェア! ユーザーは、#musichardware をサードパーティの拡張用に公開することを望んでいます。私たちの答えは、#audioplugindevelopers のために公開することでした。そのため…"
- },
- "https://www.matrixsynth.com/2026/12/dmux-909-install.html": {
-  "t": "Dmux 909 のインストール",
-  "d": "sequentix によるビデオアップロード「TR909 ドラムマシンに Dmux-909 インターフェイスをインストールする手順。これにより、909 サウンドの外部トリガーと、Cirk からの内部シーケンサーの DIN 同期が厳密に同期されます。"
- },
- "https://www.matrixsynth.com/2026/12/erica-synths-db01-lxr02-sonar.html": {
-  "t": "Erica Synths DB01 LXR02 - SONAR 実験モード",
-  "d": "itramtal によるビデオアップロード「ソナーのようなエコーを伴う実験的なジャム」。"
- },
- "https://synthanatomy.com/2026/12/1010music-bento-flagship-multi-track-granular-sampler-and-groovebox.html": {
-  "t": "1010music Bento マルチトラック サンプラー: カスタム エフェクト用の新しいプラグイン SDK",
-  "d": "1010music Bento は、ポータブルでバッテリー駆動のクリエイティブなマルチトラック サンプラーであり、粒度などを備えています。新しいプラグイン SDK によりカスタム エフェクトが可能です。過去数か月にわたって、デジタル楽器の世界は大きく変化してきました。"
- },
- "https://synthanatomy.com/2026/12/1010music-blackbox-2-compact-sampler-workstation.html": {
-  "t": "1010music blackbox 2: コンパクト サンプラー ワークステーション: カスタム エフェクト用プラグイン SDK",
-  "d": "1010music blackbox 2 は現在入手可能です。2 倍のパワー、新しいハードウェアなどを備えた次世代のコンパクト サンプラー ワークステーション、カスタム エフェクト用の新しいプラグイン SDK です。ご存知のとおり、新しい 1010music […]"
- },
- "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2VmN0h5Y0FoYzJReVVHVzZ2RXpEZGZtNF92TzI4WEdfZ05xaUpwMks5THU2TkhYQWZOODV2ZFRKcnRnZk1OUEZXNlYwTGlLdG1URE9vc0ZhbHpObFVHbVkyMF9KVDNrSXZwV2Y4WTY4d0RaZmdiXzQwXzQzbTNCS3VR?oc=5": {
-  "t": "SonicState.com プレーヤー",
-  "d": "SonicState.com プレーヤー ソニックステート"
- },
  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWFtQUtNaUVKOWhmaFFLNllQcWFXZ29YYVR6cmVTdFFtOTBPdTl3WG1sSmpsOFlOa29ZdGg1SVgtYm9SVXRQck95RURCUWl3bjFLcXlZd0dLeVJGSUtOT0hLTGRmLXRud2dhWmkycFo0eEJaZ1cyLVVkZGc3WmFoVHJ5bm1Ya2xiaXR0MzJaWHJMTE9T?oc=5": {
   "t": "Hydrasynth Deluxe Oxygène 50 周年記念エディション",
   "d": "Hydrasynth Deluxe Oxygène 50 周年記念エディション Sonicstate"
@@ -3198,5 +3166,37 @@
  "https://www.matrixsynth.com/2026/12/korg-volca-kick-analog-kick-drum.html": {
   "t": "KORG Volca Kick アナログ キック ドラム シンセサイザー",
   "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://synthanatomy.com/2026/12/applied-acoustics-bundle-get-aas-session-bundle-objeq-delay-15-sound-packs-for-25.html": {
+  "t": "Applied Acoustics Bundle: AAS Session Bundle、Objeq Delay、15 サウンド パックを 25 ドルで入手",
+  "d": "Applied Acoustics Bundle は、AAS プラグイン (Session Bundle + Objeq Delay) と 15 サウンド パックを $25/27 ユーロで提供し、慈善活動をサポートします。過去には、カナダのプラグイン開発者 Applied Acoustics Systems と提携しました [.…"
+ },
+ "https://www.synthtopia.com/content/2026/12/23/virtualrobot-adds-chime-to-its-free-open-source-vst3-plugins-for-windows/": {
+  "t": "VirtualRobot が Windows 用の無料オープンソース VST3 プラグインにチャイムを追加",
+  "d": "VirtualRobot の無料の Windows VST3 コレクションには、ユークリッド MIDI ジェネレーター、ピンチ ハーモニック エフェクト、ブレス駆動の楽器、物理的にモデル化されたチャイムが含まれており、各プラグインで利用できるソース コードも含まれています。… 続きを読む…"
+ },
+ "https://synthanatomy.com/2026/12/kv331-audio-synthmaster-3-major-update-with-more-features-and-modularity.html": {
+  "t": "KV331 Audio Synthmaster 3: アップデート 3.5 は、全く新しいカスタマイズ可能な UI などをもたらします – 現在リリースされています",
+  "d": "KV331 Audio Synthmaster 3: アップデート 3.5 は、信号パスを完全なステレオにし、全く新しいカスタマイズ可能な UI などを提供します。昨年の夏、KV331 Audio のトルコの開発者は主力製品のバージョン 3.4 をリリースしました。"
+ },
+ "https://synthanatomy.com/2026/12/reveal-sound-spire-1-5-5-free-update-brings-wavetables-and-more-to-the-synth-plugin.html": {
+  "t": "Reveal Sound Spire 1.5.5 がリリースされました: 無料のウェーブテーブル アップグレード",
+  "d": "Reveal Sound Spire 1.5.5 がリリースされました。ウェーブテーブル、LFO の MSEG モードなどを追加するシンセ プラグインのメジャー無料アップデートです。ちょうどクリスマスに間に合うように、新しい Spire 1.5.5 アップデート [...] Reveal Sound Spir の投稿…"
+ },
+ "https://synthanatomy.com/2026/12/sinevibes-rerun-v3-the-self-randomizing-repeater-plugin-completely-overhauled.html": {
+  "t": "Sinevibes Rerun v3: 完全にオーバーホールされた自己ランダム化リピーター プラグイン",
+  "d": "Sinevibes Rerun v3 は、macOS、Linux、および Windows 用の自己ランダム化リピーター プラグインを完全に見直したものです。世の中には非常に美しいシンセサイザーが増えていますが、高品質なエフェクトも重要な役割を果たします。"
+ },
+ "https://www.gearnews.com/behringer-mutator-studio/": {
+  "t": "Behringer Mutator: 伝説のステレオ フィルター ユニットの復活で 90 年代を追体験",
+  "d": "1990 年代のクラシックなハードウェア フィルターを再現した Behringer の Mutator でレイブから立ち上がりましょう! Behringer Mutator: 伝説のステレオ フィルター ユニットの復活で 90 年代を追体験する記事は、gearnews.c に最初に掲載されました。"
+ },
+ "https://synthanatomy.com/2026/12/full-bucket-music-subverb-a-free-lo-fi-reverb-for-macos-and-windows.html": {
+  "t": "Full Bucket Music Subverb: macOS および Windows 用の無料の Lo-Fi リバーブ",
+  "d": "Full Bucket Music Subverb は、ゴミっぽい Lo-Fi リバーブを作成する、macOS および Windows 用の新しい無料リバーブ プラグインです。今日はクリスマスです。少なくとも、これを書いているここヨーロッパではクリスマスが始まったばかりです。 [...] 投稿フルバケ…"
+ },
+ "https://www.matrixsynth.com/2026/12/sleigh-ride.html": {
+  "t": "そりに乗る",
+  "d": "Electro-Classic Orchestra によるビデオのアップロードフィルタリングできることを覚えておいてください…"
  }
 }
