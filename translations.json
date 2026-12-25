@@ -1,8 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/roland-sp-808ex-e-mix-studio-groovebox.html": {
-  "t": "Roland SP-808EX e-ミックス スタジオ グルーブボックス",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
  "https://www.matrixsynth.com/2026/12/melbourne-instruments-roto-control.html": {
   "t": "MELBOURNE INSTRUMENTS ロトコントロール電動MIDIコントローラー",
   "d": "このリストから 追加のシグナルサウンドリスト"
@@ -3198,5 +3194,9 @@
  "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wRGg0YmllX3RCMEsxbXhtNWU5S2duNHZCc1M2MGdzT05MQlNjMFEtTzZRbDU1bnhpZXFuU3NKSVVTb3pIdU12VTBwYzB1cTBObGlJTktjRnQ4NFVIczNQOU90Q0tsZUpxdVRLMmVzeDRTZ0RFU0VRUTBTdXNpZ2c?oc=5": {
   "t": "1010music が新しいプラグイン SDK を発表",
   "d": "1010music が新しいプラグイン SDK Sonicstate を発表"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PaW9UcENmSWJuWFlrWHR5Y1VJN0NVeHZ0TVIzLVZ4YzBmemI2eXN6Um9Kc3AwYnIwRTI5Rkp3X24wSk9STnMzajFJTkZZamxwdmstT2s3aTFtZ1ZmaER0SHJTTFpQYUdSb3pBbkRQR3hBLW8?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
  }
 }
