@@ -1,76 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/how-to-make-synth-sound-for-nights.html": {
-  "t": "Nights のシンセ音の作り方 - Frank Ocean",
-  "d": "Ben Brown によるビデオアップロード「夜のシンセサウンドのプログラミング – Frank Ocean on the Prophet 6」"
- },
- "https://www.matrixsynth.com/2026/12/futureretro-introduces-fr-swynx2-final.html": {
-  "t": "FutureRetro が FR-SWYNX2 と最終 FR-777 バッチを発表",
-  "d": "via FutureRetro 新しい FR-SWYNX2 は、複数の出力、Ableton Link™、割り当て可能な拍子記号、および出力ごとのスイングを備えた、パフォーマンス重視のクロック トランスポートです。 12月にKICKSTARTERで発売される予定です。 11日。また、…"
- },
- "https://www.synthtopia.com/content/2026/12/09/grm-guitar-is-a-free-open-source-physically-modeled-guitar/": {
-  "t": "GRM Guitar は、無料のオープンソースの物理的にモデル化されたギターです",
-  "d": "GRM Guitar は、弦ごとのギター ロール、生体力学的な演奏性チェック、タブ譜のインポート、およびプラグイン インスタンスあたり最大 8 つのギターのサポートを備えた、無料のオープンソースの物理的にモデル化されたギター楽器です。"
- },
- "https://www.matrixsynth.com/2026/12/endorphines-pacific-dream-amplifier.html": {
-  "t": "エンドルフィン パシフィック ドリーム アンプ リバーブ",
-  "d": "映画のようなシンセパフォーマンス | Jay Hosking によるガンマ、AFX ステーション、エンドルフィン パシフィック ドリーム アンプのビデオアップロード「ガンマとパシフィック ドリーム アンプを使用したシンセサイザーのパフォーマンス。AFX ステーション (プラス パシフィック ドリーム アンプ)、…"
- },
- "https://www.matrixsynth.com/2026/12/tom-16-voice-polysynth-inspired-by-late.html": {
-  "t": "TOM – 70 年代後半のクラシックにインスパイアされた 16 ボイスのポリシンセ (VST3/AU)",
-  "d": "ビデオアップロード 詳細: https://www.egowaves.com/tom.html 「TOM は、70 年代後半のクラシックなアメリカのポリシンセにインスピレーションを得た、Windows および macOS 用の 16 ボイス ポリフォニック シンセです。クラシックな温かみと個性を提供します。"
- },
- "https://www.matrixsynth.com/2026/12/carousel-6-voice-round-robin.html": {
-  "t": "カルーセル: 6 ボイス ラウンドロビン シンセサイザー (2026 プロトタイプ)",
-  "d": "Laboratory 0 によるビデオアップロード「これは、6 ボイスのラウンドロビン シンセである Carousel です。さまざまなプレイ モードで、ポリ、ユニゾン、モノラルなどすべてを実行し、グローバルまたはボイスごとに編集できます。また、MIDI 経由でマルチティンバーにも対応しています。…"
- },
- "https://www.matrixsynth.com/2026/12/sequencing-nuss-skiff-make-noise.html": {
-  "t": "N.U.S.S.のシーケンススキフ |騒ぐ",
-  "d": "MAKEN0ISE によるビデオアップロード「コルグ SQ-1 シーケンサーの新バージョンで新しいユニバーサル スキフ システムをプレイ!」 https://www.makenoisemusic.com/system... 新しい Universal Skiff System の追加投稿"
- },
- "https://www.matrixsynth.com/2026/12/terrain-synth-pulse-piano.html": {
-  "t": "テレインシンセパルスピアノ",
-  "d": "Conductive Labs によるビデオアップロード https://conductivelabs.com/"
- },
- "https://www.matrixsynth.com/2026/12/larix-elektro-dual-undula-origami-duo.html": {
-  "t": "Larix Elektro DUAL UNDULA & ORIGAMI DUO / テクノパッチ",
-  "d": "BRiES によるビデオアップロード「@larix.elektro の Raphael のおかげで、Origami Duo と組み合わせるために Dual Undula を借りることができました (Origami Duo に関する私の広範なプレイスルーは以下のリンクにあります)。私はいくつかのファイルを作成するインスピレーションを感じました。"
- },
- "https://www.matrixsynth.com/2026/12/with-filler-say-goodbye-to-boring-drums.html": {
-  "t": "フィラーを使えば、退屈なドラムに別れを告げることができます",
-  "d": "Metamyther と Timo Rozendal によるビデオアップロード「Timo Rozendal の Filler は、静的なドラム パターンを、インテリジェントなフィル、バリエーションを備えた進化する動的なリズムに変換するように設計されたクリエイティブなユーロラック ドラム プロセッサーです。"
- },
- "https://www.matrixsynth.com/2026/12/pocket-eight-eight-handheld-console.html": {
-  "t": "Pocket Eight - 8 つのハンドヘルド コンソール サウンド チップ (デモ)",
-  "d": "Hügelton Instruments によるビデオアップロード「Pocket Eight は、古典的な日本の携帯ゲーム機の 8 つのサウンド チップから構築されたソフトウェア インストゥルメントです。録音は使用しません。各チップの内部で何が起こっているかを再現します。"
- },
- "https://www.matrixsynth.com/2026/12/fee-jp8k-roland-jp-8000-inspired.html": {
-  "t": "JP8k Roland JP-8000 Inspired Synthesizer for iPad - アプリ不要",
-  "d": "開発者経由: 「サンタさんを待つ間、ちょっと早めのクリスマス プレゼントです。JP8k シンセサイザーは iPad 用に作られた GUI を備えていますが、すべてのマルチタッチ スクリーンで動作します。Web アプリとしてインストールするか、ブラウザで実行してください。"
- },
- "https://www.matrixsynth.com/2026/12/the-polybrute-12-sounds-he-cant-stop.html": {
-  "t": "Polybrute 12 サウンドの演奏をやめられない!",
-  "d": "ARCZ によるビデオアップロード「私が大好きな Polybrute 12 を使ったちょっとしたサウンド操作です。使用されているサウンド パッチは Scott McAuley の Lustral vol 1 サウンド バンクからのものです。私のビデオとサウンドが気に入ったら、ぜひチェックしてください…"
- },
- "https://www.matrixsynth.com/2026/12/polyend-medusa-justin-maxwell-firmware.html": {
-  "t": "Polyend Medusa Justin Maxwell ファームウェア 5.0.58 303 エミュレーション",
-  "d": "TB303 code404.com/medusa によるビデオのアップロード"
- },
- "https://www.matrixsynth.com/2026/12/how-to-play-circuit-bent-fm-pss-synths.html": {
-  "t": "SMMP による Circuit Bent FM PSS シンセを演奏する方法",
-  "d": "この投稿に 2 番目のビデオを追加しました。"
- },
- "https://www.synthtopia.com/content/2026/12/09/the-analog-resistance-manifesto-a-digital-representation-is-not-the-thing-itself/": {
-  "t": "アナログ抵抗宣言: デジタル表現そのものが重要なわけではない",
-  "d": "楽器デザイナーのレオン・ディーワンは、デジタル表現が物理的な経験に取って代わることができるという仮定に異議を唱え、アナログ システムの予測不可能性を擁護しながら、アナログ システムを拡張するデジタル ツールを採用しています。"
- },
- "https://www.synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2/": {
-  "t": "Bitwig Studio 6.2 がイベント モジュレーター、ステム分離、ARA 2 を備えたパブリック ベータ版に登場",
-  "d": "Bitwig Studio 6.2 は、イベント レベルのモジュレーション、組み込みのステム分離、ARA 2 クリップ編集、トラック プリセット、拡張されたステム ミキシングとエクスポート ワークフローに加え、Linux の機能強化を備えたパブリック ベータ版に入ります。… 続きを読む Bitwig Stud…"
- },
- "https://www.synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem/": {
-  "t": "Erica Synths Bullfrog Mix が Bullfrog エコシステムを完成",
-  "d": "Erica Synths は、オンボード ディレイとリバーブ、マスター コンプレッサー、DJ スタイルのフィルタリング、デュアル ヘッドフォン出力を備えた 4 チャンネル パフォーマンス ミキサーで Bullfrog インストゥルメント ファミリを完成させます。… 続きを読む Erica Synths…"
- },
  "https://www.synthtopia.com/content/2026/12/09/add-an-external-audio-input-to-the-m-vave-fm-1-for-20/": {
   "t": "20 ドルで M-VAVE FM-1 に外部オーディオ入力を追加",
   "d": "20 ドルの USB ハードウェア回避策により、M-VAVE FM-1 に外部オーディオ入力が追加され、ライブ粒度処理、外部シンセ エフェクト、その他のサウンド デザインの可能性への扉が開かれます。… 続きを読む 外部オーディオ入力の追加…"
@@ -3198,5 +3126,77 @@
  "https://www.synthtopia.com/content/2026/12/26/exvoto-seeks-community-support-to-bring-its-first-eurorack-module-ecorche-into-production/": {
   "t": "EXVOTO が初のユーロラック モジュール Écorché を製品化するためにコミュニティのサポートを募集",
   "d": "独立系ユーロラック プロジェクト EXVOTO は、最初に計画されたモジュールであるエコルシェへの関心を測っており、生産を進めることができるかどうかを判断するのに役立つ無料の待機リストを用意しています。… 続きを読む EXVOTO はコミュニティ サポートを求めています…"
+ },
+ "https://www.synthtopia.com/content/2026/12/26/lumbeat-ikeys-brings-an-improvising-keyboard-player-to-ipad-macs/": {
+  "t": "Lumbeat iKeys は iPad や Mac に即興キーボード プレーヤーをもたらします",
+  "d": "Lumbeat iKeys は、ライブ MIDI 入力、AUv3 サポート、ソング アレンジ ツール、Lumbeat のドラムとベース アプリとの統合により、コード進行に合わせてピアノ、オルガン、シンセ パートを即興演奏します。… 続きを読む Lumbeat iKeys がもたらす…"
+ },
+ "https://www.synthtopia.com/content/2026/12/26/android-app-adds-scene-linked-lfos-and-recording-tools-to-roland-tr-1000-drum-machine/": {
+  "t": "Android アプリが Roland TR-1000 ドラムマシンにシーンリンク LFO と録音ツールを追加",
+  "d": "Senju は、Roland TR-1000 用の独立した Android アプリで、シーンにリンクされた LFO、シーン モーフィング、波形分析、10 分間のロールバック バッファーによる高解像度録音を追加します。… 続きを読む Android アプリにシーンリ…"
+ },
+ "https://www.matrixsynth.com/2026/12/harmonic-parallax-hanzvolt.html": {
+  "t": "調和視差 — HanzVolt",
+  "d": "HanzVolt によるビデオアップロード「Harmonic Parallax — HanzVolt オリジナル音楽と HanzVolt による 4K 60fps オーディオ同期ビジュアル」。"
+ },
+ "https://www.matrixsynth.com/2026/12/gema-for-m-vave-fm-1-amen-palette.html": {
+  "t": "M-VAVE FM-1用GeMa |アーメンパレット – 4小節ごとに進化",
+  "d": "VNY2X によるビデオのアップロード M-VAVE FM-1 は Amazon で見つけることができます。 「GeMa は M-VAVE FM-1 を、演奏中に進化する実践的な生成グルーブボックスに変えます。これは 164 BPM の Amen パレットで、4 小節ごとに進化し、…"
+ },
+ "https://www.matrixsynth.com/2026/12/lrry-stereo-field-morphing-synthesizer.html": {
+  "t": "L/RRY - FM-1 用ステレオフィールドモーフィングシンセサイザー",
+  "d": "動画アップロード by e y l v y M-VAVE FM-1 は Amazon で見つけることができます。 https://oscillr.github.io/LRRY/"
+ },
+ "https://www.matrixsynth.com/2026/12/moog-grandmother-semi-modular-analog.html": {
+  "t": "Moog Grandmother セミモジュラー アナログ キーボード シンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.gearnews.com/my-2026-highlights-in-the-world-of-synths/": {
+  "t": "シンセサイザーの世界で最も気に入っている 2026 年のハイライト",
+  "d": "2026 年も終わりに近づいているので、シンセの世界で今年のハイライトを振り返ってみます。この記事「My Favorite 2026 Highlights in the World of Synths」は、gearnews.com に最初に掲載されました。"
+ },
+ "https://www.matrixsynth.com/2026/12/moog-messenger-monophonic-analog.html": {
+  "t": "Moog Messenger モノフォニック アナログ キーボード シンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/moffenzeef-stargazer-digital-drone.html": {
+  "t": "Moffenzeef Stargazer デジタル ドローン シンセサイザー (レッド)",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/making-sound-machines-plinky-polyphonic.html": {
+  "t": "サウンドマシンの作成 Plinky+ ポリフォニックタッチシンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/korg-opsix-altered-fm-digital-keyboard.html": {
+  "t": "Korg Opsix Altered FM デジタル キーボード シンセサイザー",
+  "d": "このリストから 追加の Perfect Circuit リスト"
+ },
+ "https://www.matrixsynth.com/2026/12/dreadbox-alecto-2-voice-drum-synth.html": {
+  "t": "Dreadbox Alecto - 2 ボイスドラムシンセ - SonicLAB レビュー",
+  "d": "sonicstate によるビデオアップロード 「@Dreadbox-synths Alecto は 2 ボイスのアナログ パーカッション シンセサイザーで、ここではデスクトップ形式です。これは、はんだ不要の DIY キットとしても提供され、USB 電源で動作し、ラックに取り付けることもできます。"
+ },
+ "https://www.synthtopia.com/content/2026/12/26/mateo-mena-builds-handmade-electronic-instruments-that-blend-synthesis-and-craft/": {
+  "t": "マテオ・メナ、合成と工芸を融合させた手作りの電子楽器を製作",
+  "d": "スペインのサウンド アーティスト、マテオ メナは、モジュール式のハイパーキューブから電波天文学にインスピレーションを得た音の彫刻に至るまで、アナログ合成、伝統工芸、自然現象を融合させた手作りの電子楽器を製作しています。"
+ },
+ "https://www.matrixsynth.com/2026/12/modal-element-one-sound-demo-no-talking.html": {
+  "t": "モーダル要素 1 - サウンド デモ (会話なし) |ハイファン",
+  "d": "Hi-Fans によるビデオアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/genki-instruments-katla-friends.html": {
+  "t": "Genki Instruments カトラ＆フレンズ |ヴィンターダーゲン＆ザ・イエス・プリーズ",
+  "d": "ウィンターダーゲンによるビデオアップロード「ハッピーホリデー！私の友人のロブ（別名イエスプリーズ）と私は、クリスマスの頃に集まって音楽を書くのが伝統で、今年は2曲書きました！最初の1曲では、…"
+ },
+ "https://www.matrixsynth.com/2026/12/x-y-journey.html": {
+  "t": "X-Y の旅",
+  "d": "Vassili Kamcha によるビデオアップロード「素晴らしい EMS VCS3 のリアルタイム触覚変調」。"
+ },
+ "https://www.matrixsynth.com/2026/12/yamaha-motif-xf7-quick-demo.html": {
+  "t": "Yamaha Motif XF7 クイックデモ",
+  "d": "Seventy Three Records Music moogfish5000 が eBay にビデオをアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/classic-korg-monopoly-with-tubbutec.html": {
+  "t": "Tubbutec / Midi アップグレードを備えたクラシックな Korg MonoPoly 素晴らしい!!!",
+  "d": "この eBay リスト経由で Seventy Three Records Music によってビデオがアップロードされました。 「このシンセは素晴らしい状態にあります... キーの切れも、バッテリー漏れも、声の切れもありません。MIDI FUNCTION を追加する tubbutec ModyPoly MIDI I/O mod がインストールされています。"
  }
 }
