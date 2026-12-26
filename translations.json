@@ -1,24 +1,4 @@
 {
- "https://www.gearnews.com/roland-fantom-0-synth/": {
-  "t": "Roland FANTOM-0 アップデート 1.50 で新エフェクトを追加、より多くの DAW に対応",
-  "d": "Roland FANTOM-0 のアップデート 1.50 では、ワークステーション シンセサイザーに 3 つの新しいエフェクトが追加され、さらに DAW サポートなどが追加されています。 The post Roland FANTOM-0 アップデート 1.50 に新しいエフェクトが追加され、より多くの DAW に対応 最初に登場しました…"
- },
- "https://www.gearnews.com/torso-electronics-s4-synth/": {
-  "t": "Torso Electronics S4 14 GB: ストレージが 3 倍以上になりました",
-  "d": "新しい Torso Electronics S4 は、14 GB のストレージと再設計されたロータリー コントロールなどを提供します。そしてそれは今でも利用可能です。 The post Torso Electronics S4 14 GB: ストレージが 3 倍以上になりました appeared first on gea…"
- },
- "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ1J2TEpQX1VSdnIxLUM4ZUFfQnBfMG0xYXd2eWlmVWxBbU92ak1GS2hYNTc5STZCclFhejliQXJVeFV0SXlLU0JKN0RmNE9WZ3M0Q2Q3UTlJd3ctb1pjaUwwMkRSLTdxRzdLbUQyV1RQZWxvZkthRkIyankwQm5NOHBvSmd2dXo1OWc?oc=5": {
-  "t": "PhotonDSP が 3D プラグイン革命を発表",
-  "d": "PhotonDSP が 3D プラグイン革命を発表 Sonicstate"
- },
- "https://news.google.com/rss/articles/CBMibkFVX3lxTE96Q011NjNVSzlCZ05ia1NSV2V3aVJvbEV1Uks5Q3F1dnNOckxHRjA5bm95NUFGc0xsa2pLVk1CbkJPVTUtZXVnd1UySUtRMHZJRkdpRmxvM2dsaDB4T2JUd09Ha1p0YmJhby05dkdB?oc=5": {
-  "t": "音楽テック音楽ニュース速報",
-  "d": "音楽テック音楽ニュース速報 Sonicstate"
- },
- "https://synthanatomy.com/2026/12/sinevibes-drift-v3-the-free-wind-turbulence-simulator-fx-plugin-gets-a-major-update.html": {
-  "t": "Sinevibes Drift v3: 無料の風乱気流シミュレーター FX プラグインがメジャー アップデートされました",
-  "d": "Sinevibes Drift v3 は、macOS、Linux、および Windows 用の無料の風乱気流シミュレーター FX プラグインの 3 番目のバージョンです。私たちは皆、コーラス、フランジャー、フェイザーのエフェクトに精通しています – おそらくほとんどの人が [...] The post Sinev…"
- },
  "https://cdm.link/sinevibes-drift-plug-in-free/": {
   "t": "Sinevibes Drift プラグインの異世界のうねる風 - 無料",
   "d": "ローレンツアトラクターの風が再び吹いています。 Drift は、微調整されたオーディオ エフェクトで作られた、進化する豪華な風乱気流シミュレーターです。そして、Sinevibes は macOS、Windows、Linux 上でそれを無料で提供しています。そ…"
@@ -3198,5 +3178,25 @@
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXd1SUQtSnFWb1NDQmh5R19DTGFrRTNBNUhMRnBGVV90NHpFY0pGeHFnUFdFWXJpSGN5czVlNTZVN1dVYTh6c3RwQV9tem4xMmdPTF9KT2FTUG42dzVPMl9XV05pMGVWWTgzTEZrT196dlo0ejZhVTlqc2NaRTlOWmlCYXVJaHljYkk0?oc=5": {
   "t": "メリーシンマス 2026!あいまいなホリデー クラシック",
   "d": "メリーシンマス 2026!オブスキュア ホリデー クラシックス ソニックステート"
+ },
+ "https://www.gearnews.com/best-free-plugins-freeware-2026/": {
+  "t": "2026 年のベスト無料プラグイン: ダウンロードする価値のある 10 個の無料プラグイン",
+  "d": "バイブコーディングの流行の中で、最高の無料プラグインを選ぶのは日に日に難しくなってきています。 2026 年の私のお気に入りの景品 10 個は次のとおりです。投稿 2026 年のベスト無料プラグイン: ダウンロードする価値のある 10 個の無料プラグイン 最初に表示されました…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/rave-generation-mod-3-recreates-the-tb-303-with-expanded-acid-synth-features/": {
+  "t": "Rave Generation MOD-3 は、拡張されたアシッド シンセ機能を備えた TB-303 を再作成します",
+  "d": "Rave Generation の MOD-3 は、Roland TB-303 をソフトウェア アシッド ベース シンセとして再構築し、拡張モジュレーション、ステレオ ボイス、MIDI パターン生成、付属のフィルター エフェクトを追加します。… 続きを読む Rave Generation MOD-3 Recrea…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/sonic-weather-machine-turns-any-audio-into-an-evolving-ambient-soundscapes/": {
+  "t": "Sonic Weather Machine はあらゆるオーディオを進化するアンビエント サウンドスケープに変えます",
+  "d": "Dr Walker の Sonic Weather Machine は、iPad、Mac、Windows 用の実験的なアンビエント エフェクトおよびパフォーマンス機器であり、ほぼすべてのオーディオを進化する音のサウンドスケープに変換します。… 続きを読む Sonic Weather Machine Tu…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/a-christmas-miracle-the-complete-blade-runner-soundtrack/": {
+  "t": "クリスマスの奇跡: コンプリート・ブレードランナー・サウンドトラック",
+  "d": "ブレードランナーのファンは、今年素晴らしいクリスマスプレゼントを手に入れます。それは、ジェイソン・クルッパの 46 トラックのワークプリント再構成と、彼の 4 枚組コンプリート・スコアのアップグレードされた 45 周年記念版です。… 続きを読む クリスマスの奇跡…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/behringer-mutator-dual-analog-filter-now-available-to-preorder/": {
+  "t": "Behringer Mutator デュアル アナログ フィルターが予約注文可能になりました",
+  "d": "Behringer の MUTATOR は、独立したエンベロープ フォロワー、LFO、VCA、さらに CV と MIDI コントロールを備えたデュアルチャンネル アナログ フィルター プロセッサーです。ユーロラック互換のハードウェアは現在予約注文可能です。 続きを読む Behri…"
  }
 }
