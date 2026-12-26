@@ -1,8 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/sequential-fourm-first-look-does-it.html": {
-  "t": "Sequential Fourm の初見: 預言者のように聞こえますか?",
-  "d": "Retrothusiast によるビデオアップロード「1 つの座り方、1 つの真新しい Sequential Fourm、1 つの完成したトラック。このビデオでは、Prophet-5 ボイス アーキテクチャに基づいて構築された 4 ボイスのアナログ ポリである Sequential Fourm を初めて見ます。"
- },
  "https://www.matrixsynth.com/2026/12/how-to-make-synth-sound-for-nights.html": {
   "t": "Nights のシンセ音の作り方 - Frank Ocean",
   "d": "Ben Brown によるビデオアップロード「夜のシンセサウンドのプログラミング – Frank Ocean on the Prophet 6」"
@@ -3198,5 +3194,9 @@
  "https://synthanatomy.com/2026/12/behringer-pro-vs-mini-3-0-new-update-supercharges-it-with-4op-fm-new-effects-and-more.html": {
   "t": "Behringer Pro-VS Mini 3.0: 新しいアップデートにより、4OP FM、新しいエフェクトなどを大幅に強化",
   "d": "Behringer は、4 オペレーター FM 合成、エフェクトなどを備えたハイブリッド ベクトル シンセを強化する Pro-VS Mini 3.0 アップデートをリリースしました。今日はボクシングデーであり、通常、開発会社は休暇中です。 Bではそうではありません…"
+ },
+ "https://www.synthtopia.com/content/2026/12/26/exvoto-seeks-community-support-to-bring-its-first-eurorack-module-ecorche-into-production/": {
+  "t": "EXVOTO が初のユーロラック モジュール Écorché を製品化するためにコミュニティのサポートを募集",
+  "d": "独立系ユーロラック プロジェクト EXVOTO は、最初に計画されたモジュールであるエコルシェへの関心を測っており、生産を進めることができるかどうかを判断するのに役立つ無料の待機リストを用意しています。… 続きを読む EXVOTO はコミュニティ サポートを求めています…"
  }
 }
