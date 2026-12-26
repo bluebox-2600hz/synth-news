@@ -1,76 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/new-fm-1-firmware-for-generative.html": {
-  "t": "ジェネレーティブ アンビエント/ローファイ/シネマティック用の新しい fm-1 ファームウェア |シロン",
-  "d": "動画アップロード by e y l v y M-VAVE FM-1 は Amazon で見つけることができます。 https://thefirmwarehub.com/firmware/s... Sillon は FM-1 を生成的なアンビエント、ローファイ、そして映画のような楽器に変えます: 72 のワールド、24 のボイス、13 のドラムキー…"
- },
- "https://www.matrixsynth.com/2026/12/behringer-introduces-aq64l-64-pad-rgb.html": {
-  "t": "ベリンガーが AQ64L を発表 | 64 パッド RGB グリッド コントローラー",
-  "d": "Behringer によるビデオアップロード「初見: Behringer AQ64L — 64 パッド クリップ ラウンチ グリッド & オープンソース MIDI コントローラー DAW クリップ トリガー用に構築された 8×8 RGB クリップ ラウンチ グリッド コントローラーである Behringer AQ64L を実際に見てみましょう。"
- },
- "https://synthanatomy.com/2026/12/erica-synths-bullfrog-mix-4-channel-performance-mixer-with-built-in-fxs.html": {
-  "t": "Erica Synths Bullfrog Mix: FX を内蔵した 4 チャンネル パフォーマンス ミキサー",
-  "d": "シカゴ エレクトロニック ミュージック カンファレンスでプレビューされた Erica Synths Bullfrog Mix は、FX を内蔵した新しい 4 チャンネル パフォーマンス ミキサーです。 4月中旬、Erica Synthsは初心者向けのBullfrog Mixを初めて披露しました。"
- },
- "https://www.matrixsynth.com/2026/12/erica-synths-x-richie-hawtin-bullfrog.html": {
-  "t": "エリカ・シンセズ×リッチー・ホーティン BULLFROG MIX",
-  "d": "Erica Synths によるビデオアップロード「Bullfrog Mix をご紹介します。Bullfrog エコシステムを完成させる 4 チャンネル ミキサーです。内蔵のディレイとリバーブ、マスター コンプレッサー、DJ スタイルのフィルター、デュアル ヘッドフォン出力を備えたデザインです…"
- },
- "https://www.matrixsynth.com/2026/12/stylophone-0n-fly-performance-sequencer.html": {
-  "t": "Stylophone 0n-The-Fly パフォーマンス シーケンサー レビュー",
-  "d": "Molten Music Technology によるビデオアップロード「The Stylophone On-The-Fly は、ジャム演奏や単純な始まりから曲を開発するのに最適な、多くのパフォーマンス コントロールを備えた非常にグルーヴィーなシングル チャンネル シーケンサーです…"
- },
- "https://www.matrixsynth.com/2026/12/cardsized-open-source-synth.html": {
-  "t": "カードサイズのオープンソースシンセ",
-  "d": "DECIMA1 Cardenza によるビデオのアップロードは、10 月にこの北京モジュラーの投稿で初めて紹介されました。 0:00 イントロ 0:33 さまざまなトラック 1:22 ドラムトラックとワークフロー 3:02 Juno トラックとコントロール 4:30 コードアープと…"
- },
- "https://www.synthtopia.com/content/2026/12/09/geco-makes-building-vcv-rack-2-plugins-visual/": {
-  "t": "Geco が VCV Rack 2 プラグインの構築をビジュアル化",
-  "d": "Geco は、VCV Rack 2 用のプラグインを作成するためのスタンドアロン アプリケーションで、モジュール開発をよりアクセスしやすくすると同時に、経験豊富な開発者の日常作業を高速化するように設計されています。… 続きを読む Geco で VC の構築…"
- },
- "https://www.gearnews.com/vanix-at-the-disco-sounds-presets-synths/": {
-  "t": "VANIX at the Disco – サウンドとプリセット",
-  "d": "Isla Electronics の VANIX は、ヤマハ AN1x と初期のバーチャル アナログ ハードウェアへのラブレターです。ありがたいことに、まだたくさんのサウンドがあります。投稿 VANIX at the Disco – サウンドとプリセットの登場…"
- },
- "https://www.gearnews.com/endorphin-es-pacific-dream-amplifier-synth/": {
-  "t": "Endorphin.es Pacific Dream Amplifier: アンビエントの海",
-  "d": "Endorphin.es は、サウンドスケープやアンビエント ミュージック用のステレオ リバーブ ペダル、Pacific Dream Amplifier を発売しました。 Endorphin.es Pacific Dream Amplifier: アンビエントの海 最初に gearnews.com に掲載されました。"
- },
- "https://www.synthtopia.com/content/2026/12/09/open-field-custom-feature-packs-teenage-engineering-op-1-field/": {
-  "t": "Open-Field が Teenage Engineering OP-1 フィールドにカスタム機能を追加",
-  "d": "このオープンフィールドプロジェクトでは、ローダーとコミュニティ機能パックを Teenage Engineering の OP-1 フィールドに追加し、テープトラック、エフェクト、LFO、サイドチェーンのオプションを拡張します。設置には、内部に損傷を与えるリスクが文書化されています。"
- },
- "https://www.synthtopia.com/content/2026/12/09/livenperf-firmware-brings-live-performance-features-to-m-vave-fm-1-smk-37/": {
-  "t": "LIVEnPERF ファームウェアは M-VAVE FM-1 および SMK-37 にライブパフォーマンス機能をもたらします",
-  "d": "開発者 Jimmhy Araya の無料のオープンソース LIVEnPERF 0.7 ベータ版には、M-VAVE FM-1 および SMK-37 キーボードでのステージ使用のためのセットリスト、パフォーマンス コントロール、MIDI 統合が追加されています。… 続きを読む LIVEnPERF ファームウェアが Live-Perf…"
- },
- "https://synthanatomy.com/2026/12/behringer-bmx-a-hybrid-sampling-drum-machine-with-cloned-oberheim-dmx-core.html": {
-  "t": "ハイブリッド サンプリング ドラム マシン、ベリンガー BMX が世界中で入手可能になりました。ヨーロッパでも再び販売されました",
-  "d": "Behringer BMX は、1980 年の伝説的な Oberheim DMX をベースにしたハイブリッド サンプリング ドラム マシンで、現在入手可能です。 2月にベリンガーはBMXを発売した。トーマンは 4 月に最初のバッチを受け取り、それが売れました [...]"
- },
- "https://www.synthtopia.com/content/2026/12/09/free-electro-acoustic-noisebox-sample-pack/": {
-  "t": "無料の電気音響ノイズボックス サンプル パック",
-  "d": "Lihuel Cases は、36 のドライ/ウェット ペア、まともなサンプラー楽器、音楽とサウンド デザイン用の処理されたテクスチャを含む、72 の電気音響ノイズボックス録音の無料コレクションをリリースしました。… 続きを読む 無料の Electro-A…"
- },
- "https://synthanatomy.com/2026/12/roland-fantom-0-the-mighty-fantom-engine-in-a-portable-budget-format.html": {
-  "t": "Roland FANTOM-0 シンセ ワークステーション: ファームウェア 1.5 で新機能が追加",
-  "d": "Roland FANTOM-0 は、フラッグシップ FANTOM モデルの必要最低限の機能セットをベースにしたシンセ ワークステーションです。ファームウェア 1.5 では新機能が追加されています。 2022 年、Roland は機能を簡素化した FANTOM-0 シリーズをリリースしました。"
- },
- "https://cdm.link/pooja-b-solo-debut/": {
-  "t": "Pooja B のソロ デビュー作で瞑想的な旅をして、多様性についての彼女の話を聞いてみましょう",
-  "d": "シンセサイザーで猫と猫のための音楽について言うべきことはあります。猫がコンピューターの前を歩いたり、膝の上に現れたりする瞬間をご存知ですか? Nur Ich Kann Mich Selbst Retten なら、あなたのためにそれができます。"
- },
- "https://synthanatomy.com/2026/12/endorphin-es-pacific-a-stereo-reverb-with-four-distinct-ambient-flavors.html": {
-  "t": "Endorphin.es Pacific: 4 つの異なるアンビエント フレーバーを備えたステレオ リバーブ",
-  "d": "Endorphin.es Pacific は、フリーズおよびモーフィング オプションを使用して 4 つの異なるアンビエント サウンドスケープ フレーバーを探索できる、新しいデスクトップ/ストンプボックス ステレオ リバーブです。スペインの企業 Endorphin.es は、シンセサイザー センターでよく知られています。"
- },
- "https://www.matrixsynth.com/2026/12/free-browser-based-webmidi-sample-and.html": {
-  "t": "Roland TR-8S 用の無料のブラウザベースの WebMIDI サンプルとカテゴリー マネージャー",
-  "d": "これは、ここの以前の投稿を思い出したかもしれない、リウエル・ソーサ経由のものです。 「Roland TR-8S 用に作成したばかりの、ブラウザベースの無料 WebMIDI サンプルとカテゴリー マネージャーを共有します: https://lihuelsosa.com/tr8s-samples/ それ…"
- },
- "https://www.matrixsynth.com/2026/12/ambient-session-analog-four-digitone.html": {
-  "t": "アンビエントセッション | Analog Four & Digitone with Rozeta Particles / Collider",
-  "d": "中迫英夫氏による動画アップロード「Elektron Analog FourとDigitoneによるアンビエントセッション。今回はiPhoneのMIDIエフェクトアプリRozeta ParticlesとColliderを使ってDigitoneをコントロールし、不規則なリズムを生み出しています。"
- },
  "https://www.gearnews.com/roland-fantom-0-synth/": {
   "t": "Roland FANTOM-0 アップデート 1.50 で新エフェクトを追加、より多くの DAW に対応",
   "d": "Roland FANTOM-0 のアップデート 1.50 では、ワークステーション シンセサイザーに 3 つの新しいエフェクトが追加され、さらに DAW サポートなどが追加されています。 The post Roland FANTOM-0 アップデート 1.50 に新しいエフェクトが追加され、より多くの DAW に対応 最初に登場しました…"
@@ -3198,5 +3126,77 @@
  "https://www.matrixsynth.com/2026/12/polyend-dreadbox-medusa-os-5-unofficial.html": {
   "t": "Polyend Dreadbox Medusa OS 5 非公式 Justin Maxwell ファームウェア デモ",
   "d": "TB303 によるビデオアップロード「@Polyend @Dreadbox-synths Medusa 用の最高の (唯一の?) カスタム ファームウェアで、私たちが何年も望んでいた機能をもたらします。グリッド分割が欲しかっただけです。どういうわけか、最終的にそのうちの 1 つをリバース エンジニアリングすることになりました。"
+ },
+ "https://www.matrixsynth.com/2026/12/merry-christmas-from-synclavier-team.html": {
+  "t": "シンクラビアチームよりメリークリスマス",
+  "d": "Synclavier Music によるビデオアップロード「あなたの休日が喜び、笑い、素晴らしい音楽で満たされますように! すべての音色は Synclavier Regen で作成されました。」"
+ },
+ "https://www.matrixsynth.com/2026/12/acid-christmas-tb-303-tr-707-moog.html": {
+  "t": "アシッドクリスマス | TB-303、TR-707、モーグ & エレバス - ハードウェア ジャム",
+  "d": "hataproofrecords によるビデオアップロード「伝統的なクリスマス賛美歌 O Come, O Come, Emmanuel をアシッドハウスで解釈し、ハードウェア シンセサイザーとドラム マシンを使用してライブ演奏しました。少しの伝統、少しのアシッド、そして…"
+ },
+ "https://www.matrixsynth.com/2026/12/the-kawai-r-100-12-bit-heavy-hitting.html": {
+  "t": "Kawai R-100: 12 ビットヘビーヒッティング産業用ドラムマシン",
+  "d": "Controlled Voltage Sound Labs によるビデオアップロード 「これは、カワイ R-100 ドラムマシンの詳細な説明です。リンドラムやオーバーハイム DMX によって見落とされがちですが、R-100 は本当に素晴らしいマシンです。ビデオには、…"
+ },
+ "https://www.matrixsynth.com/2026/12/real-time-sequence-harmonization-via.html": {
+  "t": "キーボード入力によるリアルタイムのシーケンス・ハーモナイゼーション",
+  "d": "ローラン・バロランによるビデオアップロード「キーボード演奏に基づいたリアルタイムシーケンスハーモナイゼーションへの第一歩。キーボード自体をサイレントにすることもできます。これは簡単な作業ではありませんが、最初の結果には非常に満足しています…"
+ },
+ "https://www.matrixsynth.com/2026/12/nord-electro-7-magical-fm-textures-dx7.html": {
+  "t": "Nord Electro 7 マジカル FM テクスチャー DX7 デジタル パフォーマンス シンセサイザー キーボード",
+  "d": "「*HD で見る* *Turn it UP!* *No Talking!!!* 私の Etsy ストア: AhnyxianSoundDesign https://www.etsy.com/shop/AhnyxianSou... シンセサイザー サンプル パックを今すぐ販売中!」 によるビデオのアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/steckfeld-modular-synth-you-patch-with.html": {
+  "t": "STECKFELD – ハンドヘルドでケーブルでパッチするモジュラーシンセ (TrimUI Brick / RG40XX H)",
+  "d": "grosserd によるビデオのアップロード Trimui Brick は Amazon で見つけることができます。「STECKFELD はハンドヘルド用のモジュラー シンセです。フィールドにモジュールを置き、出力から入力にケーブルを引き、スティックやショルダーでパッチを演奏します。"
+ },
+ "https://cdm.link/a-very-internet-christmas/": {
+  "t": "DOS クリスマス カード、ロボット ユニコーン、インターネット アーカイブの保存",
+  "d": "ビッグテックと死んだインターネットの時代における数少ない希望の光の 1 つである Internet Archive の優秀なスタッフが、デジタル休暇を楽しむお手伝いをします。これには、ピクセル化された挨拶のエミュレーションが含まれます…"
+ },
+ "https://cdm.link/klevgrand-wintergatan-music-box-free/": {
+  "t": "Klevgrand と Wintergatan によるオルゴール プラグイン Speldosa が無料になりました",
+  "d": "今週のオルゴールのテーマは続きます。Klevgrand は、スウェーデンのアーティスト Wintergatan と本物の楽器から作成した、絶妙で洗練されたオルゴール楽器をプレゼントします。ポスト Speldosa、オルゴール プラグイン by…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/focao-plugins-releases-four-free-audio-effects-for-mac-windows/": {
+  "t": "Focão Plugins が Mac と Windows 用の 4 つの無料オーディオ エフェクトをリリース",
+  "d": "Focão Plugins は、音楽制作とマスタリング用に 2 つのイコライザー、先読みトゥルーピーク リミッター、8 倍オーバーサンプリング クリッパーを含む 4 つの無料エフェクトを macOS および Windows 向けにリリースしました。… 続きを読む Focão Plugins リリース…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/stochos-turns-the-trimui-brick-into-a-generative-music-instrument/": {
+  "t": "Stochos が TrimUI ブロックを生成音楽楽器に変える",
+  "d": "Stochos は TrimUI ブロックを生成音楽楽器に変え、4 つのボイス、調整可能なパラメーター、微分音チューニングで進化するメロディーとテクスチャを作成します。… 続きを読む Stochos が TrimUI ブロックを A G…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/audiofile-engineering-soundedit-1-5-adds-auv3-plugin-denoise-daw-sync/": {
+  "t": "オーディオファイルエンジニアリング SoundEdit 1.5 に AUv3 プラグイン、ノイズ除去、DAW 同期が追加",
+  "d": "オーディオファイル エンジニアリング SoundEdit 1.5 には AUv3 インストゥルメントとエフェクトが追加されており、ユーザーは DAW トラック上でサンプルを直接再生、ループ、編集できるほか、新しいノイズ除去ツールや時間表示ツールも利用できます。… 続きを読む オーディオファイル エンジニアリング S…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/sinevibes-rerun-v3-adds-seven-way-randomization-to-its-audio-repeater/": {
+  "t": "Sinevibes Rerun v3 は、オーディオ リピーターに 7 方向のランダム化を追加します",
+  "d": "Sinevibes Rerun v3 は、自己ランダム化オーディオ リピーターを完全に書き直し、7 つのランダム化パラメーター、よりスムーズな処理、AU、VST3、AAX プラグインのサポートを追加しています。… 続きを読む Sinevibes Rerun v3 は 7 ウェイ R…"
+ },
+ "https://www.synthtopia.com/content/2026/12/25/free-reverb-effect-darwins-cat-shimmer/": {
+  "t": "無料のリバーブエフェクト、ダーウィンの猫のシマー",
+  "d": "Darwin's Cat Shimmer は、macOS、Windows、Linux 用の無料リバーブ プラグインで、合唱団のようなピッチシフト レイヤー、フリーズ、ダッキング、ブルームをシンセやギターに追加します。… 続きを読む 無料のリバーブ エフェクト、Darwin's Cat Shimmer"
+ },
+ "https://www.matrixsynth.com/2026/12/solstice.html": {
+  "t": "夏至",
+  "d": "トッド・バートンによるビデオアップロード「冬のイーゼルの即興 . . .」"
+ },
+ "https://www.matrixsynth.com/2026/12/holiday-synth-ambience.html": {
+  "t": "ホリデーシンセアンビエンス",
+  "d": "MKustomAudio によるビデオアップロード 「ここで休暇が取れたので、1 月下旬に香港に戻るまでの今年最後のビデオになるように、このアンビエント作品を手早くまとめました。皆さんの幸運を祈ります。そして、このアンビエント作品を…"
+ },
+ "https://www.matrixsynth.com/2026/12/circuit3-live-culture-night-2026.html": {
+  "t": "Circuit3 ライブ カルチャー ナイト 2026",
+  "d": "Circuit 3 によるビデオアップロード「Circuit3 は、2026 年 9 月 18 日金曜日、ダブリンのデジタル ハブでアルバム『Metanoia: Music From Therapy』のトラックを演奏します。毎年恒例の Culture Night 2026 の一環として BloopGroop が主催するイベント。W…"
+ },
+ "https://www.matrixsynth.com/2026/12/how-to-make-synth-sound-for-starstudded.html": {
+  "t": "Starstudded のシンセ音の作り方 - Malcolm Todd",
+  "d": "Ben Brown によるビデオアップロード「Starstudded のシンセサウンドのプログラミング – Malcolm Todd on the Oberheim Teo-5」"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPNXd1SUQtSnFWb1NDQmh5R19DTGFrRTNBNUhMRnBGVV90NHpFY0pGeHFnUFdFWXJpSGN5czVlNTZVN1dVYTh6c3RwQV9tem4xMmdPTF9KT2FTUG42dzVPMl9XV05pMGVWWTgzTEZrT196dlo0ejZhVTlqc2NaRTlOWmlCYXVJaHljYkk0?oc=5": {
+  "t": "メリーシンマス 2026!あいまいなホリデー クラシック",
+  "d": "メリーシンマス 2026!オブスキュア ホリデー クラシックス ソニックステート"
  }
 }
