@@ -1,28 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/twisted-electrons-blastbeats-10-voice.html": {
-  "t": "Twisted Electrons BlastBeats 10 ボイス FM グルーブボックス",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/yamaha-dx7-digital-fm-keyboard.html": {
-  "t": "ヤマハ DX7 デジタル FM キーボードシンセサイザー",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/yamaha-motif-rack-es-multi-timbral-rack.html": {
-  "t": "ヤマハ モチーフラック ES マルチティンバーラックモジュール SN UALI01154",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/tweaking-night-away-with-hum-2-from.html": {
-  "t": "Nyström Instruments の Hum 2 で一晩中微調整",
-  "d": "kablehead によるビデオのアップロード"
- },
- "https://www.matrixsynth.com/2026/12/classic-roland-jupiter-6-vcf-in.html": {
-  "t": "ユーロラックのクラシック Roland Jupiter 6 VCF: Bizarre Jezabel Seju Mk3 ||モジュラーデモ/ジャム",
-  "d": "bajjjan records によるビデオアップロード「Bizarre Jezabel Seju Mk3 を使用して、コンパクトな 4HP ユーロラック形式でクラシックな Roland Jupiter 6 フィルター サウンドを探索します。ドライな技術テストの代わりに、このデモではモジュールを…"
- },
- "https://www.synthtopia.com/content/2026/12/10/waldorf-blofeld-gets-final-orange-edition-as-production-ends/": {
-  "t": "Waldorf Blofeld が生産終了に伴い最終オレンジ版を入手",
-  "d": "Waldorf は、反転ディスプレイとデスクトップ モデルに含まれるサンプル ライセンスを備えた 600 台の限定オレンジ エディションのデスクトップおよびキーボード楽器で Blofeld の生産を終了します。… 続きを読む Waldorf Blofeld が F…"
- },
  "https://www.matrixsynth.com/2026/12/ark-tutorial-07-signal-routing.html": {
   "t": "ARK チュートリアル 07: 信号のルーティングとモニタリング",
   "d": "Befacosynth によるビデオアップロード 「ARK は、情報を送信するだけのシーケンサーではありません。外部機器や内部トラックから信号を受信し、それらを使用して他のチャ…"
@@ -3198,5 +3174,29 @@
  "https://news.google.com/rss/articles/CBMidkFVX3lxTFBiWFJhTGJTYzVlZk50WnRPbjhHWmdOQkZabEFYWFZfMGNtblk1LWxTMG1LNVFLMklEaEJSRVpZNFlpWldJV3ZZVGtFc1hDeENzZ2ZJajhFS2hrOFVISlU1LVIwUXRDX180VkFidWUtVXREUUlJOXc?oc=5": {
   "t": "音楽テック音楽ニュース速報",
   "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://www.matrixsynth.com/2026/12/modor-dr-2-os-16097-justin-maxwell.html": {
+  "t": "Modor DR-2 OS 16.097 Justin Maxwell 非公式ファームウェア",
+  "d": "TB303 Modor Music on AI Vibe Coded Firmware によるビデオアップロード「Modor は素晴らしいですが、時々、808 キックが欲しいだけです。非公式 Modor DR-2 OS 16 ファームウェアとガイドをダウンロードしてくださいhttps://code404.com/modor/The DR-2 i…"
+ },
+ "https://synthanatomy.com/2026/12/surge-synth-team-ob-xf.html": {
+  "t": "Surge Synth Team OB-Xf: 無料のオープンソース OB-X エミュレーションが MPE を取得 (アップデート 1.1)",
+  "d": "Surge Synth Team OB-Xf: オープンソースの無料 OB-X エミュレーションの継続: アップデート 1.1 では MPE サポートが提供されます。 2025 年、Surge チームは無料のオープンソース OB-Xd プロジェクトを OB-Xf として継続しました。 Oberheim OB をエミュレートします。"
+ },
+ "https://www.matrixsynth.com/2026/12/msw-808-diy-drum-machine.html": {
+  "t": "MSW-808 DIY ドラムマシン",
+  "d": "ミシガン・シンセ・ワークスによるビデオアップロード「MSW-808 簡単に組み立てられる DIY ドラムマシン。コンプリートキット 1199 米ドルで 2027 年に入手可能」「2027 年 2 月に発売予定 MSW-808 DIY ドラムマシン 詳細はすぐに! 必要なものがすべて含まれたフルキット…"
+ },
+ "https://synthanatomy.com/2026/12/faderfox-christa-a-fully-customizable-82-knob-midi-controller.html": {
+  "t": "Faderfox Christa: 完全にカスタマイズ可能な 82 ノブ MIDI コントローラー",
+  "d": "Faderfox Christa は、柔軟な割り当てが可能な 82 個の完全にカスタマイズ可能なポテンショメータ ノブを備えた新しい主力 MIDI コントローラです。ドイツの個人企業 Faderfox は、高品質の MIDI コントローラーで知られています。"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE1STV9fYzB4ZWNIdzFNRFFNN25ZRFV6MVkwNkJkNkJUbXYyWGZ1X0Q4NWVrdWN4cTRZYm5BMWZrQVBVWTJrSFB5ZUxSN0tsX3AwTW1XeVZ3dTFBUFpOUlZad3BlQjRfd29fVDdGekN3Rkd4Q0d4VHVR?oc=5": {
+  "t": "Violet オーディオのアップデート dMix 128",
+  "d": "Violet オーディオ アップデート dMix 128 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE13NlhqZy0zUGgyQXV6X3h2VXdjTmgtaG9tbmVVdDdhcWpQdjNSMDZqd25Oc2ctMXVOSmN6ZHRfcjlHSTEtT1JPcUk5cExwbzJEZTBOdkhhMVNjdW14Mm4zUlV5QTV6SHUyNVhRUTdpT1FVbUR5a3JZ?oc=5": {
+  "t": "Sinevibes が Rerun v3 をリリース",
+  "d": "Sinevibes が Rerun v3 Sonicstate をリリース"
  }
 }
