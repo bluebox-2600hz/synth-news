@@ -1,84 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/pure-oxygene-in-box-mini-pops-7.html": {
-  "t": "箱に入った純粋な酸素生成 - MINI POPS 7",
-  "d": "Behringer によるビデオアップロード「フランスのエレクトロニック ミュージックの黄金時代を定義した象徴的な 1966 年のアナログ リズム マシンが、爆発的に戻ってきました。13 個の本格的なアナログ ボイス、クラシックなプリセット リズム、そしてモダンな 1 個のリズム マシンが詰め込まれています。"
- },
- "https://www.matrixsynth.com/2026/12/everybody-needs-bitcrushed-303.html": {
-  "t": "誰もがビットクラッシュ 303 を必要としています",
-  "d": "decoder303 によるビデオアップロード「私のお気に入りの 303 処理の 1 つはビットクラッシングです。彼女はとてもおしゃべりになります :) マシンドラムの入力に入力されました。電話のマイクを録音しただけです #tb303 #machinedrum #bitcrush #aliasing #lethertalk」"
- },
- "https://www.gearnews.com/an-affordable-tube-synthesizer-synth-journal/": {
-  "t": "手頃な価格の真空管シンセサイザー?!さらに Moog トリビア カード、その他: Synth Journal",
-  "d": "Eternal Engine の Apparatus Mini は、これまでで最も手頃な価格のブティック チューブ シンセサイザーかもしれません。今週の Synth Journal では、そのことやさらに多くのことを紹介します。 The post 手頃な価格の真空管シンセサイザー?!さらに Moog トリビア カード、その他: Synth Jo…"
- },
- "https://synthanatomy.com/2026/12/drizzlet-hygrostat-create-your-own-custom-beads-texture-synth-module-in-your-browser.html": {
-  "t": "Drizzlet Hygrostat: ブラウザで独自のカスタム Beads テクスチャ シンセ モジュールを作成します",
-  "d": "Drizzlet Hygrostat は、ブラウザ内でカスタム Mutable Instruments Beads テクスチャ シンセを作成できる新しい Web ベースのエディタです。この夏、Rubato Audio は、Web ベースのエディターである Plaits Palette をリリースしました。"
- },
- "https://cdm.link/remembering-la-monte-young/": {
-  "t": "ラ・モンテ・ヤングを偲んで – ドローン、反復、そして内なる存在",
-  "d": "今週のラ・モンテ・ヤングの死は、学生、協力者、友人を含む、広範な音楽コミュニティの多くの人々を感動させた音楽的想像力の喪失を示している。いつの時代も、そういう人たちは空白を残します。私たちの心…"
- },
- "https://www.gearnews.com/teenage-engineering-silver-week-sale-deal/": {
-  "t": "Teenage Engineering シルバー ウィーク セール: OP-1 フィールドを含むフィールド システム製品が 25% オフ!",
-  "d": "Teenage Engineering シルバー ウィーク セールで、Op-1 フィールド、TX-6、TP-7、CM-15 を含むフィールド システムが 25% オフになります。 Teenage Engineering シルバー ウィーク セール後: フィールド システム製品を 25% オフで入手しましょう。"
- },
- "https://www.synthtopia.com/content/2026/12/10/dreadbox-artemis-gets-new-modulation-matrix-and-bbd-effects-in-firmware-v1-2-0/": {
-  "t": "Dreadbox Artemis のファームウェア v1.2.0 に新しいモジュレーション マトリックスと BBD エフェクトが追加されました",
-  "d": "Dreadbox の Artemis v1.2.0 ファームウェアには、専用のモジュレーション マトリックス、2 つの BBD エフェクト、拡張されたリズミカル オプションとプリセット プレビュー機能が追加されているほか、シンセのリバーブの改善といくつかのバグ修正も行われています。"
- },
- "https://www.synthtopia.com/content/2026/12/10/sovrana-synthesizer-offers-unofficial-software-take-on-the-moog-matriarch/": {
-  "t": "SOVRANA Synthesizer が Moog Matriarch に挑む非公式ソフトウェアを提供",
-  "d": "NextEpochs Audio の SOVRANA は、Moog Matriarch をモデルにした 4 オシレーターのソフトウェア シンセで、Grandmother を彷彿とさせるカラフルなインターフェイス、90 のパッチ ポイント、シーケンス、AUv3 サポートを備えています。… 続きを読む SOVRANA Syn…"
- },
- "https://www.synthtopia.com/content/2026/12/10/mfkne-daw-loop-based-workflow-macos/": {
-  "t": "MFKNE DAW がループベースのワークフローを macOS に導入",
-  "d": "MFKNE DAW は、テンポとキーが一致したループ、曲全体の分析、オーディオ スライス、ドラム、ベース、その他の素材を分離するためのオフライン ツールを中心に構築された新しい macOS ワークステーションです。… 続きを読む MFKNE DAW がループベースをもたらします…"
- },
- "https://www.gearnews.com/waldorf-blofeld-final-orange-edition-synth/": {
-  "t": "Waldorf Blofeld Final Orange Edition: 最後にもう一度ブロフェルドに別れを告げましょう",
-  "d": "Waldorf は、最も人気のあるシンセサイザーを、キーボードとデスクトップの両方の形式で限定版の Blofeld Final Orange Edition で発売します。 The post Waldorf Blofeld Final Orange Edition: Say Goodbye to Blofeld Once Last Time…"
- },
- "https://synthanatomy.com/2026/12/waldorf-blofeld-orange-the-final-edition-of-a-modern-classic-synthesizer.html": {
-  "t": "Waldorf Blofeld Orange: モダンクラシックシンセサイザーの最終版",
-  "d": "Blofeld Orange: Waldorf は、デスクトップ バージョンとキーボード バージョンの最終版で、モダン クラシックであるデジタル シンセサイザーに別れを告げます。 2000 年代は、バーチャル アナログ シンセサイザーが大きなトピックとなった 10 年でした。"
- },
- "https://www.synthtopia.com/content/2026/12/10/tail-is-a-free-browser-based-sampler-with-16-pads-step-sequencer/": {
-  "t": "TAIL は 16 個のパッドとステップ シーケンサーを備えた無料のブラウザベースのサンプラーです",
-  "d": "TAIL は、16 個のパッド、サンプル トリミング、ステップ シーケンサーを備えた無料のブラウザベースのサンプラーです。 iOS および Android のネイティブ バージョンには、オフライン操作、128 個のパッド、MIDI コントロール、WAV エクスポートが追加されています。… 続きを読む TAIL は無料のブラウザベースです…"
- },
- "https://synthanatomy.com/2026/12/audiomodern-filterstep-2-0-free-rhythmic-filter-plugin-evolves-into-a-multi-fx.html": {
-  "t": "Audiomodern Filterstep 2: 無料のリズミカル フィルター プラグインがマルチ FX に進化",
-  "d": "Audiomodern Filterstep 2 は、無料のリズミカル フィルター プラグイン (Mac、Windows、iOS) の後継であり、より深いマルチ FX プロセッサーに進化しています。アップデート: Audiomodern Filterstep 2 は、Apple の iPadOS でも利用できるようになりました。"
- },
- "https://www.synthtopia.com/content/2026/12/10/stochastic-lab-brings-xenakis-inspired-generative-composition-to-ios/": {
-  "t": "Stochastic Lab が Xenakis にインスピレーションを得た生成合成を iOS に導入",
-  "d": "Martin Adler の Stochastic Lab は、Iannis Xenakis にインスピレーションを得た iOS 生成作曲ツールで、確率ベースの音符生成、サンプリングされたオーケストラサウンド、編集可能なグラフィックスコア、シーケンス、AUv3 を組み合わせています。"
- },
- "https://www.synthtopia.com/content/2026/12/10/eternal-engine-apparatus-mini-is-a-compact-duophonic-tube-synth/": {
-  "t": "Eternal Engine Apparatus Mini はコンパクトなデュオフォニックチューブシンセです",
-  "d": "Eternal Engine の Apparatus Mini は、2 つの水晶安定化サイラトロン発振器、オシレーター同期、自励発振フィルター、チューブスタイル VCA、拡張された LFO オプション、CV/ゲート接続を備えたコンパクトなデュオフォニックチューブシンセです。"
- },
- "https://www.synthtopia.com/content/2026/12/10/the-usual-suspects-jade-brings-roland-jd-990-emulation-to-your-daw/": {
-  "t": "ユージュアル サスペクツ ジェイドが DAW に Roland JD-990 エミュレーションをもたらします",
-  "d": "The Usual Suspects は、オリジナルのファームウェアと DSP コードを実行する無料の Roland JD-990 エミュレーションである Jade をリリースしました。これには、グラフィカル エディター、パッチのインポート、拡張サポート、192 ボイスのスタック モードが備わっています。… 続きを読む The Usual…"
- },
- "https://www.synthtopia.com/content/2026/12/10/pasta-music-launches-nine-plugins-for-apple-silicon-macs/": {
-  "t": "Pasta.music が Apple Silicon Mac 用の 9 つのプラグインを発表",
-  "d": "独立系開発者の Joey は、MIDI インストゥルメント、オーディオ エフェクト、ビジュアライザー、Roland D-05 コントローラーを備えた Apple Silicon Mac 用の 9 つのプラグイン コレクション、pasta.music を立ち上げました。… 続きを読む Pasta.music が N…"
- },
- "https://news.google.com/rss/articles/CBMie0FVX3lxTE05MXo4dHduLW9mM0w2bzB6U3BUSlI0R0lrdjBmM0g1SG1wU2QxNzJWemFocGtIejVxLXZnU0RhcHYyZTVwQV9sbURHNjFGc3hhUFNiLTU0djBoeU5GOTZEZno4aVBCSjlyOGUyWHFUMzdvYnBaNnZpbGZPVQ?oc=5": {
-  "t": "音楽テック音楽ニュース速報",
-  "d": "音楽テック音楽ニュース速報 Sonicstate"
- },
- "https://news.google.com/rss/articles/CBMigwFBVV95cUxNakEwTERvNjJaeWs5U1lRaTNzSHFWWXdxcG8wWFUyRVNjMVlXcVhuTF9jdTBhQmFsckNPNUY5SHZXZzB0NGtIWmVaek9fc2pKcTZUbi1JdTR2YnhEYXVTV0J3dzFldnFqYS04TmVpeGs4eUJUTjBXWUJpZEhLZ3Juc1dMZw?oc=5": {
-  "t": "Waldorf Music が iPad に Attack 3 をもたらす",
-  "d": "Waldorf Music が iPad Sonicstate に Attack 3 を導入"
- },
- "https://www.matrixsynth.com/2026/12/oberheim-teo-5-synthesizer-fun-and.html": {
-  "t": "Oberheim Teo 5 シンセサイザーの楽しさとサウンドデザイン",
-  "d": "ジェームズ・ダイソンによるビデオのアップロード"
- },
  "https://www.synthtopia.com/content/2026/12/10/superbooth-2027-tickets-now-on-sale/": {
   "t": "スーパーブース 2027 チケット販売中",
   "d": "Superbooth の主催者は、2027 年 5 月 6 日から 8 日まで開催される Superbooth27 のチケットが現在販売中であることを発表しました。SUPERBOOTH27 のチケットの事前販売が正式に開始されました。チケットは現在、ここでのみ入手可能です…"
@@ -3198,5 +3118,85 @@
  "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSWFtQUtNaUVKOWhmaFFLNllQcWFXZ29YYVR6cmVTdFFtOTBPdTl3WG1sSmpsOFlOa29ZdGg1SVgtYm9SVXRQck95RURCUWl3bjFLcXlZd0dLeVJGSUtOT0hLTGRmLXRud2dhWmkycFo0eEJaZ1cyLVVkZGc3WmFoVHJ5bm1Ya2xiaXR0MzJaWHJMTE9T?oc=5": {
   "t": "Hydrasynth Deluxe Oxygène 50 周年記念エディション",
   "d": "Hydrasynth Deluxe Oxygène 50 周年記念エディション Sonicstate"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-prophet-10-little-impro.html": {
+  "t": "シーケンシャル預言者 10 リトルインプロ",
+  "d": "Liradigital Music によるビデオのアップロード"
+ },
+ "https://www.matrixsynth.com/2026/12/elka-synthex-vs-oberheim-ob-xa-battle.html": {
+  "t": "エルカ・シンテックス vs オーバーハイム OB-Xa | 80 年代の伝説の戦い",
+  "d": "Siete7Black によるビデオアップロード「🇬🇧 80 年代の 2 つの伝説的なアナログ シンセ、Elka Synthex と Oberheim OB-Xa が同じメロディーを演奏します。どちらがお好みですか? それとも両方一緒に? 😉 🇪🇸 アナログ シンセを…"
+ },
+ "https://www.matrixsynth.com/2026/12/cyma-forma-alt-moog-subharmonicon.html": {
+  "t": "Cyma Forma ALT - Moog Subharmonicon - Chroma コンソール |ソナテ",
+  "d": "アリス・リベルテによるビデオアップロード「Cyma Forma ALTは、サウンドを抽出するための私の現在のお気に入りのマシンになりつつあります。ここでは、Subharmoniconの追加のドローンと組み合わせて、オルガンのように聞こえるようにしました。ALTはパス…"
+ },
+ "https://www.matrixsynth.com/2026/12/six-channel-chorus-effect.html": {
+  "t": "Six Channel Chorus Effect",
+  "d": "ジョージ B によるビデオアップロード。「90 年代初頭のローリー オルガン (MX-2) の回路基板を使用して、その基板をスタンドアロンのコーラス エフェクト プロセッサーとして再利用しました。(アナログ) NE571 コンパンダーを備えた 6 チャンネルの BBD ディレイ ライン。それは…"
+ },
+ "https://www.matrixsynth.com/2026/12/rings-into-clouds-but-it-got-out-of.html": {
+  "t": "Rings into Clouds ですが、4000 hp のライブ モジュラー パフォーマンスでは手に負えなくなりました。",
+  "d": "Renku Corporation によるビデオアップロード「典型的な Rings into Clouds のパッチを友人に見せたところ、何かクールなものを思いつき、Clouds の後継である Beads を含め、さらにたくさん使用するようになりました。」"
+ },
+ "https://www.matrixsynth.com/2026/12/telewizor-26.html": {
+  "t": "ラズマシンス テレウィザー 26’",
+  "d": "via RAZMASYNTH 「Telewizor 26 は、ユーロラック用の Razmasynth のクラシックなアナログ ビデオ ジェネレーターの最新の進化版です。もともと 10 年以上前に開発された Telewizor は、Razmasynth の代表的なモジュールの 1 つになりました。これは…"
+ },
+ "https://www.matrixsynth.com/2026/12/telewizor-fr4.html": {
+  "t": "ラズマシンス テレウィザー FR4",
+  "d": "Telewizor の以前のデモはここで見つけることができます。 「Telewizor は、CV によって制御されるいくつかのパターンを備えた A/V ディスプレイ モジュールおよびビデオ ジェネレーターです。Razmasynth の Telewizor シリーズの最後であり、パターンのほとんどが含まれています。"
+ },
+ "https://synthanatomy.com/2026/12/behringer-pro-800-is-open-source-and-custom-pro-8000-multi-timbral-mpe-firmware.html": {
+  "t": "Behringer Pro-800 は、オープンソースのカスタム PRO-8000 マルチティンバー MPE ファームウェアです。",
+  "d": "Behringer Pro-800 は、Klaine の新しい PRO-8000 カスタム ファームウェアによってオープンソースになり、マルチティンバーの MPE 互換ポリフォニック アナログ シンセサイザーに変わります。過去数か月にわたって、ベリンガーはさまざまな発表を行ってきました。"
+ },
+ "https://www.matrixsynth.com/2026/12/future-retro-zillion-2014-white.html": {
+  "t": "フューチャーレトロ ジリオン 2014 ホワイト",
+  "d": "この Reverb リストによると、「問題ありません。すべて正常に動作します。これらは頻繁に売りに出されるものではありません。」"
+ },
+ "https://www.matrixsynth.com/2026/12/beetek-synth-jam-03.html": {
+  "t": "Beetek - synth jam #03",
+  "d": "Beetek MCC によるビデオアップロード「Some things! Moog/Take 5 #sequential #take5 #moog #octatrack #synthesizer #sampler #edm」"
+ },
+ "https://www.gearnews.com/kai-tracids-tb-303-synth/": {
+  "t": "Kai Tracid の TB-303 を無料プラグインとして入手してください",
+  "d": "無料の Roland TB-303 プラグインより優れたものは何でしょうか?アシッドトランスアーティストKai TracidのTB-303をモデルにしたものはいかがでしょうか？ Kai Tracid の TB-303 を無料プラグインとして入手するという投稿は、gearnews.com に最初に掲載されました。"
+ },
+ "https://www.matrixsynth.com/2026/12/patching-3am-end-of-year-house-party.html": {
+  "t": "午前 3 時のパッチング - 2026 年の年末ハウス パーティー",
+  "d": "justin3am によるビデオアップロード 「このエピソードでは、ロサンゼルス シンセ クラブの友人たちのパフォーマンスが午後 3 時 (太平洋標準時) から始まります。午後 2 時 30 分、JeffD.Art 午後 3 時、オタマジャクシの女王 午後 3 時 30 分、ダスティ マグルービー 午後 4 時、プラグ 午後 4 時 30 分…"
+ },
+ "https://synthanatomy.com/2026/12/befaco-ark-a-eurorack-groovebox-with-synths-samples-and-sequencing.html": {
+  "t": "Befaco ARK: ユーロラック グルーブボックス用の新しいエンジンを備えたメジャー アップデート 1.1 がオープンソースになりました",
+  "d": "Superbooth 2026 で発表された Befaco ARK は、大規模アップデート 1.1 + オープンソース ファームウェアを備えたユーロラック用のマルチエンジン グルーブボックスです。 10 月末、Befaco は 16 トラック、シンセサイザーを収録した ARK ユーロラック グルーブボックスをリリースしました。"
+ },
+ "https://www.synthtopia.com/content/2026/12/27/synth-jam-vangelis-chung-kuo-on-jupiter-80/": {
+  "t": "シンセジャム: ヴァンゲリスの「Chung Kuo」On Jupiter 80",
+  "d": "こちらはヴァンゲリスの雰囲気のある「Chung Kuo」のライブテイクです。… 続きを読む シンセジャム: ヴァンゲリスの「Chung Kuo」On Jupiter 80"
+ },
+ "https://www.synthtopia.com/content/2026/12/27/o3chords-is-a-diy-midi-controller-for-chords-strums-and-arpeggios/": {
+  "t": "o3Chords は、コード、ストラム、アルペジオ用の DIY MIDI コントローラーです",
+  "d": "o3Chords は、シングルキーのコード演奏を表現力豊かなハーモニーに変える ESP32-S3 DIY MIDI コントローラーで、ライブ音楽制作のための 22 のスタイル、ストラミング、アルペジオ、ジョイスティック コントロールを備えています。… 続きを読む o3Chords は DIY MIDI…"
+ },
+ "https://www.matrixsynth.com/2026/12/justice-starting-from-zero-live-synth.html": {
+  "t": "ゼロから始める正義 | Moog Muse、Oberheim OB-X などでのライブシンセ即興演奏",
+  "d": "Jose's Vintage Keys によるビデオアップロード「ジャスティスによる「Starting From Zero」のライブシンセ即興演奏。アルペジオ、パッド、モーグミューズのソロを重ねた電子音楽パフォーマンス。その後、強力なサウンドが続きます。"
+ },
+ "https://www.matrixsynth.com/2026/12/dapsg-master-sn76489-presets-loaded-on.html": {
+  "t": "DAPSG MASTER SN76489: オンザフライでロードされるプリセット",
+  "d": "KASSER SYNTHS によるビデオのアップロード こちらの発表投稿をご覧ください。 「工場出荷時のプリセットは、その場でロードされます。DAPSG Master Dual SN76489 をよろしくお願いします。このループ内の 1 つのメロディーとすべての音色変更は、工場出荷時のプリセットのロードです。"
+ },
+ "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/": {
+  "t": "Linux、Mac、Windows 向けの無料の特注仮想モジュラー シンセサイザー",
+  "d": "Bespoke は、190 を超えるモジュール、プラグイン ホスティング、Python ライブコーディングを備えた無料のオープンソース モジュラー音楽環境です。バージョン 1.3.0 では、新しいシーケンサー、パフォーマンス ツール、ワークフローの改善が追加されています。 続きを読む 無料…"
+ },
+ "https://www.synthtopia.com/content/2026/12/27/modulisme-is-an-online-library-for-left-field-modular-synth-music/": {
+  "t": "Modulisme はレフトフィールド モジュラー シンセ音楽のオンライン ライブラリです",
+  "d": "Modulisme はレフトフィールド電子音楽のオンライン ライブラリで、オリジナルのモジュラー シンセ作品、楽器デザイナーとのインタビュー、アーカイブ録音、国際ネットワークを通じて配信されるラジオ番組を特集しています。"
+ },
+ "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVWhtbk54VGZRNDVRR2hoXzRHU2dyVDI4bTJFaW85cDJwMGZJV2I4WERHdlVwcmNndEUxbEg1RlZKVm1TUnBaUEpXSHpORVBzQUF3bWNWODJOalBMcS1TekxzSEtmblJBSnVYaE0yTmdkMTRHa3BrNWtsUVBkTmJIcklpLXJSX28?oc=5": {
+  "t": "Sonuscore が LUX オーケストラストリングスを更新",
+  "d": "Sonuscore が LUX オーケストラストリングス Sonicstate を更新"
  }
 }
