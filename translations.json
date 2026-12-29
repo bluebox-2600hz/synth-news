@@ -1,32 +1,4 @@
 {
- "https://cdm.link/dots-do-rhythms-with-pam/": {
-  "t": "ユークリッド リズムと Pam の Pro Workout、Dots の予期せぬ喜び",
-  "d": "それは必ずしも新しいハードウェアや新しいプラグイン、さらには最新のファームウェアのアップデートに関するものではありません。それは、プレイに使用できるテクニックを見つけることでもあります。英国を拠点とするデュオ Dots は、さまざまな方法で魅力的な音楽アイデアを生み出してきました。"
- },
- "https://synthanatomy.com/2026/12/audiothing-patchyard-packs-15-years-of-dsp-experience-in-a-modular-synth.html": {
-  "t": "AudioThing Patchyard は 15 年間の DSP 経験をモジュラー シンセに詰め込んでいます",
-  "d": "AudioThing Patchyard は、macOS、Linux、Windows、iPadOS 用の新しいモジュラー シンセサイザーで、15 年間の DSP 経験に基づいて構築された 100 以上のモジュールを備えています。過去数か月間で、ほとんど不条理な数の新しいモジュラー [.…"
- },
- "https://www.matrixsynth.com/2026/12/how-to-approach-live-set-plus-joy-of.html": {
-  "t": "ライブへの取り組み方とペダルの楽しさ |シグナル フロー Podcst Ep11",
-  "d": "Signal Sounds によるビデオアップロード https://www.signalsounds.com/ 「戻ってきました! トムとルークが洪水による休憩を経て戻ってきて、ライブ演奏のアプローチやエフェクト ペダルの世界についてリラックスした会話を交わします。お問い合わせください…"
- },
- "https://www.matrixsynth.com/2026/12/chimera-when-summit-is-at-its-most.html": {
-  "t": "「キメラ」 - サミットが最も憂鬱なレベルに達したとき",
-  "d": "No Lake によるビデオアップロード「7 つのヒントのビデオで、沈黙と『少ないほど良い』の概念について話したときのことを覚えていますか? これはそれに対する誠実な見方だと思います。ヘッドフォン 🎧 をお勧めします」 https://nolake.bandcamp.com/"
- },
- "https://www.matrixsynth.com/2026/12/distortion-night-analog-electronic.html": {
-  "t": "ディストーションナイト - アナログエレクトロニックセッション",
-  "d": "itramtal によるビデオアップロード「アナログ実験、歪んだテクスチャー、電子リズムの夜。DSI Tempest、1010music Blackbox、Sequential Prophet-6、Moog Minimoog Model D をフィーチャー。生のサウンド、進化するシーケンス…"
- },
- "https://www.matrixsynth.com/2026/12/asyx-super-honest-review.html": {
-  "t": "ASYX - 超正直なレビュー -",
-  "d": "SMV プロデューサーによるビデオのアップロード 「これは、栄光の Andromeda A6 のエミュレーションに関する私の非常に正直なレビューです。チェックしてください。」タイムライン 00:00 イントロサウンド (私がデザインしました) 03:21 レビュー開始 (いくつかの情報を…"
- },
- "https://www.matrixsynth.com/2026/12/plantssystem-leaflooper.html": {
-  "t": "PlantsSystem-LeafLooper",
-  "d": "Plantssystem によるビデオアップロード「LEAF LOOPER は、ブラウザーで実行され、Web MIDI で動作する無料の生成ルーパーです。フレーズを再生するとループになり、葉がリングを周回するように表示されます。その後、ループが再生されます。"
- },
  "https://www.synthtopia.com/content/2026/12/11/future-retro-introduces-swynx-2-sync-hub-with-four-midi-din-outputs/": {
   "t": "Future Retro が 4 つの MIDI/DIN 出力を備えた SWYNX 2 同期ハブを発表",
   "d": "Future Retro の SWYNX 2 は、4 つの MIDI/DIN 出力、MIDI-to-CV 変換、USB-C 接続、Ableton Link サポートを備えた同期ハブです。… 続きを読む Future Retro が 4 つの MIDI/DIN 出力を備えた SWYNX 2 同期ハブを発表"
@@ -3198,5 +3170,33 @@
  "https://www.synthtopia.com/content/2026/12/28/professor-therenyan-the-theremin-playing-cat-automaton-performs-silent-night/": {
   "t": "テルミンを演奏する猫の自動人形テレニャン教授が「きよしこの夜」を演奏",
   "d": "テレニャン教授は音楽の自動人形です。人間の演奏者と同期してテルミンを演奏する、ミニチュアのタキシードを着た猫です。 … 続きを読む テルミンを演奏する猫の自動人形、テレニャン教授が「きよしこの夜」を演奏します。"
+ },
+ "https://www.synthtopia.com/content/2026/12/29/1894-salon-grand-piano-free-virtual-instrument-samples-a-130-year-old-bluthner-grand/": {
+  "t": "1894 サロン グランド ピアノ: 無料の仮想楽器サンプル 130 年前のブリュトナー グランド",
+  "d": "ノア＝ベネディクト・ハーンの無料の 1894 サロン グランド ピアノは、1,300 以上のサンプル、詳細なパフォーマンス コントロール、スタンドアロン操作を備えた復元されたブリュートナー モデル 6 をサンプリングしています。… 続きを読む 1894 サロン グランド ピアノ: 無料の仮想…"
+ },
+ "https://synthanatomy.com/2026/12/the-usual-suspects-draco-a-roland-d-70-super-la-emulator-now-in-closed-alpha.html": {
+  "t": "The Usual Suspects Draco: Roland D-70 Super LA エミュレータ - 現在クローズドアルファ版",
+  "d": "The Usual Suspects Draco は、Roland D-70 Super LA シンセサイザー用の新しい ROM エミュレーターであり、現在はクローズド アルファ版です。 『ユージュアル・サスペクツ』チームにとって、2026 年はまだ終わっていません。新しいアルファ版に続いて [...] The post…"
+ },
+ "https://www.synthtopia.com/content/2026/12/29/atum-studio-brings-analogue-inspired-recording-and-mixing-to-macos/": {
+  "t": "ATUM Studio は、アナログ風のレコーディングとミキシングを macOS にもたらします",
+  "d": "ATUM Studio は、最大 64 のモノラル チャンネル、コンソール スタイルの処理、9 つの内蔵エフェクト、および測定ベースのミックス アシスタントを備えた、アナログ風の macOS レコーディングおよびミキシング アプリケーションです。… 続きを読む ATUM Studio がもたらす…"
+ },
+ "https://www.synthtopia.com/content/2026/12/29/home-records-label-introduces-the-infinity-gpu-powered-hybrid-synth/": {
+  "t": "ホーム レコード レーベルが Infinity GPU 搭載ハイブリッド シンセを発表",
+  "d": "The Infinity は、Windows 用の GPU アクセラレーションによるハイブリッド シンセサイザーで、部分ベースのサウンドの 2 つのレイヤー、パッチ モーフィング、WAV スペクトル編集、MPE サポート、1,775 のプリセットを備えています。… 続きを読む Home Records Label が The…"
+ },
+ "https://www.synthtopia.com/content/2026/12/29/twenty47-is-a-software-recreation-of-rob-hordijks-original-synthesizer-prototype/": {
+  "t": "Twenty47 は、Rob Hordijk のオリジナルのシンセサイザー プロトタイプをソフトウェアで再現したものです",
+  "d": "Klangbureau の Twenty47 は、Rob Hordijk が回路実験用に構築したシンセサイザーのプロトタイプを再現したものです。 2 つのオシレーター、Rangler、デュアル フィルターは、秩序と偶然の間の複雑なサウンドを提供します。… 続きを読む Twenty47 は S…"
+ },
+ "https://synthanatomy.com/2026/12/the-usual-suspects-nodalred3-nord-lead-rack-3-synth-emulator.html": {
+  "t": "ユージュアル・サスペクツ NodalRed3: Nord Lead/Rack 3 シンセ エミュレーター – 現在クローズド アルファ版",
+  "d": "ユージュアル・サスペクツ NodalRed3 は、Nord Lead/Rack 3 バーチャル・アナログ・シンセサイザー用の新しい ROM エミュレータです – 現在クローズドアルファ版です クリスマスに、ユージュアル・サスペクツは 3 つの新しいエミュレータを一般向けにリリースしました。"
+ },
+ "https://www.synthtopia.com/content/2026/12/29/morphoice-polymorph-recreates-the-formanta-polivoks-as-a-plugin-free-through-year-end/": {
+  "t": "Morphoice Polymorph は Formanta Polivoks をプラグインとして再作成します (年末まで無料)",
+  "d": "Morphoice Polymorph は、2 つのオシレーター、デュオフォニック動作、回路モデル化されたフィルターを備えた Formanta Polivoks をモデル化しています。永久ライセンスは 12 月 31 日まで無料で、その後新規ライセンスは 49 ユーロかかります。… 続きを読む Morphoice…"
  }
 }
