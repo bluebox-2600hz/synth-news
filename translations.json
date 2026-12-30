@@ -1,44 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/tutorial-compilable-polysynth-in.html": {
-  "t": "チュートリアル: PureData/PlugData でコンパイル可能な Polysynth #daisyseed #cosmolab #hothousepedal",
-  "d": "Floyd Steinberg によるビデオアップロード「ここでは、「Heavy」コンパイラー (heavycc) を使用してファームウェア、C++、または Web アセンブリ (WebASM) にコンパイルできる PureData または PlugData でポリフォニック シンセサイザーを作成する方法を説明します。昨年、私は…"
- },
- "https://www.matrixsynth.com/2026/12/upgrading-fm-1-with-mf2-blue-board-live.html": {
-  "t": "MF2 Blue Board を使用した FM-1 のアップグレード | SLOOPによるライブサンプリング（その2）",
-  "d": "RaspiAudio によるビデオのアップロード M-VAVE FM-1 は Amazon で見つけることができます。 「FM-1 にマイクが付いている場合、最初に何をサンプリングしますか? この 2 番目の MF2 Blue Board ビデオでは、サウンドを録音し、SLOOP のグラニュルを通して再生します。"
- },
- "https://www.matrixsynth.com/2026/12/genki-instruments-katla-dreadbox-nyx.html": {
-  "t": "Genki Instruments Katla & Dreadbox Nyx |日の出 (ペトリコール) |ヴィンターダーゲン",
-  "d": "Winterdagen によるビデオアップロード「今日は、発売されたばかりの新しいアルバムの最後のトラックである Sunrise (ペトリコール) のライブ バージョンを録音しました。このトラックは、素晴らしい Genki Instruments Katla シンターとのセッションから始まりました。"
- },
- "https://www.matrixsynth.com/2026/12/kurzweil-k2088-88-key-vast-synthesizer.html": {
-  "t": "カーツワイル K2088 88 キー V.A.S.T.シンセサイザー ワークステーション",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/udo-super-6-polyphonic-hybrid-keyboard.html": {
-  "t": "UDO スーパー 6 ポリフォニック ハイブリッド キーボード シンセサイザー (ブルー) SN S617103",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/roland-jx-3p-polyphonic-analog-keyboard.html": {
-  "t": "Roland JX-3P ポリフォニック アナログ キーボード シンセサイザー",
-  "d": "このリストから 追加の Perfect Circuit リスト"
- },
- "https://www.matrixsynth.com/2026/12/sequential-circuits-six-trak-pro.html": {
-  "t": "Sequential Circuits Six-Trak *プロ改装済みシンセサイザー",
-  "d": "この eBay リストから追加のトーン ツイーカー リストへ 「（私たちの）周囲の最も重要な専門家によって細心の注意を払ってオーバーホールされ、完璧に動作しています。私たちは、このユニットを改修するために 8 時間の熟練労働者の技術料を支払いました。…"
- },
- "https://www.matrixsynth.com/2026/12/macbeth-m3x-m3xs-synthesizer-sn-0025.html": {
-  "t": "マクベス M3x M3XS シンセサイザー SN 0025",
-  "d": "この eBay リストから 追加のトーン ツイーカー リスト 「典型的な M3X (画像については Google を参照) には、最小から最大まで移動するのに多くの回転を必要とするマルチターン オシレーター チューニング ポットがあり、これは…"
- },
- "https://www.matrixsynth.com/2026/12/studio-electronics-code-8-clean-edition.html": {
-  "t": "スタジオ エレクトロニクス CODE 8 (クリーン エディション) SN 1481",
-  "d": "このリバーブ リストから 追加の NOISEBUG リスト 「「クリーン」エディションとは、「モダン ノイズ フロア」を意味します。ヴィンテージスタイルのアナログシンセは「うるさい」ことが多いですが、Clean Mod を使用すると、この特定の CODE 8 が現代の高解像度のシンセに最適になります。"
- },
- "https://www.matrixsynth.com/2026/12/studio-electronics-code-patches-juno.html": {
-  "t": "Studio Electronics コードパッチ | JUNO、JUPITER、MOOG、OBERHEIM フィルターの種類",
-  "d": "ONEPOLYMER によるビデオアップロード「Studio Electronics CODE | カスタム オーバードライブ回路とディスクリート オペアンプの変更を備えた 8 ボイス ステレオ ポリフォニック シンセサイザー。いくつかのパッチ - 異なるフィルター間の切り替え…"
- },
  "https://www.matrixsynth.com/2026/12/tr-1000-roland-with-new-skinz-from.html": {
   "t": "Tr-1000 Roland、synthskinz の新しいスキンを搭載 - 暗い部屋でも優れた視認性",
   "d": "Isham Solaris によるビデオのアップロード"
@@ -3198,5 +3158,45 @@
  "https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/": {
   "t": "Korg Electribe EMX-1 ワークフローが Ableton Live に登場",
   "d": "Sisas My Pai の ELECTRIBE MX は、5 つのシンセ パート、ドラム シーケンス、サンプル ロード、パターン オートメーション、MIDI コントロールを備えた Korg Electribe EMX-1 ワークフローを Ableton Live 12 にもたらします。… 続きを読む Korg Electribe EMX-1 Workfl…"
+ },
+ "https://www.matrixsynth.com/2026/12/polyend-whats-inside-new-ideas-features.html": {
+  "t": "ポリエンド: 中身は何ですか?新しいアイデア、機能など",
+  "d": "Polyend によるビデオアップロード 「このビデオでは、当社の製品のために取り組んでいる新機能のいくつかについて学びます。それらはすべてまだ開発中であり、一般にリリースされるという保証はありません。とにかく…"
+ },
+ "https://www.matrixsynth.com/2026/12/why-klavis-terminal-4-isnt-just-vca.html": {
+  "t": "Klavis Terminal 4 が単なる VCA ではない理由。実際のパッチの例",
+  "d": "SynthDad によるビデオアップロード「Mutable Instruments Veils のようなクラシックなクアッド VCA をすでに所有している場合、なぜ Klavis Terminal 4 に注目するのでしょうか? なぜなら、一度実際のセットアップにパッチすると、単純な動作をしなくなるからです…"
+ },
+ "https://www.matrixsynth.com/2026/12/tasty-chips-gr-1-granular-synth.html": {
+  "t": "Tasty Chips GR-1 グラニュラー シンセ |磁性流体の周囲のサウンドスケープ",
+  "d": "E M P T Y R O O M S によるビデオアップロード「最近、グラニュラー合成を実験しています! GR-1 が生成できるものが気に入っています。純粋にバイブのための磁性流体ビジュアライザー。」"
+ },
+ "https://www.matrixsynth.com/2026/12/sneak-preview-blippo-vibes-smartlab.html": {
+  "t": "Blippo バイブのスニーク プレビュー SmartLaB",
+  "d": "errorinstruments paul tas によるビデオのアップロード ここで SmartLaB の追加投稿を見つけることができます。"
+ },
+ "https://www.matrixsynth.com/2026/12/mp-controller-control-surface-for-fl.html": {
+  "t": "FL Studio 用 MP コントローラー コントロール サーフェス",
+  "d": "MP Midi コントローラーによるビデオアップロード「FL Studio 用の新しいコントロール サーフェス システムを発表できることをうれしく思います。FL Studio をハンズオンでコントロールします。MP コントローラーは、15.6 インチのタッチスクリーンの周りに 32 個のエンドレス エンコーダーを配置し、…"
+ },
+ "https://www.matrixsynth.com/2026/12/the-90s-filter-that-changed-house-music.html": {
+  "t": "ハウスミュージックを変えた90年代のフィルター |ミューテーター",
+  "d": "Behringer によるビデオアップロード「90 年代半ば、ナイジェル ブラッドベリによって設計されたステレオ アナログ フィルターは、静かにダンス ミュージックを永遠に変えました。ミューテーターは、象徴的なハウス、エレクトロニック、フレンチ タッチ レコードの背後にある秘密兵器となりました。"
+ },
+ "https://www.matrixsynth.com/2026/12/arp-mode-1488.html": {
+  "t": "Arp モード [1488]",
+  "d": "Buchla Explorations (Demut Wesen) によるビデオアップロード「Buchla Easel Command のアルペジオをアルペジオ化し、さらに高度なシーケンスを追加。いくつかのドラムサンプルを伴う。」"
+ },
+ "https://www.gearnews.com/my-highlights-stefan/": {
+  "t": "2026 年の私のハイライト: 今年の私の機材、音楽、メディアのおすすめ",
+  "d": "今年の主なギアのリリース、購入、お気に入りの音楽をいくつか振り返ってみます。 2026 年のハイライトは次のとおりです。 The post 2026 年の私のハイライト: 今年の私の機材、音楽、メディアのおすすめ…"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/audiokit-pro-releases-super-808-drum-machine-for-iphone-ipad-and-mac/": {
+  "t": "AudioKit ProがiPhone、iPad、Mac用のSuper 808ドラムマシンをリリース",
+  "d": "AudioKit Pro の Super 808 は、iPhone、iPad、Mac 用のシンセベースのドラムマシンで、ステップごとのチューニングとベロシティ、パターン生成、AUv3 サポート、VoiceOver アクセシビリティを備えています。… 続きを読む AudioKit Pro が Super 808 をリリース…"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YRGlQYmJ5cnBrSHVQVlBRS3hCN0pnWGdWQ09iYXY0NF9GVkg0ZUdLb0xBZlJhZDc4Z3oxYWQ4MmVMazNRcVFwM1NXVlptYjBBZkJnbGlQWWd3V29jbE05bmQ0U3pVejZXUWJfbEZLbTc1dGc?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
  }
 }
