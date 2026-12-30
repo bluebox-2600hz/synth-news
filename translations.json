@@ -1,20 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/": {
-  "t": "MySynthesizers.online にブラウザ シンセ エディター、MIDI DAW、USB モジュールが追加",
-  "d": "MySynthesizers.online は、レトロシンセの USB ハードウェア モジュールの Xpander シリーズに加えて、クラシック シンセサイザー用のブラウザ ベースのエディターとサウンド エンジン、SysEx パッチ サポート、64 トラック MIDI ワークステーションを提供します。… 続きを読む…"
- },
- "https://www.matrixsynth.com/2026/12/alice-et-la-chouette-une-fantasie.html": {
-  "t": "アリスとシュエット: 幻想的な魔法",
-  "d": "ジョルジョ・サンクリストフォロによるビデオアップロード 「ジョルジョ・サンクリストフォロによる『アリスとシュエット』のソフトウェア映画は、夢のような象徴的な旅であり、庭園、部屋、墓、水などの神秘的な地形を通る再生のダンスです。"
- },
- "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/": {
-  "t": "Tensorpunk、サウンドデザインとDJパフォーマンス向けのVAELISニューラルリサンプラーをリリース",
-  "d": "Tensorpunk の VAELIS は、Stable Audio 3.0 モデルを使用して、潜在エフェクト、再生可能な楽器モード、ビート同期 DJ ワークフローを備えたサンプルとトラック全体を変換するニューラル リサンプラーです。… 続きを読む Tensorpunk…"
- },
- "https://www.matrixsynth.com/2026/12/dwgs-8000-dw-8000-style-synth-firmware.html": {
-  "t": "DWGS-8000 — M-VAVE FM-1 用の DW-8000 スタイルのシンセ ファームウェア",
-  "d": "Fred Conte によるビデオアップロード「DWGS-8000 は、コルグ DW-8000 に倣い、M-VAVE FM-1 を 8 ボイスの DWGS シンセサイザーに変えます。 • 8 つのバンクにある独自の 512 プログラム: ナイトスコア、レインシティ、シンセポップ、アンビエント、トランス、ダーク…"
- },
  "https://www.matrixsynth.com/2026/12/tutorial-compilable-polysynth-in.html": {
   "t": "チュートリアル: PureData/PlugData でコンパイル可能な Polysynth #daisyseed #cosmolab #hothousepedal",
   "d": "Floyd Steinberg によるビデオアップロード「ここでは、「Heavy」コンパイラー (heavycc) を使用してファームウェア、C++、または Web アセンブリ (WebASM) にコンパイルできる PureData または PlugData でポリフォニック シンセサイザーを作成する方法を説明します。昨年、私は…"
@@ -3198,5 +3182,21 @@
  "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk1raFpVSjRrSncybks4NWlaVVZrRHp5aTlZMldYN19UQ0JnOFp4YndyaDd3cmFJN1ZRYWJHYU5uaDItamhzbGtZTDQycGxRRDFaaTFEcHdJVDRtX0ZWS09TcDQ3RURTMVBDTWJ3Q3hEZHRfSVVpOXBtanpOVTlxUg?oc=5": {
   "t": "Slate Digital が Sirocco Rack を発売",
   "d": "Slate Digital、Sirocco Rack Sonicstate を発売"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/": {
+  "t": "新しいソフトウェア シンセ、Natal が星座を生成音楽に変える",
+  "d": "Natal は、太陽と月のサインを音楽に変える iPhone、iPad、Mac 用の生成シンセサイザーで、144 の無料ペアリング、AUv3 サポート、MIDI を含むオプションの Pro 機能を備えています。… 続きを読む 新しいソフトウェア シンセ、Natal、Tu…"
+ },
+ "https://synthanatomy.com/2026/12/arturia-spark-2-5-the-final-update-for-the-drum-machine-with-the-modular-heart.html": {
+  "t": "Arturia Spark 2.5: モジュラーハートを備えたドラムマシンの最終アップデート",
+  "d": "Arturia は驚くべきことに、ネイティブ Apple Silicon サポート、VST3 などを備えたドラムマシンプラグインの最終アップデートである Spark 2.5 をリリースしました。 V Collection は Arturia のインストゥルメント バンドルであり、常に成長を続けています。それ…"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/lrry-1-0-m-vave-fm-1-stereo-field-morphing-synthesizer/": {
+  "t": "L/RRY 1.0 は M-VAVE FM-1 をステレオフィールドモーフィングシンセサイザーに変えます",
+  "d": "OSCILL/R は、ステレオ サウンド シェイピング、モーフィング、デュアル フィルター、エフェクト、12 スロット モジュレーション マトリックスを備えた M-VAVE FM-1 用の無料オープンソース ファームウェアである L/RRY 1.0 をリリースしました。… 続きを読む L/RRY 1.0 は、M-VAVE FM-1 を…"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/": {
+  "t": "Korg Electribe EMX-1 ワークフローが Ableton Live に登場",
+  "d": "Sisas My Pai の ELECTRIBE MX は、5 つのシンセ パート、ドラム シーケンス、サンプル ロード、パターン オートメーション、MIDI コントロールを備えた Korg Electribe EMX-1 ワークフローを Ableton Live 12 にもたらします。… 続きを読む Korg Electribe EMX-1 Workfl…"
  }
 }
