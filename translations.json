@@ -1,32 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/didgeridoo-meets-synthesizers.html": {
-  "t": "ディジュリドゥとシンセサイザーの出会い",
-  "d": "graal7 モデル d によるビデオアップロード moog novation Summit KORG MS20 Eventide エフェクト"
- },
- "https://www.synthtopia.com/content/2026/12/12/dorchestra-is-a-free-crumar-performer-string-machine-plugin/": {
-  "t": "D’Orchestra は無料の Crumar Performer ストリング マシン プラグインです",
-  "d": "Fangtooth Instruments の無料 D'Orchestra は、49 個のサンプリングされたキー、3 つのブレンド可能なチャンネル、広範なモジュレーション、内蔵エフェクト ラックを備えたビンテージ Crumar Performer ストリング マシンを再現します。… 続きを読む D'Orchestra は Fr…"
- },
- "https://www.matrixsynth.com/2026/12/minimally-patched.html": {
-  "t": "最小限のパッチ適用",
-  "d": "Todd Barton によるビデオアップロード「今日の午後の即興を共有しようと思いました。iPad のオーディオで申し訳ありませんが、うまくいけば、テクニック (イーゼルとルーパー) が思考の材料になれば幸いです。乾杯! My Patreon / synthtod でその他の内容を…"
- },
- "https://www.matrixsynth.com/2026/12/the-river-2-and-mpe-with-osmose.html": {
-  "t": "The River 2 と Osmose を使用した MPE",
-  "d": "ローラン・バロランによるビデオアップロード「MPE と The River 2: リリース速度を含む完全な MPE サポート。LinnStrument であれ Osmose であれ、すべてが完璧に動作し、CAN バスにより完璧なスムーズさが保証されます。"
- },
- "https://www.matrixsynth.com/2026/12/how-to-make-synth-sound-for-red-terror.html": {
-  "t": "Red Terror のシンセ音の作り方 - The Weeknd",
-  "d": "Ben Brown によるビデオアップロード「Oberheim Teo-5 と DAW の LFO ツールで Red Terror - The Weeknd のシンセサウンドをプログラミングする」"
- },
- "https://www.gearnews.com/keyspike-free-plugins/": {
-  "t": "Keyspike、Amped Omni Free、DBridge: 今週の無料プラグイン",
-  "d": "Keyspike はドラムの秘密兵器、Amped Omni Free は 3 つの重要なギター アンプを備え、DBridge はダイオード ブリッジ コンプレッサーをモデル化しています: 今週の無料プラグイン! The post Keyspike、Amped Omni Free、DBridge: 無料プラグイン…"
- },
- "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qT19UQTl3VmlpcGdjT0k1Y3hOZVJmQ0U5bFc5WVdYMk1SUzZ2d2QyNkRZVWRfdVJWemNtaEpOVkFlRjA1OC1TdC16VUt2NjJJUEIyQkVzYU9VQzhlbHpFSHdYd0FYekU?oc=5": {
-  "t": "エンジン DJ アップデート",
-  "d": "エンジン DJ アップデート Sonicstate"
- },
  "https://www.matrixsynth.com/2026/12/batterseaaudio-shaper-pro-this-plugin.html": {
   "t": "@Battersea.Audio_ SHAPER PRO - このプラグインは素晴らしいです!",
   "d": "Scott McAuley Sounds によるビデオアップロード「パッチは https://www.orano.co.uk/shop または http://www.synthsounds.co.uk で入手できます。これは有料のプロモーションではありません。このプラグインがどのようなものであるかを理解するのに値すると感じただけです…"
@@ -3198,5 +3170,33 @@
  "https://www.synthtopia.com/content/2026/12/29/the-usual-suspects-makes-three-classic-synth-emulators-free/": {
   "t": "ユージュアル・サスペクツが 3 つのクラシックなシンセ エミュレータを無料化",
   "d": "ユージュアル サスペクツは、Novation Supernova II、Waldorf Q、Ensoniq VFX ファミリ用の 3 つの無料パブリック ベータ エミュレーターをリリースしました。プラグインはオリジナルのシンセ ファームウェアを実行し、ユーザーは独自の ROM ファイルを提供する必要があります。"
+ },
+ "https://www.matrixsynth.com/2026/12/moog-muse-is-absolute-joy-to-play.html": {
+  "t": "Moog Muse - プレイするのは本当に楽しいです!",
+  "d": "Scott McAuley Sounds によるビデオアップロード「パッチは https://www.orano.co.uk/shop または http://www.synthsounds.co.uk で入手可能です。ミューズで私を驚かせたのは、ミューズがどれほど表現力豊かであるかということです。このパッチでは veloc…"
+ },
+ "https://www.matrixsynth.com/2026/12/variable-unison-and-hardware-bypass.html": {
+  "t": "可変ユニゾンとハードウェアバイパス",
+  "d": "ローラン・バロランによるビデオアップロード「バリアブル・ユニゾンの登場を祝う短いシーケンス。ここでは私の 8 つの声が、MIDI チャンネル 1 でノートごとに 3 つの声がユニゾンし、2 つの声が含まれる 2 音ポリフォニーとして構成されています。"
+ },
+ "https://www.matrixsynth.com/2026/12/ziggy-calibration-choir.html": {
+  "t": "ジギー・キャリブレーション・クワイア",
+  "d": "Joel Davel によるビデオアップロード「これはエイリアンの侵略ですか? 現在、多くの Ziggy 生産ユニットは、これらのアナログ電子機器のエネルギーをレベルと周波数に抑えるために、内蔵の校正ルーチンを行っています…"
+ },
+ "https://www.matrixsynth.com/2026/12/dhrone-drone-synth-plugin-for-ableton.html": {
+  "t": "Dhrone: Ableton Live 用ドローン シンセ プラグイン |テクノとアンビエントのための 14 のエンジン",
+  "d": "Thoow によるビデオアップロード「Thoow Dhrone は、テクノ、アンビエント、実験音楽用のドローン シンセサイザー プラグインです。1 つの音が生きた音になります。数秒または数分間にわたって漂い、呼吸し、引き裂きます。▶ Dhrone を入手…"
+ },
+ "https://www.synthtopia.com/content/2026/12/29/coprimia-pairs-subharmonic-synthesis-with-polyrhythmic-sequencing-on-iphone-and-ipad/": {
+  "t": "COPRIMIA が iPhone と iPad でサブハーモニック合成とポリリズミック シーケンスを組み合わせます",
+  "d": "Trambustissimo の COPRIMIA は、6 トーンのサブハーモニック合成、2 つの 4 ステップ ピッチ シーケンサー、および 4 つのクロック デバイダーをパッチ可能な iPhone および iPad のインストゥルメントに組み合わせ、スタンドアロンおよび AUv3 をサポートします。… 続きを読む COPRIMIA P…"
+ },
+ "https://cdm.link/the-best-for-last-2026-in-music/": {
+  "t": "最後に向けてのベスト: 音楽界の 2026 年",
+  "d": "私たちは、座ってアルバムをダウンロードするか物理的に手に取り、最初から最後まで、そしてもう一度聴く準備ができています。デビッド・アブラバネルの年末のおすすめをチェックする時期が再び来ました。それは私たちが探していた音楽のリストです…"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYTJJYWEwcFR1S3YtcU1Ub1JadWoteHU4cHh6cDRzTWM0THVuZ1d2ZDM1SXhpalNuWDdfR1VHeFc2YVNva0lhQlB2ZVAyZnlRSTYzTENZUGRzd3EtMzJtRnB4WWUwNG9UYnNqMHRhTVFiUjNIZVNJSi1JTlkyMDVPdWFNTk9LMUIyREw0?oc=5": {
+  "t": "Liquid Sky が Sonic Weather Machine を導入",
+  "d": "Liquid Sky が Sonic Weather Machine Sonicstate を発表"
  }
 }
