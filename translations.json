@@ -1,16 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/batterseaaudio-shaper-pro-this-plugin.html": {
-  "t": "@Battersea.Audio_ SHAPER PRO - このプラグインは素晴らしいです!",
-  "d": "Scott McAuley Sounds によるビデオアップロード「パッチは https://www.orano.co.uk/shop または http://www.synthsounds.co.uk で入手できます。これは有料のプロモーションではありません。このプラグインがどのようなものであるかを理解するのに値すると感じただけです…"
- },
- "https://www.matrixsynth.com/2026/12/holiday-ornaments-little-improv-with.html": {
-  "t": "ホリデーオーナメント - デリュージとピークを使ったちょっとした即興",
-  "d": "ビデオアップロード: • Will's Witchcraft • 「即興ノイズ......Deluge のイントロ、The Peak のアルペジエーター、TheDeluge のビート (およびブラックライト)」"
- },
- "https://www.matrixsynth.com/2026/12/hwj-bah-humbug-noisy-tales.html": {
-  "t": "HWJ - Bah Humbug - NOISY TALES",
-  "d": "FL3SHB4CK によるビデオアップロード「ハードウェア ジャム チャレンジ: Bah Humbug 4ms サンプラー、Cutlasses GLOOP、MI Beads、Syntakt ディレイとリバーブを通じてライブ録音。4 プレイ ヘッド デジタル ロー…"
- },
  "https://www.matrixsynth.com/2026/12/k-sequential-fourm-m-vave-fm-1-torso-s.html": {
   "t": "K&B#052 – シーケンシャル Fourm、m-vave FM-1、Torso S-4 + kaoss パッド nts-3 – アンビエント & シンセ インプロ セッション",
   "d": "fbnfrtg によるビデオアップロード「Sequential Fourm、Torso S-4、m-vave FM-1 とカスタム ファームウェア DRIFT、および Kaoss Pad nts-3 と Filzband-Plug-in と raspberr によるシンセとアンビエントの即興セッション…"
@@ -3198,5 +3186,17 @@
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYTJJYWEwcFR1S3YtcU1Ub1JadWoteHU4cHh6cDRzTWM0THVuZ1d2ZDM1SXhpalNuWDdfR1VHeFc2YVNva0lhQlB2ZVAyZnlRSTYzTENZUGRzd3EtMzJtRnB4WWUwNG9UYnNqMHRhTVFiUjNIZVNJSi1JTlkyMDVPdWFNTk9LMUIyREw0?oc=5": {
   "t": "Liquid Sky が Sonic Weather Machine を導入",
   "d": "Liquid Sky が Sonic Weather Machine Sonicstate を発表"
+ },
+ "https://www.matrixsynth.com/2026/12/devils-experiment-demo-from-void.html": {
+  "t": "DEVILS EXPERIMENT Demo from VOID MANUFACTURING",
+  "d": "Robotopsy によるビデオアップロード Robotopsy 「DEVILS EXPERIMENT は 14 HP デュアル ウェーブテーブル オシレーターで、独立して選択可能な波形を備えた 2 つの同時出力を備えています。そのウェーブテーブルはスキャンおよび変調することができます。"
+ },
+ "https://synthanatomy.com/2026/12/audiokit-pro-super-808-drums-a-tr-808-emulation-for-ios-and-macos.html": {
+  "t": "AudioKit Pro Super 808 Drums: iOS および macOS 用の TR-808 エミュレーション",
+  "d": "AudioKit Pro Super 808 Drums は、iPhone や iPad に楽しく高品質な TR-808 エミュレーションを提供し、外出先でも使用できるようにします。ボーナスとして macOS バージョンも含まれています。 Matthew Fecher 氏、優れた AudioKit の開発者 [.…"
+ },
+ "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUdMYVpRMFNGYm8yN2NYbnBYU2ptRmVKaEhheVFZczA4b09adlVjVmlhcFJnZTQ5bXZ5VWgyd1VmQ0xFZXNBTVVhX2N3M01adTV5cVR6TjB2amFhdFFvd1hteHVlT2FmYkpFTThZaWNTeS00Z0RzTWQtbFI4eUZVWndveks?oc=5": {
+  "t": "無料の UA ボーカルピッチ補正プラグイン",
+  "d": "無料の UA ボーカルピッチ補正プラグイン Sonicstate"
  }
 }
