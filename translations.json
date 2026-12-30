@@ -1,8 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/roland-sh7-westward-thrum.html": {
-  "t": "Roland SH7 - Westward Thrum",
-  "d": "Memetune Studio によるビデオアップロード「SH7 と Buchla に関する別のスケッチ。私は今日、すぐにレポートする予定の非常に特別なシンセの大量の宝物を拾うために西へ車で行きました。それらはまさに V-Spesh です! とにかく、この音は…"
- },
  "https://www.synthtopia.com/content/2026/12/13/mysynthesizers-online-adds-browser-synth-editors-midi-daw-and-usb-modules/": {
   "t": "MySynthesizers.online にブラウザ シンセ エディター、MIDI DAW、USB モジュールが追加",
   "d": "MySynthesizers.online は、レトロシンセの USB ハードウェア モジュールの Xpander シリーズに加えて、クラシック シンセサイザー用のブラウザ ベースのエディターとサウンド エンジン、SysEx パッチ サポート、64 トラック MIDI ワークステーションを提供します。… 続きを読む…"
@@ -3198,5 +3194,9 @@
  "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYnU3WHk2RWJGTkxzZzhqY2JoUW5GLWdBaXFLZjZHUzdnUGxMRzJmM2U1dTlwRXh4NnpDVE9wRU9mWS1wbGZsOVdvdVc0QXhER0lHZk1JaUdVQmU1YWo1RFFlR0lZeDNMREZfOXU0ZDVBcVhvMWtQeGl3OEkzMkFSR1diMFYtaG5FQ0tr?oc=5": {
   "t": "AUTOYT - SonicLAB sl_dreadbox-alecto.mov",
   "d": "AUTOYT - SonicLAB sl_dreadbox-alecto.mov Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSk1raFpVSjRrSncybks4NWlaVVZrRHp5aTlZMldYN19UQ0JnOFp4YndyaDd3cmFJN1ZRYWJHYU5uaDItamhzbGtZTDQycGxRRDFaaTFEcHdJVDRtX0ZWS09TcDQ3RURTMVBDTWJ3Q3hEZHRfSVVpOXBtanpOVTlxUg?oc=5": {
+  "t": "Slate Digital が Sirocco Rack を発売",
+  "d": "Slate Digital、Sirocco Rack Sonicstate を発売"
  }
 }
