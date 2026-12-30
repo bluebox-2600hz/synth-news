@@ -1,12 +1,4 @@
 {
- "https://www.matrixsynth.com/2026/12/k-sequential-fourm-m-vave-fm-1-torso-s.html": {
-  "t": "K&B#052 – シーケンシャル Fourm、m-vave FM-1、Torso S-4 + kaoss パッド nts-3 – アンビエント & シンセ インプロ セッション",
-  "d": "fbnfrtg によるビデオアップロード「Sequential Fourm、Torso S-4、m-vave FM-1 とカスタム ファームウェア DRIFT、および Kaoss Pad nts-3 と Filzband-Plug-in と raspberr によるシンセとアンビエントの即興セッション…"
- },
- "https://www.matrixsynth.com/2026/12/9minutes-011-dawless-melodic-drone.html": {
-  "t": "9分 // 011 – DAWless Melodic Drone // Oberheim TEO-5 & Strymon BigSky",
-  "d": "9 minutes によるビデオアップロード「9 分間のライブ DAWless アンビエント — またはそれが判明したものすべて。コンピューターを使用せずに未編集の 1 テイクで録音。Strymon BigSky を駆け抜ける純粋な Oberheim TEO-5 メロディック ドローン ソロ。…"
- },
  "https://www.matrixsynth.com/2026/12/roland-sh7-westward-thrum.html": {
   "t": "Roland SH7 - Westward Thrum",
   "d": "Memetune Studio によるビデオアップロード「SH7 と Buchla に関する別のスケッチ。私は今日、すぐにレポートする予定の非常に特別なシンセの大量の宝物を拾うために西へ車で行きました。それらはまさに V-Spesh です! とにかく、この音は…"
@@ -3198,5 +3190,13 @@
  "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRUdMYVpRMFNGYm8yN2NYbnBYU2ptRmVKaEhheVFZczA4b09adlVjVmlhcFJnZTQ5bXZ5VWgyd1VmQ0xFZXNBTVVhX2N3M01adTV5cVR6TjB2amFhdFFvd1hteHVlT2FmYkpFTThZaWNTeS00Z0RzTWQtbFI4eUZVWndveks?oc=5": {
   "t": "無料の UA ボーカルピッチ補正プラグイン",
   "d": "無料の UA ボーカルピッチ補正プラグイン Sonicstate"
+ },
+ "https://synthanatomy.com/2026/12/behringer-jt-4000-micro-gets-an-unofficial-sdk-for-custom-synth-engines.html": {
+  "t": "Behringer JT-4000 Micro がカスタム シンセ エンジン用の非公式 SDK を入手",
+  "d": "Helge Sverre は、カスタム シンセ エンジンを作成できる Behringer JT-4000 マイクロ シンセサイザー用の非公式 SDK を作成しました。 2026 年はハードウェア シンセサイザーのカスタム ファームウェアの年でした。先頭を走るのは[…"
+ },
+ "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPYnU3WHk2RWJGTkxzZzhqY2JoUW5GLWdBaXFLZjZHUzdnUGxMRzJmM2U1dTlwRXh4NnpDVE9wRU9mWS1wbGZsOVdvdVc0QXhER0lHZk1JaUdVQmU1YWo1RFFlR0lZeDNMREZfOXU0ZDVBcVhvMWtQeGl3OEkzMkFSR1diMFYtaG5FQ0tr?oc=5": {
+  "t": "AUTOYT - SonicLAB sl_dreadbox-alecto.mov",
+  "d": "AUTOYT - SonicLAB sl_dreadbox-alecto.mov Sonicstate"
  }
 }
