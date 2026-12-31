@@ -1,32 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/14/light-reft-octopus-eight-port-midi-interface-usb-hub/": {
-  "t": "Light Reft OCTOPUS は 8 ポート MIDI インターフェースおよび USB ハブです",
-  "d": "Light Reft の OCTOPUS は、8 つの独立した DIN MIDI 出力、デュアル USB-C ホスト/デバイス ポート、スタンドアロン MIDI スプリッター機能をハードウェアベースのスタジオ向けのコンパクトなインターフェイスに組み合わせています。… 続きを読む Light Reft OCTOPUS I…"
- },
- "https://www.matrixsynth.com/2026/12/minimoog-prophet-6-analog-synthesizer.html": {
-  "t": "minimoog & prophet-6 / アナログシンセサイザー即興演奏",
-  "d": "itramtal によるビデオアップロード「Moog Minimoog Model D と Sequential Prophet-6 をフィーチャーしたアナログ シンセサイザーの即興演奏。Prophet-6 は常に進化するアルペジオの基盤を作成し、Minimoog は経験をもたらします。"
- },
- "https://www.matrixsynth.com/2026/12/pandemonoizium-norns-script-by-spike.html": {
-  "t": "pandemoNOIZium - パーカッショニスト SPIKE によるノルン スクリプト",
-  "d": "thenoiztemple によるビデオアップロード 「これは当初、ニンテンドー DS カートのエレクトロプランクトンとヒエロニムス・ボスの絵画「快楽の園」の地獄絵からインスピレーションを受けました。」v2.0 · SPIKE the Perc によるノルン スクリプト…"
- },
- "https://www.matrixsynth.com/2026/12/erica-synths-elektor-formant-test-drive.html": {
-  "t": "Erica シンセ - Elektor Formant - テストドライブ",
-  "d": "Tumeni Knobs によるビデオアップロード 「これは、Erica Synths による Elektor Formant シンセサイザーの簡単な「テストドライブ」デモです。DIY キットとしてのみ入手可能で、つい最近組み立てを完了したところです。ビデオはかなり粗いですが、…"
- },
- "https://www.matrixsynth.com/2026/12/psychedelic-trap-meditation-1484.html": {
-  "t": "サイケデリック トラップ メディテーション [1484]",
-  "d": "Buchla Explorations (Demut Wesen) によるビデオアップロード「Buchla Easel Command [1484] 00:00 Trap 03:52 Meditation からのすべてのシンセ音」"
- },
- "https://www.synthtopia.com/content/2026/12/14/giorgio-sancristoforo-synthesizes-cinema-with-sa-mere/": {
-  "t": "ジョルジョ・サンクリストフォロ、映画と「サ・メール」を融合",
-  "d": "実験的なソフトウェア シンセサイザーとバーチャル スタジオで知られるジョルジオ サンクリストフォロ氏は、AI によって生成された 85 分の長編映画「サ メール」を制作し、12 月 20 日にオンライン公開される予定です。… 続きを読む ジョルジオ サンクリストフォロ…"
- },
- "https://www.synthtopia.com/content/2026/12/14/free-physically-modeled-concert-piano-resonant-grand-for-mac-windows/": {
-  "t": "無料の物理モデルのコンサート ピアノ、Resonant Grand、Mac および Windows 用",
-  "d": "Resonant Grand は、リアルタイムの物理モデリング、18 のプリセット、調整可能なマイク、および応答を形成するための詳細なコントロールを使用する、無料の Windows および macOS 仮想コンサート ピアノです。 続きを読む 無料の物理モデリング…"
- },
  "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/": {
   "t": "Boberg 700 が希少な Buchla 700 をソフトウェアとして復活",
   "d": "Boberg 700 は、Don Buchla の 1987 年デジタル シンセサイザーを、FM 合成、チェビシェフ ウェーブシェイピング、マルチティンバー コントロール、複雑なシーケンサー システムを備えた現代の Mac 用の macOS インストゥルメントとして再現しました。… 続きを読む Boberg 700 Brin…"
@@ -3198,5 +3170,33 @@
  "https://www.synthtopia.com/content/2026/12/30/panel-designer-offers-free-browser-based-tool-for-custom-eurorack-panels/": {
   "t": "パネル デザイナー、カスタム ユーロラック パネル用のブラウザベースのツールを無料で提供",
   "d": "GeoSonicHaze の無料のパネル デザイナーを使用すると、ユーロラック ビルダーは写真や PDF からカスタム フロント パネルを作成し、3D でデザインをプレビューし、製造ファイルをエクスポートできます。… 続きを読む パネル デザイナーは、…"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-fourm-arpeggiator-demo-4.html": {
+  "t": "シーケンシャル Fourm アルペジエーター デモ: 4 つのアナログ パッチとフィルターの微調整 (会話なし) 🎛️🔊",
+  "d": "eLeMeN によるビデオアップロード「4 つの異なるアルペジエーター プリセットにわたる Sequential Fourm アナログ シンセサイザーのテスト - ライブハンズオン フィルター カットオフ調整とオクターブ バリエーション 🎛️🔊 デュアル アナログ オシレーター (SSI 2131) を中心に構築…"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-ob-6-quiet-pulse-analog-pad.html": {
+  "t": "シーケンシャル OB-6「静かな鼓動」 |アナログパッド+アンプモジュレーション",
+  "d": "Chris Richardson によるビデオアップロード「A Quiet Pulse は、Strymon BigSky Cloud リバーブを通して処理された、Sequential OB-6 でのムーディーで映画のようなアナログ パッド パフォーマンスです。作品は C 分のコラールのようなハーモニーで始まります。"
+ },
+ "https://www.matrixsynth.com/2026/12/sequential-pro-3-tweaking-factory.html": {
+  "t": "Sequential Pro-3 // 工場出荷時のプリセット F001 ～ F025 を微調整 // PT 2 // 通話禁止",
+  "d": "LESINDESによるビデオアップロード「2020年の未公開映像」"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/usual-suspects-bluegiant-goldfinger-synth-emulators-public-beta/": {
+  "t": "ユージュアル・サスペクツがBlueGiant、Goldfinger Synthエミュレータをパブリックベータ公開",
+  "d": "ユージュアル・サスペクツは、オリジナルのファームウェアを実行する Novation Supernova II および Waldorf Q の無料のハードウェア レベルのエミュレーターである BlueGiant と Goldfinger のパブリック ベータ ダウンロードを開始しました。… 続きを読む ユージュアル サスペクツ O…"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/weathergen-turns-live-weather-into-generative-ambient-music/": {
+  "t": "WeatherGen がライブ天気を生成的なアンビエント ミュージックに変える",
+  "d": "WeatherGen は、温度、風、湿度、レーダー データを使用してメロディー、リズム、サウンド デザインを形成し、ライブ天気を生成的なアンビエント ミュージックに変える iPhone アプリです。… 続きを読む WeatherGen がライブ天気を…"
+ },
+ "https://www.matrixsynth.com/2026/12/moog-geddy-lee-minimoog-model-d-44-key.html": {
+  "t": "Moog Geddy Lee Minimoog Model D 44 キー モノフォニック シンセサイザー SN GLMD-0614",
+  "d": "eBay のこのリストには「オリジナル ボックス、マニュアル、電源、限定ゲディ リー ビニール、ポスターが付属します。」"
+ },
+ "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qT19UQTl3VmlpcGdjT0k1Y3hOZVJmQ0U5bFc5WVdYMk1SUzZ2d2QyNkRZVWRfdVJWemNtaEpOVkFlRjA1OC1TdC16VUt2NjJJUEIyQkVzYU9VQzhlbHpFSHdYd0FYekU?oc=5": {
+  "t": "エンジン DJ アップデート",
+  "d": "エンジン DJ アップデート Sonicstate"
  }
 }
