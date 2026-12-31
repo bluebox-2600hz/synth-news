@@ -1,12 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/14/boberg-700-brings-back-rare-buchla-700-as-software/": {
-  "t": "Boberg 700 が希少な Buchla 700 をソフトウェアとして復活",
-  "d": "Boberg 700 は、Don Buchla の 1987 年デジタル シンセサイザーを、FM 合成、チェビシェフ ウェーブシェイピング、マルチティンバー コントロール、複雑なシーケンサー システムを備えた現代の Mac 用の macOS インストゥルメントとして再現しました。… 続きを読む Boberg 700 Brin…"
- },
- "https://www.gearnews.com/supercritical-redshift-6-from-modular-to-desktop/": {
-  "t": "超臨界 Redshift 6: 2.0 ファームウェア アップデートにより Delta Wave DCO エンジンが導入",
-  "d": "Supercritical Redshift 6 は 2.0 への新しいアップデートを取得し、新しい Delta Wave DCO エンジンが導入されました。超臨界 Redshift 6: 2.0 ファームウェア アップデートで Delta Wave DCO エンジンが導入されるという記事は、 最初に gearnews.com に掲載されました。"
- },
  "https://www.matrixsynth.com/2026/12/movement-computer-systems-drum-computer.html": {
   "t": "ムーブメント コンピューター システム ドラム コンピューター MKII 完全復元 & eMOTION - エミュレートされたムーブメント",
   "d": "Lek Trix Discotheque Services によるビデオアップロード「この復元されたパーカッション コンピューター MCS MK11 でちょっと遊んで」上記のものを見つけて、以下のデモを探していましたが、見つかりませんでした。そのため、それが何であるかを聞くまで待つ必要があります…"
@@ -3198,5 +3190,13 @@
  "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5qT19UQTl3VmlpcGdjT0k1Y3hOZVJmQ0U5bFc5WVdYMk1SUzZ2d2QyNkRZVWRfdVJWemNtaEpOVkFlRjA1OC1TdC16VUt2NjJJUEIyQkVzYU9VQzhlbHpFSHdYd0FYekU?oc=5": {
   "t": "エンジン DJ アップデート",
   "d": "エンジン DJ アップデート Sonicstate"
+ },
+ "https://cdm.link/soundtoys-crystallizer-sound-guide/": {
+  "t": "Soundtoys の Crystallizer はクリスタルエコー以上のものです: サウンドガイド",
+  "d": "ピッチシフト可能なグラニュラーリバースエコーシンセサイザーです。あるいは、80 年代の古典的なエフェクト「クリスタル エコーズ」の花嫁、つまりターミネーター 2 からイーブンタイド H3000 のターミネーターです。あるいは、あなたが無視したSoundtoysプラグインです。結晶化…"
+ },
+ "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/": {
+  "t": "STECKFELD が TrimUI と Anbernic ハンドヘルドにモジュラー合成を導入",
+  "d": "STECKFELD は、互換性のある Knulli ゲーミング ハンドヘルドを、47 個のモジュール、サンプル スライス、パフォーマンス エフェクト、MIDI サポート、スクロール可能な 18 スロット パッチ フィールドを備えたパッチ可能なモジュラー シンセに変えます。… 続きを読む STECKFELD がモジュラをもたらします…"
  }
 }
