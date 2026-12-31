@@ -1,20 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/14/dwgs-8000-turns-the-m-vave-fm-1-into-a-dw-8000-style-synth/": {
-  "t": "DWGS-8000 は M-VAVE FM-1 を DW-8000 スタイルのシンセに変身させます",
-  "d": "Conte Audio Lab の無料 DWGS-8000 ファームウェアは、M-VAVE FM-1 を 512 のプログラム、アルペジエーター、ユークリッド シーケンス、ブラウザー ベースのエディターを備えた 8 ボイスのデジタル波形シンセに変換します。… 続きを読む DWGS-8000 Tu…"
- },
- "https://www.synthtopia.com/content/2026/12/14/emotion-movement-systems-mcs-ii-drum-machine-emulator/": {
-  "t": "eMOTION はヴィンテージムーブメントシステム MCS-II ドラムマシンを再現します",
-  "d": "eMOTION は、ヴィンテージ Movement Systems MCS-II ドラム マシンを、オリジナルのファームウェア、新しいシーケンサー ROM、カスタマイズ可能なサンプル ボイスを備えた Windows および Linux アプリケーションとして再作成します。… 続きを読む eMOTION は、…"
- },
- "https://www.matrixsynth.com/2026/12/he-turned-launch-control-xl3-into-synth.html": {
-  "t": "彼は Launch Control XL3 をシンセプログラマーに変えました",
-  "d": "Starsky Carr と Novation によるビデオアップロード「Novation Launch Control XL 3 は、DAW、ソフト シンセ、Dreadbox Nymphes や Modal Cobalt5S などの最新のハードウェア、さらには 80 年代のクラシック シンセでも使用できます。"
- },
- "https://www.matrixsynth.com/2026/12/sunday-haze-relaxing-analog-syntheziser.html": {
-  "t": "Sunday Haze - リラックスできるアナログ シンセサイザー ジャム - #sequential Fourm",
-  "d": "RandomVoltage によるビデオアップロード「Sunday Haze - アナログ シンセサイザー ジャム ご覧いただきありがとうございます。」「セットアップ Arturia Minifreak- Drone Moog mother32- Bass Arp2600 - ノイズ FX プラス リングモード トーン Arp2500 (ユーロラック) - ノイズ リズム シーケンス…"
- },
  "https://www.matrixsynth.com/2026/12/big-in-japan-alphaville-yamaha-montage.html": {
   "t": "日本のビッグ - Alphaville - Yamaha Montage と Prophet 6",
   "d": "jami.m によるビデオのアップロード"
@@ -3198,5 +3182,21 @@
  "https://www.matrixsynth.com/2026/12/3-chilled-tunes-made-on-acid-drip-synth.html": {
   "t": "アシッドドリップシンセで作られた3つのチルな曲",
   "d": "マーカス・ダンによるビデオのアップロード"
+ },
+ "https://synthanatomy.com/2026/12/best-hardware-experimental-synthesizer-releases-2026.html": {
+  "t": "2026 年にリリースされるベスト ハードウェア実験的シンセサイザー",
+  "d": "ドローン マシン、魅力的なノイズ ボックスなどを含む、2026 年の最高の実験的ハードウェア シンセサイザー リリースをご覧ください。 12 月 31 日、私は例年と同じように 2026 年を締めくくります。[…"
+ },
+ "https://www.synthtopia.com/content/2026/12/31/the-monkees-moog-modular-synthesizer-brought-electronic-sounds-to-the-mainstream/": {
+  "t": "モンキーズのモーグモジュラーシンセサイザーは電子サウンドを主流にもたらしました",
+  "d": "ミッキー・ドレンツとポール・ビーバーは、モンキーズの1967年のアルバム「Pisces, Aquarius, Capricorn & Jones Ltd」に初期のモーグモジュラーサウンドをもたらしました。「Daily Nightly」の背後にある歴史、レコーディングストーリー、オリジナルドキュメントを探索してください。"
+ },
+ "https://www.synthtopia.com/content/2026/12/31/chimera-adds-five-sound-engines-and-a-generative-sequencer-to-the-preenfm3/": {
+  "t": "Chimera が PreenFM3 に 5 つのサウンド エンジンとジェネレーティブ シーケンサーを追加",
+  "d": "Chimera は、preenFM3 の無料の代替ファームウェアであり、5 つのサウンド エンジン、6 つのマルチティンバー パーツ、生成シーケンサー、エフェクト、ブラウザベースのエディターを追加します。… 続きを読む Chimera は 5 つのサウンド エンジンと汎用…"
+ },
+ "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lNU4xem5XdXR1UGhIYlpNd1U5Z0ZxMWtxYnNLUGVoYktxUGxmRi1WTzJZdnFpZnpRV3B0R2lxbFUzYUdSbl9SLTdvS001dTBoSmhldzJ2VGlralRBZkgwd3p4b29ZZnNYNUM3enBoZFE1UGM?oc=5": {
+  "t": "Steinberg が Cubasis をアップデート",
+  "d": "Steinberg が Cubasis Sonicstate をアップデート"
  }
 }
