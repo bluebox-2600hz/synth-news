@@ -1,28 +1,4 @@
 {
- "https://www.synthtopia.com/content/2026/12/14/drizzlet-hygrostat-lets-you-customize-beads-firmware-controls/": {
-  "t": "Drizzlet Hygrostat を使用すると、ビーズのファームウェア制御をカスタマイズできます",
-  "d": "Drizzlet Hygrostat は、Mutable Instruments Beads 上の Drizzlet ファームウェアをカスタマイズするためのブラウザベースのエディターで、ユーザーが機能を選択し、コントロールを配置し、デフォルトを設定し、更新ファイルを構築できるようにします。… 続きを読む Drizzlet Hygro…"
- },
- "https://synthanatomy.com/2026/12/more-behringer-price-drops-in-europe-solina-string-ensemble-kobol-expander-cat.html": {
-  "t": "2026年12月に欧州でベリンガーシンセの価格が下落：2600台が300ユーロ以下に値下げなど",
-  "d": "2026 年 12 月にヨーロッパでベリンガー シンセサイザーの価格が下落します。2600 は 300 ユーロを下回り、さまざまなユーロラック モジュールの価格も下がります。ブラックフライデーはもう終わり、クリスマスまであと一週間ちょっとです。 [...]ポストベリ…"
- },
- "https://www.synthtopia.com/content/2026/12/14/sampleson-stretchable-turns-a-modeled-grand-piano-into-an-infinite-sustain-instrument/": {
-  "t": "Sampleson ストレッチャブルにより、モデリングされたグランドピアノが無限のサステイン楽器に変わります",
-  "d": "Sampleson Threadable は、スペクトル モデリングと、ドローンやサウンドスケープ用の内蔵映画エフェクト モジュールを使用して、自然な減衰から無限のサステインまでノートを再形成するモデリングされたグランド ピアノ インストゥルメントです。… 続きを読む…"
- },
- "https://news.google.com/rss/articles/CBMihwFBVV95cUxOSzVXZ2FLZGc1cFVyNHlQaEw2c094NDIyWTh1VjJacFhzR2l6QnRnZUxiUENnUjBsamRiXzdBMWI2UlRMaF9OYjgwejFWQVpRZlk5cHNlVlQwV1hteHVTdXBtUzQ4MVR4Zm40UkVzUmI3c1VMeFc2MnpheW1vTjlMRi15RFZJa2M?oc=5": {
-  "t": "ムーグの祖母と家長のエミュレーション",
-  "d": "Moog Grandmother and Matriarch エミュレーション Sonicstate"
- },
- "https://www.matrixsynth.com/2026/12/intruo-arbhar-sequential-tempest.html": {
-  "t": "Intruo Arbhar & Sequential Tempest ダウンテンポ ジャム",
-  "d": "nightwater がアップロードしたビデオ「Havent はしばらく Arbhar を使っていたので、それをいじって Dave Smith Tempest のビートを作りました。」"
- },
- "https://news.google.com/rss/articles/CBMifEFVX3lxTE9rTGsyQXptNExMNDA4NUkwbzFEU2ttaVpjd2dYa0QzZ0xOdl9qcC05WExPa3pEbDkwT0dkdWZxUW0xLUpVWXRSeDBuRXllNXVyeVRqTGJiYnlhcjFtWHNwaHFMN00xMXRET2VrSDhPckhtUTA0MXY4NjVLMlU?oc=5": {
-  "t": "音楽テック音楽ニュース速報",
-  "d": "音楽テック音楽ニュース速報 Sonicstate"
- },
  "https://www.gearnews.com/baby-audio-ba-connect-synth/": {
   "t": "Baby Audio BA-Connect: 強力なモジュール式音楽作成環境",
   "d": "現在、無料のパブリック ベータ版として提供されている Baby Audio BA-Connect を使用すると、インストゥルメントやエフェクトのほか、変調やシーケンス システムを作成できます。 The post Baby Audio BA-Connect: 強力なモジュラー音楽作成環境…"
@@ -3198,5 +3174,29 @@
  "https://www.synthtopia.com/content/2026/12/30/patch-grid-adds-visual-patch-editing-for-sequential-prophetx-and-as-1/": {
   "t": "Patch Grid が Sequential ProphetX および AS-1 のビジュアル パッチ編集を追加",
   "d": "Patch Grid は、Sequential ProphetX および AS-1 用のビジュアル パッチ エディターであり、カスタマイズ可能なグリッド、サウンド モーフィングとランダム化、MIDI リコール、およびオプションの AI エージェント統合を備えています。… 続きを読む Patch Grid はビジュアル パッチ エディ…"
+ },
+ "https://www.gearnews.com/happy-new-year-2027-gearnews/": {
+  "t": "2027 年新年明けましておめでとうございます: Gearnews は音楽に満ちた年になることを願っています",
+  "d": "2027 年の新年を迎える準備はできていますか?私たちは来年を楽しみにしていますが、今日の大きな質問をします。音楽的な新年の抱負は何ですか? The post 2027 年新年明けましておめでとうございます: Gearnews は音楽あふれる年をお祈りします…"
+ },
+ "https://www.matrixsynth.com/2026/12/the-alan-r-pearlman-foundations-year-in.html": {
+  "t": "アラン・R・パールマン財団の2026年を振り返る",
+  "d": "アラン R. パールマン財団によるビデオアップロード https://alanrpearlmanfoundation.org/ 「アラン R. パールマン財団の 2026 年の振り返りは、祝賀、課題、新たなコラボレーションの 1 年の一部を楽しく駆け抜けていくものです…"
+ },
+ "https://news.google.com/rss/articles/CBMicEFVX3lxTE84MWR0cnBkN2duYXBkTkFNWWpSc0U0VzUwSDhFdFhxZkJsSUNqR0EybWl1U3VNeFhaaEpqOXZYQ3VzWHRQSjg1eTZ2RkRwbmVxWGtpX3lSejRpQVc5SGFLNXo1eWY5VE90X3dubURSczY?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZNjJkV3hoeE4xUGl2eVJFRFR1OVl0MUxKTjFKUjhPd3Q5d09LTFpsVFVWZm1KTlNtVlR5c3ppTUM1WEg2Sk9ydzROTVVqbWdOejVacEpGZmlFYmRaVG9JSzZ2SUxTSzVhSm8xTTJ1bzl5aGVKR2c?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMidkFVX3lxTFBOMmowOFJkWTQyTG9sdFJ6MnRad0ZrbnRFT3lsZDlZcVcxVVlqVXlqZUhEMHRmRENuY01QUzdLOF94QjhETlk1UndCenNSY05xM0VTM2czZGFsMFFxdnpJeFVnMkUzckQ1VWlKU3NfZXBESUlRVFE?oc=5": {
+  "t": "音楽テック音楽ニュース速報",
+  "d": "音楽テック音楽ニュース速報 Sonicstate"
+ },
+ "https://news.google.com/rss/articles/CBMid0FVX3lxTE9VTHJBcGgxMmFtQWVDTGsxQ0RUQi1mZmxfNEFjaVFMTnFQS1RkSU5lUUVacGZvaXpXN3JLU0VsT0l2ZFRWZm91RGdyTnZGZ2Vmek4tVmJKcVZtLW4wcjJVNEpoU1FNbEc3bHFLTnBGX2pmdUpvUE4w?oc=5": {
+  "t": "AUTOYT - SonicLAB sl_love_first-love.mov",
+  "d": "AUTOYT - SonicLAB sl_love_first-love.mov Sonicstate"
  }
 }
